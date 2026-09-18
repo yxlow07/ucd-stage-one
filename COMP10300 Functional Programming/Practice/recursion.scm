@@ -1,0 +1,28 @@
+(define (factorial n)
+    (
+        if (= n 0) 1 (* n (factorial (- n 1)))
+))
+
+(define fact (lambda (n)    
+        (cond
+            ((= n 0) 1)
+            (else (* n (fact (- n 1))))
+        )
+))
+
+(factorial 5)
+
+(define sumsquare (lambda (n)
+    (cond
+        ((= n 1) 1)
+        (else (+ (expt n 2) (sumsquare (- n 1))))
+    )
+))
+
+(define (fallingPowers n) 
+    (
+        cond
+            ((= n 0) 1)
+            (else (+ (expt n n) (fallingPowers (- n 1))))
+    )
+)
