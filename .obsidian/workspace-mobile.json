@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "97f3ff79abb86bcc",
+        "id": "228aa3907c4bbcf6",
         "type": "tabs",
         "children": [
           {
-            "id": "e8bbfb60d50a154f",
+            "id": "47db8e04216464c5",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -101,7 +101,8 @@
         }
       }
     ],
-    "currentTab": 0
+    "currentTab": 0,
+    "pinned": true
   },
   "right": {
     "id": "1b2d07e352d35e6c",
@@ -178,8 +179,15 @@
       "hand-note-layers:用 HandLayers 标注当前文件": false
     }
   },
-  "active": "e8bbfb60d50a154f",
+  "active": "56e4a398daa6df29",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 1 Solution.pdf"
+    "Untitled.base",
+    "Untitled 1.base",
+    "Untitled.canvas",
+    "HandLayers 导出/20260918-131338-W2 Tutorial 1 Solution/W2 Tutorial 1 Solution-带批注.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 1 Solution.pdf",
+    "HandLayers 导出/20260918-131338-W2 Tutorial 1 Solution",
+    "HandLayers 导出",
+    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Problem.pdf"
   ]
 }
