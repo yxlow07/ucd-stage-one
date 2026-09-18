@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "0ce3f3bff860da6b",
+        "id": "e4e700fa77517dbf",
         "type": "tabs",
         "children": [
           {
-            "id": "33e07ac3a1a8fae3",
+            "id": "8ef3a5591ec6d941",
             "type": "leaf",
             "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10110 Computer Programming I/Lectures/W2 L4 Math, Scanf, Constants and Naming Conventions.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W2 L4 Math, Scanf, Constants and Naming Conventions"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -183,7 +181,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -195,13 +194,18 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "pdf-notes:PDF.notes": false,
+      "pdf-notes:PDF.notes (New blank file)": false
     }
   },
-  "active": "dc31148ed18b6654",
+  "active": "8ef3a5591ec6d941",
   "lastOpenFiles": [
-    "COMP10110 Computer Programming I/Lectures/W2 L3 Basic Programmes and IO.pdf",
+    "COMP10330 Critical Thinking/Practicals/~$actical 1.odt",
+    "COMP10110 Computer Programming I/Practical/Practical 1/manual_linking.md",
     "COMP10110 Computer Programming I/Lectures/W2 L4 Math, Scanf, Constants and Naming Conventions.pdf",
+    "Untitled.canvas",
+    "COMP10110 Computer Programming I/Lectures/W2 L3 Basic Programmes and IO.pdf",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 1 Solution.pdf",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Problem.pdf",
     "COMP10070 Formal Foundations/W1 L2 Propositional Logic.pdf",
@@ -211,8 +215,6 @@
     "MATH10200 Matrix Algebra/Assignments/Assignment_2.pdf",
     "MATH10200 Matrix Algebra/Lectures/W2 Gauss Jordan Algorithm.pdf",
     "MATH10200 Matrix Algebra/Notes/Test.md",
-    "COMP10110 Computer Programming I/Practical/Practical 1/manual_linking.md",
-    "New Text Document.txt",
-    "Untitled"
+    "New Text Document.txt"
   ]
 }
