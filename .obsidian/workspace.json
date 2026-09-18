@@ -18,6 +18,18 @@
               "icon": "lucide-file-text",
               "title": "W2 Tutorial 2 Problem"
             }
+          },
+          {
+            "id": "be5a4acb70e3ed92",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 1 Solution.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W2 Tutorial 1 Solution"
+            }
           }
         ]
       },
@@ -31,10 +43,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "COMP10070 Formal Foundations/W2 L3 Propositional Logic as a Language.pdf"
+                "file": "COMP10070 Formal Foundations/W1 L2 Propositional Logic.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W2 L3 Propositional Logic as a Language"
+              "title": "W1 L2 Propositional Logic"
             }
           },
           {
@@ -224,9 +236,11 @@
   },
   "active": "e54b790860e705a8",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Problem.pdf",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md",
+    "COMP10070 Formal Foundations/W1 L2 Propositional Logic.pdf",
     "COMP10070 Formal Foundations/W2 L3 Propositional Logic as a Language.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Problem.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 1 Solution.pdf",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 1 Problem.pdf",
     "MATH10200 Matrix Algebra/Assignments/Assignment_2.pdf",
     "MATH10200 Matrix Algebra/Lectures/W2 Gauss Jordan Algorithm.pdf",
