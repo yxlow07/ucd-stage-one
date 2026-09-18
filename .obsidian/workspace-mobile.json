@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "c4ba42aa4796708a",
+        "id": "97f3ff79abb86bcc",
         "type": "tabs",
         "children": [
           {
-            "id": "b04a413e392727a1",
+            "id": "e8bbfb60d50a154f",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -151,9 +151,19 @@
           "icon": "lucide-list",
           "title": "Outline"
         }
+      },
+      {
+        "id": "56e4a398daa6df29",
+        "type": "leaf",
+        "state": {
+          "type": "git-view",
+          "state": {},
+          "icon": "git-pull-request",
+          "title": "Source Control"
+        }
       }
     ],
-    "currentTab": 0
+    "currentTab": 3
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -168,7 +178,7 @@
       "hand-note-layers:用 HandLayers 标注当前文件": false
     }
   },
-  "active": "b04a413e392727a1",
+  "active": "e8bbfb60d50a154f",
   "lastOpenFiles": [
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 1 Solution.pdf"
   ]
