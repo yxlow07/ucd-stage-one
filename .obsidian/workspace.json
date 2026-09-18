@@ -138,8 +138,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "d5cb3437f13ee25c",
@@ -235,6 +234,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "hand-note-layers:用 HandLayers 标注当前文件": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -242,9 +242,7 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false,
-      "pdf-notes:PDF.notes": false,
-      "pdf-notes:PDF.notes (New blank file)": false
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "0f468ddfb918318c",
