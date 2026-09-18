@@ -9,7 +9,7 @@
 	- Well formed
 	- Well formed
 	- Ill-formed, there should be an identifier after ∨
-5. A proposition is the underlying meaning of a declarative sentence, which is a sentence that is either true or false.
+5. A proposition a declarative sentence, which is a sentence that is either true or false.
 6. A prime proposition is the most basic type of proposition, which is a declarative sentence that can be standalone.
 7. A compound proposition is complex expressions, consisting of multiple prime propositions.
 8. 2 * 2 = 4
