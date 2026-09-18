@@ -1,6 +1,6 @@
 1. Formula is a sentence written using the alphabet, which consists of identifiers, punctuation symbols and propositional connectives
 2. Well-formed formula is formula that only contains symbols of the agreed alphabet and obey grammatical rules in the given syntax.
-3. The difference between formulae in general vs a well-formed formulae is a well formed formulae is always following the syntactical rules of the defined language but a formula in general does not.
+3. The difference between formulae in general vs a well-formed formulae is a well formed formulae is always following the syntactical rules of the defined language but a formula in general does not. No, it is not possible to determine the truth value of an ill-formed formula as it is unable to be parsed using logic.
 4. 
 	- Well-formed
 	- Not well-formed. ¬ symbol after A is not negating anything and ⇒ ∧ ∧ should have  identifiers in between the connectives.
