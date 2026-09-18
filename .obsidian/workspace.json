@@ -186,7 +186,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "hand-note-layers:用 HandLayers 标注当前文件": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -201,6 +200,8 @@
   },
   "active": "8ef3a5591ec6d941",
   "lastOpenFiles": [
+    "test.exe",
+    "test.c",
     "COMP10330 Critical Thinking/Practicals/~$actical 1.odt",
     "COMP10110 Computer Programming I/Practical/Practical 1/manual_linking.md",
     "COMP10110 Computer Programming I/Lectures/W2 L4 Math, Scanf, Constants and Naming Conventions.pdf",
@@ -213,8 +214,6 @@
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 1 Problem.pdf",
     "MATH10200 Matrix Algebra/Assignments/Assignment_2.pdf",
-    "MATH10200 Matrix Algebra/Lectures/W2 Gauss Jordan Algorithm.pdf",
-    "MATH10200 Matrix Algebra/Notes/Test.md",
-    "New Text Document.txt"
+    "MATH10200 Matrix Algebra/Notes/Test.md"
   ]
 }
