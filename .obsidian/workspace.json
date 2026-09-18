@@ -50,6 +50,18 @@
             }
           },
           {
+            "id": "d4d35979aa22bbfd",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10070 Formal Foundations/W2 L3 Propositional Logic as a Language.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W2 L3 Propositional Logic as a Language"
+            }
+          },
+          {
             "id": "0f468ddfb918318c",
             "type": "leaf",
             "state": {
@@ -63,7 +75,8 @@
               "title": "W2 Tutorial 2 Solution"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -234,10 +247,10 @@
       "pdf-notes:PDF.notes (New blank file)": false
     }
   },
-  "active": "e54b790860e705a8",
+  "active": "0f468ddfb918318c",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md",
     "COMP10070 Formal Foundations/W1 L2 Propositional Logic.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md",
     "COMP10070 Formal Foundations/W2 L3 Propositional Logic as a Language.pdf",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Problem.pdf",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 1 Solution.pdf",
