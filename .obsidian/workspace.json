@@ -11,10 +11,14 @@
             "id": "8ef3a5591ec6d941",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "MATH10200 Matrix Algebra/Notes/Test.md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Test"
             }
           }
         ]
@@ -200,9 +204,10 @@
   },
   "active": "8ef3a5591ec6d941",
   "lastOpenFiles": [
+    "COMP10330 Critical Thinking/Practicals/~$actical 1.odt",
+    "COMP10330 Critical Thinking/Practicals/~$actical 1 (1).odt",
     "test.exe",
     "test.c",
-    "COMP10330 Critical Thinking/Practicals/~$actical 1.odt",
     "COMP10110 Computer Programming I/Practical/Practical 1/manual_linking.md",
     "COMP10110 Computer Programming I/Lectures/W2 L4 Math, Scanf, Constants and Naming Conventions.pdf",
     "Untitled.canvas",
@@ -213,7 +218,6 @@
     "COMP10070 Formal Foundations/W2 L3 Propositional Logic as a Language.pdf",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 1 Problem.pdf",
-    "MATH10200 Matrix Algebra/Assignments/Assignment_2.pdf",
     "MATH10200 Matrix Algebra/Notes/Test.md"
   ]
 }
