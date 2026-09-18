@@ -4,21 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "4ca637e9e739b46a",
+        "id": "3c7bbde6fe5546a4",
         "type": "tabs",
         "children": [
           {
-            "id": "cd0601726684f175",
+            "id": "4691b88419f30f84",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "MATH10200 Matrix Algebra/Notes/Test.md",
-                "mode": "source",
-                "source": false
+                "file": "MATH10200 Matrix Algebra/Assignments/Assignment_2.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Test"
+              "icon": "lucide-file-text",
+              "title": "Assignment_2"
             }
           }
         ]
@@ -186,13 +184,17 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "pdf-notes:PDF.notes": false,
+      "pdf-notes:PDF.notes (New blank file)": false
     }
   },
-  "active": "cd0601726684f175",
+  "active": "4691b88419f30f84",
   "lastOpenFiles": [
-    "COMP10110 Computer Programming I/Practical/Practical 1/manual_linking.md",
+    "MATH10200 Matrix Algebra/Assignments/Assignment_2.pdf",
+    "MATH10200 Matrix Algebra/Lectures/W2 Gauss Jordan Algorithm.pdf",
     "MATH10200 Matrix Algebra/Notes/Test.md",
+    "COMP10110 Computer Programming I/Practical/Practical 1/manual_linking.md",
     "New Text Document.txt",
     "Untitled",
     "MATH10200 Matrix Algebra/Notes"
