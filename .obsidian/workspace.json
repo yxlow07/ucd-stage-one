@@ -11,10 +11,12 @@
             "id": "583852013425dede",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "excalidraw",
+              "state": {
+                "file": "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Assignment 2.excalidraw"
             }
           }
         ]
@@ -201,9 +203,9 @@
   },
   "active": "583852013425dede",
   "lastOpenFiles": [
+    "MATH10200 Matrix Algebra/Notes.md",
     "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
     "Untitled.canvas",
-    "MATH10200 Matrix Algebra/Notes.md",
     "MATH10200 Matrix Algebra/Assignments/Assignment_2.pdf",
     "MATH10200 Matrix Algebra/Assignments Solutions",
     "MATH10200 Matrix Algebra/Lectures/W1 EROs and SLEs.pdf",
