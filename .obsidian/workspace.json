@@ -4,17 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "6ae3473528b44e56",
+        "id": "1079d82f029e3b9c",
         "type": "tabs",
         "children": [
           {
-            "id": "df48704049048a02",
+            "id": "b9c538062081d34f",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "excalidraw",
+              "state": {
+                "file": "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Assignment 2.excalidraw"
             }
           }
         ]
@@ -199,11 +201,11 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "dc31148ed18b6654",
+  "active": "b9c538062081d34f",
   "lastOpenFiles": [
+    "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
     "MATH10200 Matrix Algebra/Assignments Solutions/sol.blackboard",
     "Blackboard/Drawing 1789896415520.blackboard",
-    "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
     "MATH10200 Matrix Algebra/Assignments Solutions/Untitled.md",
     "Blackboard/Drawing 1789896262477.blackboard",
     "MATH10200 Matrix Algebra/Assignments Solutions/Ass2.canvas",
@@ -216,7 +218,6 @@
     "MATH10200 Matrix Algebra/Lectures/W2 Gauss Jordan Algorithm.pdf",
     "MATH10200 Matrix Algebra/Notes/Test.md",
     "COMP10330 Critical Thinking/Practicals/~$actical 1.odt",
-    "COMP10330 Critical Thinking/Practicals/~$actical 1 (1).odt",
     "COMP10110 Computer Programming I/Practical/Practical 1/manual_linking.md",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md"
   ]
