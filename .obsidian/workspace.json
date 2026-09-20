@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "7d225b7697aaa781",
+        "id": "c38e5124befc687a",
         "type": "tabs",
         "children": [
           {
-            "id": "b9dc79d740dc6e15",
+            "id": "583852013425dede",
             "type": "leaf",
             "state": {
-              "type": "pdf",
-              "state": {
-                "file": "MATH10200 Matrix Algebra/Assignments/Assignment_2.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Assignment_2"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -197,13 +195,17 @@
       "bases:Create new base": false,
       "obsidian-git:Open Git source control": false,
       "pdf-notes:PDF.notes": false,
-      "pdf-notes:PDF.notes (New blank file)": false
+      "pdf-notes:PDF.notes (New blank file)": false,
+      "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "dc31148ed18b6654",
+  "active": "583852013425dede",
   "lastOpenFiles": [
-    "MATH10200 Matrix Algebra/Assignments Solutions",
+    "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
+    "Untitled.canvas",
     "MATH10200 Matrix Algebra/Notes.md",
+    "MATH10200 Matrix Algebra/Assignments/Assignment_2.pdf",
+    "MATH10200 Matrix Algebra/Assignments Solutions",
     "MATH10200 Matrix Algebra/Lectures/W1 EROs and SLEs.pdf",
     "MATH10200 Matrix Algebra/Lectures/W2 Gauss Jordan Algorithm.pdf",
     "MATH10200 Matrix Algebra/Notes/Test.md",
@@ -213,10 +215,7 @@
     "test.c",
     "COMP10110 Computer Programming I/Practical/Practical 1/manual_linking.md",
     "COMP10110 Computer Programming I/Lectures/W2 L4 Math, Scanf, Constants and Naming Conventions.pdf",
-    "Untitled.canvas",
     "COMP10110 Computer Programming I/Lectures/W2 L3 Basic Programmes and IO.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 1 Solution.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Problem.pdf",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md"
   ]
 }
