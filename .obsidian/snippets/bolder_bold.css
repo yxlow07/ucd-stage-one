@@ -1,0 +1,14 @@
+/* Bold Text - Reading and Editor Views */
+.strong, strong, b, .cm-strong {
+    color: #c76c6c !important;
+}
+/* Italic Text - Reading and Editor Views */
+.em, em, i, .cm-em {
+    color: #c76c6c !important; /* Replace with your preferred color code */
+}
+
+strong, .cm-s-obsidian span.cm-formatting-strong, .cm-s-obsidian span.cm-strong {
+    color: #c76c6c !important;
+}
+
+.theme-dark { --bold-modifier : 350; }
