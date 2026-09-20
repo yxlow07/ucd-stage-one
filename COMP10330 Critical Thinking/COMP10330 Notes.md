@@ -46,5 +46,8 @@ Benefits
 ### Why Gen AI is not allowed in this module
 GenAI risks:
 - False confidence and bias: Sounds **authoritative** but has **bias** or is **wrong**
-- Reduced inq
+- Reduced inquiries: **Belief** without proof
+- Emotional trust: **Misplaced confidence** in the reliability
+- Ethical concerns: Might deceit or reinforce stereotypes
+- Long term impact: 
 ### Practicals and Weekly Assignments
