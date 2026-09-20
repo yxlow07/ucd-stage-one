@@ -28,3 +28,19 @@ $$
 \text{Evaluating evidence} \to \text{Identifying assumptions} \to \text{Asking better questions} \to \text{Considering multiple perspectives} \to \text{Understanding context} \to \text{Beginning}
 $$
 
+# L2 Reflective Writing
+### What is reflective writing
+- Explore our own thinking: How I reason
+- Challenging assumptions: Question belief
+- Deeper understandings: More view
+- Trains critical thinking: Strengthen the habit
+
+Benefits
+- Reflection and do meaningful action
+- Develop your patience 
+### Skills involved in reflective writing
+- Self-awareness and analysis
+- 
+### Reflective writing during practicals
+### Why Gen AI is not allowed in this module
+### Practicals and Weekly Assignments

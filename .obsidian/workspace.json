@@ -22,6 +22,24 @@
             }
           }
         ]
+      },
+      {
+        "id": "067c962c9a365f14",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "76081196bc2aba6f",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10330 Critical Thinking/Lectures/W1 L2 Reflective writing.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W1 L2 Reflective writing"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -83,7 +101,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "d5cb3437f13ee25c",
@@ -205,9 +224,9 @@
   },
   "active": "a7191a660496e203",
   "lastOpenFiles": [
-    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
-    "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "COMP10330 Critical Thinking/Lectures/W1 L2 Reflective writing.pdf",
+    "COMP10330 Critical Thinking/COMP10330 Notes.md",
+    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "COMP10330 Critical Thinking/Lectures/W1 L1 Intro to Critical Thinking.pdf",
     "COMP10330 Critical Thinking/Practicals/~$actical 1.odt",
     "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
