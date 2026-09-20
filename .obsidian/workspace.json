@@ -6,6 +6,7 @@
       {
         "id": "e4e700fa77517dbf",
         "type": "tabs",
+        "dimension": 50.72115384615385,
         "children": [
           {
             "id": "8ef3a5591ec6d941",
@@ -18,7 +19,14 @@
               "icon": "lucide-file-text",
               "title": "W1 EROs and SLEs"
             }
-          },
+          }
+        ]
+      },
+      {
+        "id": "872d272a656c9253",
+        "type": "tabs",
+        "dimension": 49.27884615384615,
+        "children": [
           {
             "id": "d1909fb6d1272af3",
             "type": "leaf",
@@ -95,7 +103,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "d5cb3437f13ee25c",
@@ -214,10 +223,10 @@
       "pdf-notes:PDF.notes (New blank file)": false
     }
   },
-  "active": "8ef3a5591ec6d941",
+  "active": "d1909fb6d1272af3",
   "lastOpenFiles": [
-    "MATH10200 Matrix Algebra/Notes.md",
     "MATH10200 Matrix Algebra/Lectures/W1 EROs and SLEs.pdf",
+    "MATH10200 Matrix Algebra/Notes.md",
     "MATH10200 Matrix Algebra/Notes/Test.md",
     "COMP10330 Critical Thinking/Practicals/~$actical 1.odt",
     "COMP10330 Critical Thinking/Practicals/~$actical 1 (1).odt",
