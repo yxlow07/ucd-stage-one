@@ -11,12 +11,12 @@
             "id": "47db8e04216464c5",
             "type": "leaf",
             "state": {
-              "type": "blackboard-view",
+              "type": "excalidraw",
               "state": {
-                "file": "MATH10200 Matrix Algebra/Assignments Solutions/sol.blackboard"
+                "file": "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md"
               },
-              "icon": "pencil",
-              "title": "sol"
+              "icon": "excalidraw-icon",
+              "title": "Assignment 2.excalidraw"
             }
           }
         ]
