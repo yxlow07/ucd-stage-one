@@ -49,5 +49,7 @@ GenAI risks:
 - Reduced inquiries: **Belief** without proof
 - Emotional trust: **Misplaced confidence** in the reliability
 - Ethical concerns: Might deceit or reinforce stereotypes
-- Long term impact: 
-### Practicals and Weekly Assignments
+- Long term impact: **Weaken** ability to question info
+# Data visualisation
+### Introduction
+### Data categories 

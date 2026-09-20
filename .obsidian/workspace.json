@@ -33,10 +33,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "COMP10330 Critical Thinking/Lectures/W1 L2 Reflective writing.pdf"
+                "file": "COMP10330 Critical Thinking/Lectures/W2 L3 Data visualisation Presenting information.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W1 L2 Reflective writing"
+              "title": "W2 L3 Data visualisation Presenting information"
             }
           }
         ]
@@ -224,6 +224,7 @@
   },
   "active": "a7191a660496e203",
   "lastOpenFiles": [
+    "COMP10330 Critical Thinking/Lectures/W2 L3 Data visualisation Presenting information.pdf",
     "COMP10330 Critical Thinking/Lectures/W1 L2 Reflective writing.pdf",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
