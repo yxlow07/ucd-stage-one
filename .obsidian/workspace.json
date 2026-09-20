@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "941334307a8ee706",
+        "id": "6ae3473528b44e56",
         "type": "tabs",
         "children": [
           {
-            "id": "9aacf235b36a3574",
+            "id": "df48704049048a02",
             "type": "leaf",
             "state": {
-              "type": "blackboard-view",
-              "state": {
-                "file": "MATH10200 Matrix Algebra/Assignments Solutions/sol.blackboard"
-              },
-              "icon": "pencil",
-              "title": "sol"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -201,10 +199,10 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "9aacf235b36a3574",
+  "active": "dc31148ed18b6654",
   "lastOpenFiles": [
-    "Blackboard/Drawing 1789896415520.blackboard",
     "MATH10200 Matrix Algebra/Assignments Solutions/sol.blackboard",
+    "Blackboard/Drawing 1789896415520.blackboard",
     "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
     "MATH10200 Matrix Algebra/Assignments Solutions/Untitled.md",
     "Blackboard/Drawing 1789896262477.blackboard",
