@@ -5,7 +5,6 @@
 - Consider diff perspectives
 - Understand the claim and its evidences
 - Using informed judgement to shape what we **believe** and **do**
-
 $$
 \begin{array}{l} \\
 \textbf{Process:} \\
@@ -15,7 +14,19 @@ $$
 \end{array}
 \end{array}
 $$
-### Why critical thinking matters in SD
 
+- Critical thinking involves skills and commitment
+- It helps in:
+	1. Making informed judgements
+	2. Values beyond subject matter
+	3. Consider the rights and needs of relevant others
+### Why critical thinking matters in SD
+- Make responsible and ethical decisions
+- Who does the design serve? What data does the system collect, why? What happens if failure occurs?
 ### Skills in critical thinking
+$$
+\begin{array}{l} \\
+\text{Evaluating evidence} 
+\end{array}
+$$
 
