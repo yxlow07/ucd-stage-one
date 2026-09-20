@@ -13,10 +13,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "MATH10200 Matrix Algebra/Lectures/W1 EROs and SLEs.pdf"
+                "file": "MATH10200 Matrix Algebra/Assignments/Assignment_2.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W1 EROs and SLEs"
+              "title": "Assignment_2"
             }
           }
         ]
@@ -200,11 +200,12 @@
       "pdf-notes:PDF.notes (New blank file)": false
     }
   },
-  "active": "b9dc79d740dc6e15",
+  "active": "dc31148ed18b6654",
   "lastOpenFiles": [
+    "MATH10200 Matrix Algebra/Assignments Solutions",
     "MATH10200 Matrix Algebra/Notes.md",
-    "MATH10200 Matrix Algebra/Lectures/W2 Gauss Jordan Algorithm.pdf",
     "MATH10200 Matrix Algebra/Lectures/W1 EROs and SLEs.pdf",
+    "MATH10200 Matrix Algebra/Lectures/W2 Gauss Jordan Algorithm.pdf",
     "MATH10200 Matrix Algebra/Notes/Test.md",
     "COMP10330 Critical Thinking/Practicals/~$actical 1.odt",
     "COMP10330 Critical Thinking/Practicals/~$actical 1 (1).odt",

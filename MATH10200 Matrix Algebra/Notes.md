@@ -30,23 +30,6 @@ Gauss-Jordan puts the matrix in RREF
 > - If a column has a leading, all other entries are 0
 
 *RREF is unique but REF can be non-unique
-
-$$
-\begin{bmatrix}
-1 & 0 & 0 & 0 & 0 \\
-0 & 1 & 0 & 0 & 4 \\
-0 & 0 & 1 & 0 & 0 \\
-0 & 0 & 0 & 1 & 2
-\end{bmatrix}
-$$
-$$ \text{Solution Set: } \{ (0,4,0,2) \} $$
-
-Any variables that can't be cleared is called a leading variables / free variable
-
-SLEs can be 
-- Consistent: Infinite solutions (Free variables exist), One solution (No free variables)
-- Inconsistent: No solutions
-
 $$
 \begin{pmatrix}
 1 & -1 & 1 & 2 & 0 \\
@@ -68,4 +51,20 @@ $$
 0 & -2 & 3 & 5 & 2 \\
 0 & 0 & 2 & 3 & -6
 \end{pmatrix}
+\dots
 $$
+$$
+\begin{bmatrix}
+1 & 0 & 0 & 0 & 0 \\
+0 & 1 & 0 & 0 & 4 \\
+0 & 0 & 1 & 0 & 0 \\
+0 & 0 & 0 & 1 & 2
+\end{bmatrix}
+$$
+$$ \text{Solution Set: } \{ (0,4,0,2) \} $$
+
+Any variables that can't be cleared is called a leading variables / free variable
+
+SLEs can be 
+- Consistent: Infinite solutions (Free variables exist), One solution (No free variables)
+- Inconsistent: No solutions
