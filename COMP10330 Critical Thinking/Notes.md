@@ -25,8 +25,6 @@ $$
 - Who does the design serve? What data does the system collect, why? What happens if failure occurs?
 ### Skills in critical thinking
 $$
-\begin{array}{l} \\
-\text{Evaluating evidence} 
-\end{array}
+\text{Evaluating evidence} \to 
 $$
 
