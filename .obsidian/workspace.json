@@ -11,14 +11,12 @@
             "id": "8ef3a5591ec6d941",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "MATH10200 Matrix Algebra/Notes/Test.md",
-                "mode": "source",
-                "source": false
+                "file": "MATH10200 Matrix Algebra/Lectures/W1 EROs and SLEs.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Test"
+              "icon": "lucide-file-text",
+              "title": "W1 EROs and SLEs"
             }
           }
         ]
@@ -204,6 +202,7 @@
   },
   "active": "8ef3a5591ec6d941",
   "lastOpenFiles": [
+    "MATH10200 Matrix Algebra/Notes/Test.md",
     "COMP10330 Critical Thinking/Practicals/~$actical 1.odt",
     "COMP10330 Critical Thinking/Practicals/~$actical 1 (1).odt",
     "test.exe",
@@ -216,8 +215,6 @@
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Problem.pdf",
     "COMP10070 Formal Foundations/W1 L2 Propositional Logic.pdf",
     "COMP10070 Formal Foundations/W2 L3 Propositional Logic as a Language.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md",
-    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 1 Problem.pdf",
-    "MATH10200 Matrix Algebra/Notes/Test.md"
+    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md"
   ]
 }
