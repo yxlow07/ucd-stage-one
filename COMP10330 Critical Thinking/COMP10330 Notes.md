@@ -40,7 +40,8 @@ Benefits
 - Develop your patience 
 ### Skills involved in reflective writing
 - Self-awareness and analysis
-- 
-### Reflective writing during practicals
+- Making connections
+- Using evidence to support reflections
+- Write with clarity
 ### Why Gen AI is not allowed in this module
 ### Practicals and Weekly Assignments
