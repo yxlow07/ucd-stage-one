@@ -13,30 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "COMP10330 Critical Thinking/Notes.md",
+                "file": "COMP10330 Critical Thinking/COMP10330 Notes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Notes"
-            }
-          }
-        ]
-      },
-      {
-        "id": "72795a78264508fc",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "967df26f2c96dd19",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10330 Critical Thinking/Lectures/W1 L1 Intro to Critical Thinking.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W1 L1 Intro to Critical Thinking"
+              "title": "COMP10330 Notes"
             }
           }
         ]
@@ -101,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "d5cb3437f13ee25c",
@@ -224,8 +205,10 @@
   },
   "active": "a7191a660496e203",
   "lastOpenFiles": [
+    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
+    "COMP10330 Critical Thinking/COMP10330 Notes.md",
+    "COMP10330 Critical Thinking/Lectures/W1 L2 Reflective writing.pdf",
     "COMP10330 Critical Thinking/Lectures/W1 L1 Intro to Critical Thinking.pdf",
-    "COMP10330 Critical Thinking/Notes.md",
     "COMP10330 Critical Thinking/Practicals/~$actical 1.odt",
     "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
     "MATH10200 Matrix Algebra/Assignments Solutions/sol.blackboard",
@@ -235,10 +218,8 @@
     "MATH10200 Matrix Algebra/Assignments Solutions/Ass2.canvas",
     "MATH10200 Matrix Algebra/Assignments Solutions/Drawing 1789896262477.blackboard",
     "Blackboard",
-    "MATH10200 Matrix Algebra/Notes.md",
     "MATH10200 Matrix Algebra/Assignments/Assignment_2.pdf",
     "MATH10200 Matrix Algebra/Assignments Solutions",
-    "MATH10200 Matrix Algebra/Lectures/W1 EROs and SLEs.pdf",
     "MATH10200 Matrix Algebra/Notes/Test.md",
     "COMP10110 Computer Programming I/Practical/Practical 1/manual_linking.md",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md"
