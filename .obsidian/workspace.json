@@ -4,19 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "c38e5124befc687a",
+        "id": "941334307a8ee706",
         "type": "tabs",
         "children": [
           {
-            "id": "583852013425dede",
+            "id": "9aacf235b36a3574",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "blackboard-view",
               "state": {
-                "file": "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md"
+                "file": "MATH10200 Matrix Algebra/Assignments Solutions/sol.blackboard"
               },
-              "icon": "excalidraw-icon",
-              "title": "Assignment 2.excalidraw"
+              "icon": "pencil",
+              "title": "sol"
             }
           }
         ]
@@ -201,11 +201,17 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "583852013425dede",
+  "active": "9aacf235b36a3574",
   "lastOpenFiles": [
-    "MATH10200 Matrix Algebra/Notes.md",
+    "Blackboard/Drawing 1789896415520.blackboard",
+    "MATH10200 Matrix Algebra/Assignments Solutions/sol.blackboard",
     "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
-    "Untitled.canvas",
+    "MATH10200 Matrix Algebra/Assignments Solutions/Untitled.md",
+    "Blackboard/Drawing 1789896262477.blackboard",
+    "MATH10200 Matrix Algebra/Assignments Solutions/Ass2.canvas",
+    "MATH10200 Matrix Algebra/Assignments Solutions/Drawing 1789896262477.blackboard",
+    "Blackboard",
+    "MATH10200 Matrix Algebra/Notes.md",
     "MATH10200 Matrix Algebra/Assignments/Assignment_2.pdf",
     "MATH10200 Matrix Algebra/Assignments Solutions",
     "MATH10200 Matrix Algebra/Lectures/W1 EROs and SLEs.pdf",
@@ -213,11 +219,7 @@
     "MATH10200 Matrix Algebra/Notes/Test.md",
     "COMP10330 Critical Thinking/Practicals/~$actical 1.odt",
     "COMP10330 Critical Thinking/Practicals/~$actical 1 (1).odt",
-    "test.exe",
-    "test.c",
     "COMP10110 Computer Programming I/Practical/Practical 1/manual_linking.md",
-    "COMP10110 Computer Programming I/Lectures/W2 L4 Math, Scanf, Constants and Naming Conventions.pdf",
-    "COMP10110 Computer Programming I/Lectures/W2 L3 Basic Programmes and IO.pdf",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md"
   ]
 }
