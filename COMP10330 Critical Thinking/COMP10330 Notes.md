@@ -44,4 +44,7 @@ Benefits
 - Using evidence to support reflections
 - Write with clarity
 ### Why Gen AI is not allowed in this module
+GenAI risks:
+- False confidence and bias: Sounds **authoritative** but has **bias** or is **wrong**
+- Reduced inq
 ### Practicals and Weekly Assignments
