@@ -14,10 +14,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "MATH10200 Matrix Algebra/Lectures/W1 EROs and SLEs.pdf"
+                "file": "MATH10200 Matrix Algebra/Lectures/W2 Gauss Jordan Algorithm.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W1 EROs and SLEs"
+              "title": "W2 Gauss Jordan Algorithm"
             }
           }
         ]
@@ -225,6 +225,7 @@
   },
   "active": "d1909fb6d1272af3",
   "lastOpenFiles": [
+    "MATH10200 Matrix Algebra/Lectures/W2 Gauss Jordan Algorithm.pdf",
     "MATH10200 Matrix Algebra/Lectures/W1 EROs and SLEs.pdf",
     "MATH10200 Matrix Algebra/Notes.md",
     "MATH10200 Matrix Algebra/Notes/Test.md",

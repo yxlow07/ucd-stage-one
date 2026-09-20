@@ -3,23 +3,41 @@ Gaussian elimination -> Gauss-Jordan algorithm
 
 > A pair of ($x_{0}, y_{0}$) is a solution of ($ax+by=c$) if it makes the equation true. The set of all solutions of a linear equation is called solution set
 
-ERO operations
+#### ERO operations
 - Multiply an equation by a non-zero constant
 - Add equation to another equation
 - Interchange two rows
 
 > Back substitution: Iteratively substitute the values back in when matrix is in REF
 
-REF
+#### REF
 - First non-zero entry in each row is 1 (pivot)
 - If column has a pivot, then everything else is 0 below the pivot
 - Pivots move from left to right
 - All zeroed rows are grouped at the bottom
-
 $$
 \begin{bmatrix}
 1 & 0 & 2 & 1 \\
 0 & 0 & 1 & 2 \\
 0 & 0 & 0 & 0
 \end{bmatrix}
+$$
+
+# W2 Gauss Jordan and RREF
+Gauss-Jordan puts the matrix in RREF
+> A matrix is in reduced row-echelon form (RREF) if
+> - It's in REF
+> - If a column has a leading, all other entries are 0
+
+*RREF is unique but REF can be non-unique
+
+$$
+\begin{bmatrix}
+1 & 0 & 0 & 0 & 0 \\
+0 & 1 & 0 & 0 & 4 \\
+0 & 0 & 1 & 0 & 0 \\
+0 & 0 & 0 & 1 & 2
+\end{bmatrix}
+
+Solution Set: \{ (0,4,0,2) \}
 $$
