@@ -52,4 +52,6 @@ GenAI risks:
 - Long term impact: **Weaken** ability to question info
 # Data visualisation
 ### Introduction
-### Data categories 
+> Definition: Facilitating understandings, communicating meaning, framing problems and solutions, supporting and accelerating decision making
+### Data categories and sources
+### Interfaces for data visualizations
