@@ -101,8 +101,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "d5cb3437f13ee25c",
@@ -222,12 +221,13 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "a7191a660496e203",
+  "active": "dc31148ed18b6654",
   "lastOpenFiles": [
+    "COMP10330 Critical Thinking/img/Pasted image 20260920114944.png",
     "COMP10330 Critical Thinking/img/Pasted image 20260920114918.png",
+    "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "COMP10330 Critical Thinking/img",
     "COMP10330 Critical Thinking/Lectures/W2 L3 Data visualisation Presenting information.pdf",
-    "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "COMP10330 Critical Thinking/Lectures/W1 L2 Reflective writing.pdf",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "COMP10330 Critical Thinking/Lectures/W1 L1 Intro to Critical Thinking.pdf",
