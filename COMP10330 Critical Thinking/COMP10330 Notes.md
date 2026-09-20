@@ -53,5 +53,9 @@ GenAI risks:
 # Data visualisation
 ### Introduction
 > Definition: Facilitating understandings, communicating meaning, framing problems and solutions, supporting and accelerating decision making
+
+#### Horrible Visuals
+![[Pasted image 20260920114918.png]]
+
 ### Data categories and sources
 ### Interfaces for data visualizations
