@@ -15,3 +15,8 @@ REF
 - If column has a pivot, then everything else is 0 below the pivot
 - Pivots move from left to right
 - All zeroed rows are grouped at the bottom
+$$
+\begin{matrix}
+
+\end{matrix}
+$$
