@@ -22,6 +22,24 @@
             }
           }
         ]
+      },
+      {
+        "id": "72795a78264508fc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "967df26f2c96dd19",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10330 Critical Thinking/Lectures/W1 L1 Intro to Critical Thinking.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W1 L1 Intro to Critical Thinking"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -83,7 +101,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "d5cb3437f13ee25c",
@@ -220,7 +239,6 @@
     "MATH10200 Matrix Algebra/Assignments/Assignment_2.pdf",
     "MATH10200 Matrix Algebra/Assignments Solutions",
     "MATH10200 Matrix Algebra/Lectures/W1 EROs and SLEs.pdf",
-    "MATH10200 Matrix Algebra/Lectures/W2 Gauss Jordan Algorithm.pdf",
     "MATH10200 Matrix Algebra/Notes/Test.md",
     "COMP10110 Computer Programming I/Practical/Practical 1/manual_linking.md",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md"
