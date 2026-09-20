@@ -25,6 +25,6 @@ $$
 - Who does the design serve? What data does the system collect, why? What happens if failure occurs?
 ### Skills in critical thinking
 $$
-\text{Evaluating evidence} \to 
+\text{Evaluating evidence} \to \text{Identifying assumptions} \to \text{Asking better questions} \to \text{Considering multiple perspectives} \to \text{Understanding context} \to \text{Beginning}
 $$
 
