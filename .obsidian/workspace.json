@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "1079d82f029e3b9c",
+        "id": "ee1fae2a61dc2cd8",
         "type": "tabs",
         "children": [
           {
-            "id": "b9c538062081d34f",
+            "id": "a7191a660496e203",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Assignment 2.excalidraw"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -201,8 +199,9 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "b9c538062081d34f",
+  "active": "a7191a660496e203",
   "lastOpenFiles": [
+    "COMP10330 Critical Thinking/Practicals/~$actical 1.odt",
     "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
     "MATH10200 Matrix Algebra/Assignments Solutions/sol.blackboard",
     "Blackboard/Drawing 1789896415520.blackboard",
@@ -217,7 +216,6 @@
     "MATH10200 Matrix Algebra/Lectures/W1 EROs and SLEs.pdf",
     "MATH10200 Matrix Algebra/Lectures/W2 Gauss Jordan Algorithm.pdf",
     "MATH10200 Matrix Algebra/Notes/Test.md",
-    "COMP10330 Critical Thinking/Practicals/~$actical 1.odt",
     "COMP10110 Computer Programming I/Practical/Practical 1/manual_linking.md",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md"
   ]
