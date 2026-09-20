@@ -1,0 +1,29 @@
+/* H1 */
+h1, .cm-header-1, .cm-formatting-header-1 {
+  color: #e06c75 !important;
+}
+
+/* H2 */
+h2, .cm-header-2, .cm-formatting-header-2 {
+  color: #d19a66 !important;
+}
+
+/* H3 */
+h3, .cm-header-3, .cm-formatting-header-3 {
+  color: #e5c07b !important;
+}
+
+/* H4 */
+h4, .cm-header-4, .cm-formatting-header-4 {
+  color: #98c379 !important;
+}
+
+/* H5 */
+h5, .cm-header-5, .cm-formatting-header-5 {
+  color: #56b6c2 !important;
+}
+
+/* H6 */
+h6, .cm-header-6, .cm-formatting-header-6 {
+  color: #c678dd !important;
+}

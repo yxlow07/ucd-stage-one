@@ -63,5 +63,13 @@ GenAI risks:
 - Qualitative or non-numerical: Reviews, opinions, ...
 - Temporal: Trends, timelines, ...
 - Spatial: Maps, location-data, ...
-
+#### Sources
+- User-generated data: Surveys, reviews, ...
+- APIs
+- Sensors / IOTs
+- Web scraping
+- Government data
 ### Interfaces for data visualizations
+- VR
+- AR (Tangible technology)
+- Graphical representations
