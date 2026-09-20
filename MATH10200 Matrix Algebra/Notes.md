@@ -38,6 +38,11 @@ $$
 0 & 0 & 1 & 0 & 0 \\
 0 & 0 & 0 & 1 & 2
 \end{bmatrix}
-
-Solution Set: \{ (0,4,0,2) \}
 $$
+$$ \text{Solution Set: } \{ (0,4,0,2) \} $$
+
+Any variables that can't be cleared is called a leading variables / free variable
+
+SLEs can be 
+- Consistent: Infinite solutions (Free variables exist), One solution (No free variables)
+- Inconsistent: No solutions

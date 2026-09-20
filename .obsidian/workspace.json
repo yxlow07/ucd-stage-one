@@ -4,31 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "e4e700fa77517dbf",
+        "id": "7d225b7697aaa781",
         "type": "tabs",
-        "dimension": 50.72115384615385,
         "children": [
           {
-            "id": "8ef3a5591ec6d941",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "MATH10200 Matrix Algebra/Lectures/W2 Gauss Jordan Algorithm.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W2 Gauss Jordan Algorithm"
-            }
-          }
-        ]
-      },
-      {
-        "id": "872d272a656c9253",
-        "type": "tabs",
-        "dimension": 49.27884615384615,
-        "children": [
-          {
-            "id": "d1909fb6d1272af3",
+            "id": "b9dc79d740dc6e15",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -103,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "d5cb3437f13ee25c",
@@ -223,11 +202,11 @@
       "pdf-notes:PDF.notes (New blank file)": false
     }
   },
-  "active": "d1909fb6d1272af3",
+  "active": "b9dc79d740dc6e15",
   "lastOpenFiles": [
+    "MATH10200 Matrix Algebra/Notes.md",
     "MATH10200 Matrix Algebra/Lectures/W2 Gauss Jordan Algorithm.pdf",
     "MATH10200 Matrix Algebra/Lectures/W1 EROs and SLEs.pdf",
-    "MATH10200 Matrix Algebra/Notes.md",
     "MATH10200 Matrix Algebra/Notes/Test.md",
     "COMP10330 Critical Thinking/Practicals/~$actical 1.odt",
     "COMP10330 Critical Thinking/Practicals/~$actical 1 (1).odt",
@@ -239,7 +218,6 @@
     "COMP10110 Computer Programming I/Lectures/W2 L3 Basic Programmes and IO.pdf",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 1 Solution.pdf",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Problem.pdf",
-    "COMP10070 Formal Foundations/W1 L2 Propositional Logic.pdf",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md"
   ]
 }
