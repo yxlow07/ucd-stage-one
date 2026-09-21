@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "c6f044361b9ebd34",
+        "id": "e1a59feb2416344b",
         "type": "tabs",
         "children": [
           {
-            "id": "ff73a08fc4127501",
+            "id": "a0cee5942f4b8e0f",
             "type": "leaf",
             "state": {
-              "type": "native-powerpoint-view",
-              "state": {
-                "file": "COMP10040 Computer Architecture/W1 Introduction The Evolution of Computing Part 1.ppt"
-              },
-              "icon": "presentation",
-              "title": "W1 Introduction The Evolution of Computing Part 1"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -202,20 +200,20 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "ff73a08fc4127501",
+  "active": "a0cee5942f4b8e0f",
   "lastOpenFiles": [
+    "COMP10040 Computer Architecture/~$W2 Introduction The Evolution of Computing Part 1.pptx",
+    "COMP10040 Computer Architecture/W2 Introduction The Evolution of Computing Part 1.pptx",
+    "COMP10040 Computer Architecture/W2 Introduction The Evolution of Computing Part 2.pptx",
+    "COMP10040 Computer Architecture/~$W2 Introduction The Evolution of Computing Part 2.pptx",
+    "COMP10040 Computer Architecture/~$W1 Introduction The Evolution of Computing Part 1.ppt",
+    "COMP10040 Computer Architecture/W1 Introduction The Evolution of Computing Part 1.ppt",
     "COMP10040 Computer Architecture/W2 Climate Crisis.pptx",
     "COMP10110 Computer Programming I/Practical/Practical 2/euclidean_dist.c",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "COMP10330 Critical Thinking/Lectures/W2 L4 Data Visualisation in UIs and Design Choices and Implications.pdf",
     "COMP10110 Computer Programming I/Practical/Practical 2/celcius_to_farenheit.c",
     "COMP10110 Computer Programming I/Practical/Practical 2/secs_to_min.c",
-    "COMP10110 Computer Programming I/Practical/Practical 2/circle.c",
-    "COMP10110 Computer Programming I/Practical/Practical 2/math_ops.c",
-    "COMP10110 Computer Programming I/Practical/Practical 2/main.exe",
-    "COMP10110 Computer Programming I/Practical/Practical 2/main.c",
-    "COMP10110 Computer Programming I/Practical/Practical 2",
-    "COMP10110 Computer Programming I/Practical/New folder",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "COMP10330 Critical Thinking/img/Pasted image 20260920114944.png",
     "COMP10330 Critical Thinking/img/Pasted image 20260920114918.png",
