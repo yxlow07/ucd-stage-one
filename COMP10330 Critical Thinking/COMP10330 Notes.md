@@ -98,4 +98,7 @@ Data presentation choices shape what users *notice* and what *behaviour* or *dec
 - Interactions: Filters, zoom, hover
 ### When data rendered invisible
 
-Missing data: Not all info is collected 
+> Missing data: Not all info is collected or available
+> - Historical data gap: Biased, never collected, etc.
+> - Removed data: Purposefully removed
+> - Hiding comple
