@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "5568bb425f303e95",
+        "id": "c6f044361b9ebd34",
         "type": "tabs",
         "children": [
           {
-            "id": "d7155faa46716696",
+            "id": "ff73a08fc4127501",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -200,8 +200,9 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "d7155faa46716696",
+  "active": "ff73a08fc4127501",
   "lastOpenFiles": [
+    "COMP10040 Computer Architecture/W2 Climate Crisis.pptx",
     "COMP10110 Computer Programming I/Practical/Practical 2/euclidean_dist.c",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "COMP10330 Critical Thinking/Lectures/W2 L4 Data Visualisation in UIs and Design Choices and Implications.pdf",
