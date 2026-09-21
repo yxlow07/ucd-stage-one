@@ -73,3 +73,8 @@ GenAI risks:
 - VR
 - AR (Tangible technology)
 - Graphical representations
+#### Guidelines for interactive visual systems
+- Clear models: Consistency, self-evident and reversible operations
+- Immediate visual feedback
+- Direct manipulation with data
+- Reduce cognitive demand
