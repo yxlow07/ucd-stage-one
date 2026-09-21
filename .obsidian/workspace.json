@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "ee1fae2a61dc2cd8",
+        "id": "af4011d84bd7ac74",
         "type": "tabs",
         "children": [
           {
-            "id": "a7191a660496e203",
+            "id": "636442744e2f72d6",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -22,17 +22,15 @@
             }
           },
           {
-            "id": "0aeea50915df2f41",
+            "id": "427839590e917a5e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "MATH10200 Matrix Algebra/MATH10200 Notes.md",
-                "mode": "source",
-                "source": false
+                "file": "COMP10330 Critical Thinking/Lectures/W2 L4 Data Visualisation in UIs and Design Choices and Implications.pdf"
               },
-              "icon": "lucide-file",
-              "title": "MATH10200 Notes"
+              "icon": "lucide-file-text",
+              "title": "W2 L4 Data Visualisation in UIs and Design Choices and Implications"
             }
           }
         ]
@@ -217,12 +215,17 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "a7191a660496e203",
+  "active": "636442744e2f72d6",
   "lastOpenFiles": [
-    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
-    "COMP10330 Critical Thinking/COMP10330 Notes.md",
+    "COMP10330 Critical Thinking/Practicals/~WRL0026.tmp",
+    "COMP10330 Critical Thinking/Practicals/~WRD4040.tmp",
+    "COMP10330 Critical Thinking/Practicals/~WRL0132.tmp",
+    "COMP10330 Critical Thinking/Practicals/~WRD0046.tmp",
     "COMP10330 Critical Thinking/Lectures/W2 L4 Data Visualisation in UIs and Design Choices and Implications.pdf",
+    "COMP10330 Critical Thinking/COMP10330 Notes.md",
+    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "COMP10330 Critical Thinking/Lectures/W2 L3 Data visualisation Presenting information.pdf",
+    "COMP10330 Critical Thinking/Practicals/~$actical 2.docx",
     "COMP10330 Critical Thinking/img/Pasted image 20260920114944.png",
     "COMP10330 Critical Thinking/img/Pasted image 20260920114918.png",
     "COMP10330 Critical Thinking/img",
@@ -230,12 +233,8 @@
     "COMP10330 Critical Thinking/Lectures/W1 L1 Intro to Critical Thinking.pdf",
     "COMP10330 Critical Thinking/Practicals/~$actical 1.odt",
     "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
-    "MATH10200 Matrix Algebra/Assignments Solutions/sol.blackboard",
-    "Blackboard/Drawing 1789896415520.blackboard",
     "MATH10200 Matrix Algebra/Assignments Solutions/Untitled.md",
-    "Blackboard/Drawing 1789896262477.blackboard",
     "MATH10200 Matrix Algebra/Assignments Solutions/Ass2.canvas",
-    "MATH10200 Matrix Algebra/Assignments Solutions/Drawing 1789896262477.blackboard",
     "MATH10200 Matrix Algebra/Notes/Test.md",
     "COMP10110 Computer Programming I/Practical/Practical 1/manual_linking.md",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md"
