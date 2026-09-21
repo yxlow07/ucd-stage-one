@@ -6,7 +6,7 @@
       {
         "id": "ee1fae2a61dc2cd8",
         "type": "tabs",
-        "dimension": 57.03125,
+        "dimension": 50.36057692307693,
         "children": [
           {
             "id": "a7191a660496e203",
@@ -36,13 +36,12 @@
               "title": "MATH10200 Notes"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       },
       {
         "id": "067c962c9a365f14",
         "type": "tabs",
-        "dimension": 42.96875,
+        "dimension": 49.63942307692308,
         "children": [
           {
             "id": "76081196bc2aba6f",
@@ -239,10 +238,10 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "0aeea50915df2f41",
+  "active": "a7191a660496e203",
   "lastOpenFiles": [
-    "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
+    "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "COMP10330 Critical Thinking/Lectures/W2 L4 Data Visualisation in UIs and Design Choices and Implications.pdf",
     "COMP10330 Critical Thinking/Lectures/W2 L3 Data visualisation Presenting information.pdf",
     "COMP10330 Critical Thinking/img/Pasted image 20260920114944.png",

@@ -82,6 +82,13 @@ GenAI risks:
 # L4 Data Visualisation Part 2
 ### From raw data > Information > Insight
 
+> Raw data: Data that has not been processed or analysed
+> Information: Processed data, presented in way which is meaningful and helps understanding
+> Insight: Interpreted information, communicated to support decision and actions
+
+Design choice: Which level of data is presented to the user?
+
 ### Creating meaning and presenting information in UIs
+
 
 ### When data rendered invisible
