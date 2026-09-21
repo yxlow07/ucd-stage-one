@@ -53,8 +53,7 @@ GenAI risks:
 # L3 Data Visualisation Part 1
 ### Introduction
 
-> Data Visualization
-> Definition: Facilitating understandings, communicating meaning, framing problems and solutions, supporting and accelerating decision making
+> **Data Visualization**: Facilitating understandings, communicating meaning, framing problems and solutions, supporting and accelerating decision making
 
 #### Horrible Visuals
 ![[Pasted image 20260920114918.png]]
@@ -112,4 +111,4 @@ Data presentation choices shape what users *notice* and what *behaviour* or *dec
 
 #### Diversity doesn't mean truthful representation
 - If datasets are diverse, presentation reduce visibility
-- Diversity is
+- Diversity is supported/limited by design choices -> becomes hidden, simplified or stereotyped

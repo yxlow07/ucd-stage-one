@@ -6,7 +6,6 @@
       {
         "id": "ee1fae2a61dc2cd8",
         "type": "tabs",
-        "dimension": 50.36057692307693,
         "children": [
           {
             "id": "a7191a660496e203",
@@ -34,25 +33,6 @@
               },
               "icon": "lucide-file",
               "title": "MATH10200 Notes"
-            }
-          }
-        ]
-      },
-      {
-        "id": "067c962c9a365f14",
-        "type": "tabs",
-        "dimension": 49.63942307692308,
-        "children": [
-          {
-            "id": "76081196bc2aba6f",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10330 Critical Thinking/Lectures/W2 L4 Data Visualisation in UIs and Design Choices and Implications.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W2 L4 Data Visualisation in UIs and Design Choices and Implications"
             }
           }
         ]
