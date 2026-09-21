@@ -50,7 +50,7 @@ GenAI risks:
 - Emotional trust: **Misplaced confidence** in the reliability
 - Ethical concerns: Might deceit or reinforce stereotypes
 - Long term impact: **Weaken** ability to question info
-# L3 Data visualisation
+# L3 Data Visualisation Part 1
 ### Introduction
 > Definition: Facilitating understandings, communicating meaning, framing problems and solutions, supporting and accelerating decision making
 
@@ -78,3 +78,10 @@ GenAI risks:
 - Immediate visual feedback
 - Direct manipulation with data
 - Reduce cognitive demand
+
+# L4 Data Visualisation Part 2
+### From raw data > Information > Insight
+
+### Creating meaning and presenting information in UIs
+
+### When data rendered invisible

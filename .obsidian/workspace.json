@@ -6,6 +6,7 @@
       {
         "id": "ee1fae2a61dc2cd8",
         "type": "tabs",
+        "dimension": 57.03125,
         "children": [
           {
             "id": "a7191a660496e203",
@@ -20,12 +21,28 @@
               "icon": "lucide-file",
               "title": "COMP10330 Notes"
             }
+          },
+          {
+            "id": "0aeea50915df2f41",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "MATH10200 Matrix Algebra/MATH10200 Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "MATH10200 Notes"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "067c962c9a365f14",
         "type": "tabs",
+        "dimension": 42.96875,
         "children": [
           {
             "id": "76081196bc2aba6f",
@@ -33,10 +50,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "COMP10330 Critical Thinking/Lectures/W2 L3 Data visualisation Presenting information.pdf"
+                "file": "COMP10330 Critical Thinking/Lectures/W2 L4 Data Visualisation in UIs and Design Choices and Implications.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W2 L3 Data visualisation Presenting information"
+              "title": "W2 L4 Data Visualisation in UIs and Design Choices and Implications"
             }
           }
         ]
@@ -101,7 +118,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "d5cb3437f13ee25c",
@@ -221,16 +239,16 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "a7191a660496e203",
+  "active": "0aeea50915df2f41",
   "lastOpenFiles": [
+    "COMP10330 Critical Thinking/COMP10330 Notes.md",
+    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "COMP10330 Critical Thinking/Lectures/W2 L4 Data Visualisation in UIs and Design Choices and Implications.pdf",
+    "COMP10330 Critical Thinking/Lectures/W2 L3 Data visualisation Presenting information.pdf",
     "COMP10330 Critical Thinking/img/Pasted image 20260920114944.png",
     "COMP10330 Critical Thinking/img/Pasted image 20260920114918.png",
-    "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "COMP10330 Critical Thinking/img",
-    "COMP10330 Critical Thinking/Lectures/W2 L3 Data visualisation Presenting information.pdf",
     "COMP10330 Critical Thinking/Lectures/W1 L2 Reflective writing.pdf",
-    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "COMP10330 Critical Thinking/Lectures/W1 L1 Intro to Critical Thinking.pdf",
     "COMP10330 Critical Thinking/Practicals/~$actical 1.odt",
     "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
@@ -240,7 +258,6 @@
     "Blackboard/Drawing 1789896262477.blackboard",
     "MATH10200 Matrix Algebra/Assignments Solutions/Ass2.canvas",
     "MATH10200 Matrix Algebra/Assignments Solutions/Drawing 1789896262477.blackboard",
-    "Blackboard",
     "MATH10200 Matrix Algebra/Notes/Test.md",
     "COMP10110 Computer Programming I/Practical/Practical 1/manual_linking.md",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md"

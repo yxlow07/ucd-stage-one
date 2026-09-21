@@ -11,10 +11,12 @@ Gaussian elimination -> Gauss-Jordan algorithm
 > Back substitution: Iteratively substitute the values back in when matrix is in REF
 
 #### REF
-- First non-zero entry in each row is 1 (pivot)
-- If column has a pivot, then everything else is 0 below the pivot
-- Pivots move from left to right
-- All zeroed rows are grouped at the bottom
+
+> - First non-zero entry in each row is 1 (pivot)
+> - If column has a pivot, then everything else is 0 below the pivot
+> - Pivots move from left to right
+> - All zeroed rows are grouped at the bottom
+
 $$
 \begin{bmatrix}
 1 & 0 & 2 & 1 \\
@@ -23,8 +25,15 @@ $$
 \end{bmatrix}
 $$
 
+#### Results of applying EROs
+- If row operations does not cause matrix operation to *"lose information"*, the solution set is the same
+- E.g.
+	- ${}R_{1}\to R_{1}+R_{2}{}$ : Does not lose information, solution set is the same
+	- ${}R_{1}\to R_{2}+R_{3}{}$ : Lose information of ${}R_{1}{}$, solution set is not the same, however new solution set contains the old solution set. ${}Sol_{original} \in Sol_{new}{}$
+	- A pair of SLEs $(A,B)$ have the same solution set if sequence of EROs bring ${}A\to B{}$
 # W2 Gauss Jordan and RREF
 Gauss-Jordan puts the matrix in RREF
+
 > A matrix is in reduced row-echelon form (RREF) if
 > - It's in REF
 > - If a column has a leading, all other entries are 0
@@ -66,5 +75,5 @@ $$ \text{Solution Set: } \{ (0,4,0,2) \} $$
 Any variables that can't be cleared is called a leading variables / free variable
 
 SLEs can be 
-- Consistent: Infinite solutions (Free variables exist), One solution (No free variables)
-- Inconsistent: No solutions
+- **Consistent**: *Infinite* solutions (Free variables exist), *One* solution (No free variables)
+- **Inconsistent**: *No* solutions
