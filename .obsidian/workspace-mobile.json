@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "228aa3907c4bbcf6",
+        "id": "102419a1158ff481",
         "type": "tabs",
         "children": [
           {
-            "id": "47db8e04216464c5",
+            "id": "451e14e84b150e8c",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Assignment 2.excalidraw"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -181,8 +179,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "47db8e04216464c5",
+  "active": "451e14e84b150e8c",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/Practical/Practical 2/celcius_to_farenheit.c",
     "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
     "MATH10200 Matrix Algebra/Notes.md",
     "Untitled.base",
