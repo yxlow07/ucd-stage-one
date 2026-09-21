@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "e1a59feb2416344b",
+        "id": "1528ebb69e2fb8fe",
         "type": "tabs",
         "children": [
           {
-            "id": "a0cee5942f4b8e0f",
+            "id": "c8962495afed5ec3",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -200,13 +200,13 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "a0cee5942f4b8e0f",
+  "active": "c8962495afed5ec3",
   "lastOpenFiles": [
+    "COMP10040 Computer Architecture/W1 Introduction The Evolution of Computing Part 1.pptx",
     "COMP10040 Computer Architecture/W2 Introduction The Evolution of Computing Part 2.pptx",
     "COMP10040 Computer Architecture/~$W2 Introduction The Evolution of Computing Part 2.pptx",
     "COMP10040 Computer Architecture/~$W2 Introduction The Evolution of Computing Part 2.ppt",
     "COMP10040 Computer Architecture/~$W1 Introduction The Evolution of Computing Part 1.ppt",
-    "COMP10040 Computer Architecture/W1 Introduction The Evolution of Computing Part 1.pptx",
     "COMP10040 Computer Architecture/pptF359.tmp",
     "COMP10040 Computer Architecture/~$W2 Introduction The Evolution of Computing Part 1.pptx",
     "COMP10040 Computer Architecture/W2 Introduction The Evolution of Computing Part 1.pptx",
