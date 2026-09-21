@@ -101,4 +101,7 @@ Data presentation choices shape what users *notice* and what *behaviour* or *dec
 > Missing data: Not all info is collected or available
 > - Historical data gap: Biased, never collected, etc.
 > - Removed data: Purposefully removed
-> - Hiding comple
+
+> Strategic invisibility: When UI hides/simplifies info
+> - Hiding complexity: No clutter (Diff from omit context)
+
