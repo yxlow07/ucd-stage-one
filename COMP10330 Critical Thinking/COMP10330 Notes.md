@@ -109,3 +109,7 @@ Data presentation choices shape what users *notice* and what *behaviour* or *dec
 - Default settings are what most user see and trust
 - Filters help highlight data
 - Defaults create bias of "normal" and "other"
+
+#### Diversity doesn't mean truthful representation
+- If datasets are diverse, presentation reduce visibility
+- Diversity is
