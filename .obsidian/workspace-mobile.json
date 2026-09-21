@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "14000ba0ca14fbae",
+        "id": "35e1bfb71ea03144",
         "type": "tabs",
         "children": [
           {
-            "id": "18a891d9eb591a46",
+            "id": "4407aa555b2d2ec6",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -179,8 +179,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "18a891d9eb591a46",
+  "active": "4407aa555b2d2ec6",
   "lastOpenFiles": [
+    "COMP10040 Computer Architecture/W1 Introduction The Evolution of Computing Part 1.pptx",
+    "COMP10040 Computer Architecture/W2 Introduction The Evolution of Computing Part 2.pptx",
     "COMP10040 Computer Architecture/W1 Introduction The Evolution of Computing Part 1.ppt",
     "COMP10040 Computer Architecture/W2 Climate Crisis.pptx",
     "COMP10040 Computer Architecture/W2 Introduction The Evolution of Computing Part 2.ppt",
@@ -192,8 +194,6 @@
     "Untitled.canvas",
     "HandLayers 导出/20260918-131338-W2 Tutorial 1 Solution/W2 Tutorial 1 Solution-带批注.pdf",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 1 Solution.pdf",
-    "HandLayers 导出/20260918-131338-W2 Tutorial 1 Solution",
-    "HandLayers 导出",
-    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Problem.pdf"
+    "HandLayers 导出/20260918-131338-W2 Tutorial 1 Solution"
   ]
 }
