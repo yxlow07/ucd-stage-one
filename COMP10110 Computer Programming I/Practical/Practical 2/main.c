@@ -36,7 +36,8 @@ int main(void)
 	printf("Enter a radius:\n");
 	scanf("%lf", &r);
 
-    area = M_PI
+    area = M_PI * 2.0 * r;
+    volume = 4.0 / 3.0 * M_PI * r 
 	
 	/** Write your code here **/
 	
