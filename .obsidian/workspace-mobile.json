@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "102419a1158ff481",
+        "id": "14000ba0ca14fbae",
         "type": "tabs",
         "children": [
           {
-            "id": "451e14e84b150e8c",
+            "id": "18a891d9eb591a46",
             "type": "leaf",
             "state": {
-              "type": "native-powerpoint-view",
-              "state": {
-                "file": "COMP10040 Computer Architecture/W1 Introduction The Evolution of Computing Part 1.ppt"
-              },
-              "icon": "presentation",
-              "title": "W1 Introduction The Evolution of Computing Part 1"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -181,11 +179,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "451e14e84b150e8c",
+  "active": "18a891d9eb591a46",
   "lastOpenFiles": [
+    "COMP10040 Computer Architecture/W1 Introduction The Evolution of Computing Part 1.ppt",
     "COMP10040 Computer Architecture/W2 Climate Crisis.pptx",
     "COMP10040 Computer Architecture/W2 Introduction The Evolution of Computing Part 2.ppt",
-    "COMP10040 Computer Architecture/W1 Introduction The Evolution of Computing Part 1.ppt",
     "COMP10110 Computer Programming I/Practical/Practical 2/celcius_to_farenheit.c",
     "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
     "MATH10200 Matrix Algebra/Notes.md",
