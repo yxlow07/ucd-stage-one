@@ -69,7 +69,7 @@ GenAI risks:
 - Sensors / IOTs
 - Web scraping
 - Government data
-### Interfaces for data visualizations
+### Interfaces for data visualisations
 - VR
 - AR (Tangible technology)
 - Graphical representations
