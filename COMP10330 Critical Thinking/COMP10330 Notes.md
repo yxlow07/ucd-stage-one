@@ -92,5 +92,6 @@ Design choice: Which level of data is presented to the user? When?
 
 ### Creating meaning and presenting information in UIs
 
-- Data presentation choices shape what users *notice* and what
+Data presentation choices shape what users *notice* and what *behaviour* or *decisions* are made
+- 
 ### When data rendered invisible
