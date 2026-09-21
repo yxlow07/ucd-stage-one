@@ -93,5 +93,9 @@ Design choice: Which level of data is presented to the user? When?
 ### Creating meaning and presenting information in UIs
 
 Data presentation choices shape what users *notice* and what *behaviour* or *decisions* are made
-- 
+- Color and semiotics: State, issue, urgency or severity
+- Font size, layout, density, labels
+- Interactions: Filters, zoom, hover
 ### When data rendered invisible
+
+Missing data: Not all info is collected 
