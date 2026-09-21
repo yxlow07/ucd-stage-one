@@ -52,6 +52,8 @@ GenAI risks:
 - Long term impact: **Weaken** ability to question info
 # L3 Data Visualisation Part 1
 ### Introduction
+
+> Data Visualization
 > Definition: Facilitating understandings, communicating meaning, framing problems and solutions, supporting and accelerating decision making
 
 #### Horrible Visuals
@@ -86,9 +88,9 @@ GenAI risks:
 > Information: Processed data, presented in way which is meaningful and helps understanding
 > Insight: Interpreted information, communicated to support decision and actions
 
-Design choice: Which level of data is presented to the user?
+Design choice: Which level of data is presented to the user? When?
 
 ### Creating meaning and presenting information in UIs
 
-
+- Data presentation choices shape what users *notice* and what
 ### When data rendered invisible
