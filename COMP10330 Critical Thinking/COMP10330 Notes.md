@@ -84,7 +84,7 @@ GenAI risks:
 # L4 Data Visualisation Part 2
 ### From raw data > Information > Insight
 
-> Raw data: Data that has not been processed or analysed
+> **Raw data**: Data that has not been processed or analysed
 > Information: Processed data, presented in way which is meaningful and helps understanding
 > Insight: Interpreted information, communicated to support decision and actions
 
@@ -98,10 +98,14 @@ Data presentation choices shape what users *notice* and what *behaviour* or *dec
 - Interactions: Filters, zoom, hover
 ### When data rendered invisible
 
-> Missing data: Not all info is collected or available
+> **Missing data**: Not all info is collected or available
 > - Historical data gap: Biased, never collected, etc.
 > - Removed data: Purposefully removed
 
-> Strategic invisibility: When UI hides/simplifies info
+> **Strategic invisibility**: When UI hides/simplifies info
 > - Hiding complexity: No clutter (Diff from omit context)
 
+#### Why is it good to do strategic invisibility?
+- Default settings are what most user see and trust
+- Filters help highlight data
+- Defaults create bias of "normal" and "other"
