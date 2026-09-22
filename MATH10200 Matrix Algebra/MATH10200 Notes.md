@@ -78,4 +78,48 @@ SLEs can be
 - **Consistent**: *Infinite* solutions (Free variables exist), *One* solution (No free variables)
 - **Inconsistent**: *No* solutions
 
+## Additional Note
+$$
+\begin{array}\\
+\text{Problem: Find values of a where the SLEs has a solution} \\
+\begin{pmatrix}
+a & 1 & 1 \\
+2 & a-1 & 1
+\end{pmatrix} \\ \\
+\text{Solution:}
+\end{array}
+$$
+$$
+\begin{pmatrix}
+a & 1 & 1 \\
+2 & a-1 & 1
+\end{pmatrix}
+\xrightarrow{R_{1}\leftrightarrow R_{2}}
+\begin{pmatrix}
+2 & a-1 & 1 \\
+a & 1 & 1
+\end{pmatrix}
+\xrightarrow{\begin{array}\\R_{2}-\frac{a}{2}R_{1}\\{\frac{1}{2}R_{1}}\end{array}}
+\begin{pmatrix}
+1 & \frac{a-1}{2} & \frac{1}{2} \\
+0 & \frac{{2-a^2+a}}{2} & \frac{{2-a}}{2}
+\end{pmatrix}
+$$
+$$
+\begin{array}\\
+\xrightarrow{2R_{2}}
+\begin{pmatrix}
+1 & \frac{{a-1}}{2} & \frac{1}{2} \\
+0 & 2-a^2+a & 2-a
+\end{pmatrix} \\ \\
+\text{To find when the matrix has no solutions, we use the condition that } 0=c, c \in \mathbb{R} \text{ has no solution if } 2-a \neq 0 \\ \\
+2-a^2+1 \neq 0 \\
+a^2-a-2 \neq 0 \\
+(a-2)(a+1) \neq 0 \\
+a\neq2,a\neq-1 \\
+ \\
+\text{So by substituting }a=2 \text{ and } a=-1, \text{We find that when }a=2, 0=0, \infty \text{ solutions, } a=-1 \text{ yields no solutions}
+\end{array}
+$$
+
 # W3 Network Flow
