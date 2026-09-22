@@ -107,7 +107,7 @@ a & 1 & 1
 $$
 $$
 \begin{array}\\
-\xrightarrow{2R_{2}}
+\dots \xrightarrow{2R_{2}}
 \begin{pmatrix}
 1 & \frac{{a-1}}{2} & \frac{1}{2} \\
 0 & 2-a^2+a & 2-a
