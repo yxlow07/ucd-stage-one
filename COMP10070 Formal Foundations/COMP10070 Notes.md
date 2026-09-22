@@ -6,3 +6,4 @@
 | T   | F   | T   | T    | T     | T            |
 | F   | T   | F   | F    | T     | T            |
 | F   | F   | T   | F    | F     | T            |
+for ⇒, the only case that it will be false is T implies F, the rest is T
