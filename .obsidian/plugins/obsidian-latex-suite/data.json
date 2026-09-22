@@ -21,7 +21,7 @@
   "mathPreviewPositionIsAbove": true,
   "mathPreviewCursor": "▶",
   "mathPreviewBracketHighlighting": false,
-  "mathPreviewLivePreviewDisplay": false,
+  "mathPreviewLivePreviewDisplay": true,
   "autofractionEnabled": true,
   "autofractionSymbol": "\\frac",
   "autofractionBreakingChars": "+-=\t",
