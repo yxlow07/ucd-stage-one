@@ -1,5 +1,5 @@
 # L5 Propositional Logic and Truth Tables
 
-| p   | q   | p^  |
-| --- | --- | --- |
-|     |     |     |
+| p   | q   | ¬q  | p^¬q |     |
+| --- | --- | --- | ---- | --- |
+|     |     |     |      |     |
