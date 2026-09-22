@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "d74bae3bdf173540",
+        "id": "77c3def9f9093faf",
         "type": "tabs",
         "children": [
           {
-            "id": "6296adc9dcde8131",
+            "id": "c7675725cb2a4d6c",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -19,18 +19,6 @@
               },
               "icon": "lucide-file",
               "title": "MATH10200 Notes"
-            }
-          },
-          {
-            "id": "567cef3f5eedcab0",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Lectures/W2 L3 Propositional Logic as a Language.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W2 L3 Propositional Logic as a Language"
             }
           }
         ]
@@ -216,10 +204,12 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "6296adc9dcde8131",
+  "active": "c7675725cb2a4d6c",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Lectures/W2 L3 Propositional Logic as a Language.pdf",
+    "MATH10200 Matrix Algebra/Lectures/W3 Network Flow.pdf",
+    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
+    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Lectures/W3 L5 Propositional Logic and Truth Tables.pdf",
     "COMP10070 Formal Foundations/Lectures/W1 L2 Propositional Logic.pdf",
     "COMP10070 Formal Foundations/Lectures/W1 L1 Introduction to Formal Foundation.pdf",
@@ -228,9 +218,7 @@
     "COMP10330 Critical Thinking/Lectures/W3 L5 Consent and Big Data 1.pdf",
     "COMP10110 Computer Programming I/Practical/Practical 2/math_ops.c",
     "COMP10040 Computer Architecture/W1 Introduction The Evolution of Computing Part 1.pptx",
-    "COMP10040 Computer Architecture/W2 Introduction The Evolution of Computing Part 2.pptx",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
-    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "COMP10330 Critical Thinking/img/Pasted image 20260920114944.png",
     "COMP10330 Critical Thinking/img/Pasted image 20260920114918.png",
     "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
