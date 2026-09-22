@@ -36,7 +36,7 @@ Gauss-Jordan puts the matrix in RREF
 
 > A matrix is in reduced row-echelon form (RREF) if
 > - It's in REF
-> - If a column has a leading, all other entries are 0
+> - If a column has a leading, all other entries are 0 (Everything above a leading 1 is zero'able)
 
 *RREF is unique but REF can be non-unique
 $$
@@ -77,3 +77,5 @@ Any variables that can't be cleared is called a leading variables / free variabl
 SLEs can be 
 - **Consistent**: *Infinite* solutions (Free variables exist), *One* solution (No free variables)
 - **Inconsistent**: *No* solutions
+
+# W3 Network Flow
