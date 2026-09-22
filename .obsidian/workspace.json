@@ -20,6 +20,18 @@
               "icon": "lucide-file",
               "title": "COMP10070 Notes"
             }
+          },
+          {
+            "id": "567cef3f5eedcab0",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Lectures/W2 L3 Propositional Logic as a Language.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W2 L3 Propositional Logic as a Language"
+            }
           }
         ]
       }
@@ -206,11 +218,11 @@
   },
   "active": "6296adc9dcde8131",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/Lectures/W2 L3 Propositional Logic as a Language.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Lectures/W3 L5 Propositional Logic and Truth Tables.pdf",
     "COMP10070 Formal Foundations/Lectures/W1 L2 Propositional Logic.pdf",
     "COMP10070 Formal Foundations/Lectures/W1 L1 Introduction to Formal Foundation.pdf",
-    "COMP10070 Formal Foundations/Lectures/W2 L3 Propositional Logic as a Language.pdf",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 1 Solution.pdf",
     "COMP10070 Formal Foundations/Lectures",
     "COMP10330 Critical Thinking/Lectures/W3 L5 Consent and Big Data 1.pdf",
