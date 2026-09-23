@@ -1,3 +1,4 @@
+**Low Yu Xuan 26115598 (23/9/2026)**
 1. For prime proposition *p*, truth table has 2 combinations
 
 | p   |

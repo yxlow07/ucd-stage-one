@@ -27,3 +27,13 @@ h5, .cm-header-5, .cm-formatting-header-5 {
 h6, .cm-header-6, .cm-formatting-header-6 {
   color: #c678dd !important;
 }
+
+/* Applies to Light Mode and PDF Export */
+.theme-light {
+  --table-header-background: #dbdbdb;
+}
+
+/* Applies to Dark Mode */
+.theme-dark {
+  --table-header-background: #2e2e2e; /* Change this to your preferred dark shade */
+}
