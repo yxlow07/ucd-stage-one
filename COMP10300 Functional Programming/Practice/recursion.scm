@@ -26,3 +26,18 @@
             (else (+ (expt n n) (fallingPowers (- n 1))))
     )
 )
+
+(define (lenlist ls)
+    (cond
+        ((null? ls) 0)
+        (else (+ 1 (lenlist (cdr ls))))
+    )
+)
+
+(define (numNum ls)
+    (cond
+        ((null? ls) 0)
+        ((number? (car ls)) (+ 1 (numNum (cdr ls))))
+        (else (numNum (cdr ls)))
+    )
+)
