@@ -49,9 +49,9 @@
     )
 )
 
-(define (mapTo ls func)
+(define (mapTo ls fun)
     (cond
         ((null? ls) '())
-        ((number? (car ls)) (cons (func (car ls)) (mapTo (cdr ls))))
+        ((number? (car ls)) (cons (fun (car ls)) (mapTo (cdr ls) fun)))
     )
 )
