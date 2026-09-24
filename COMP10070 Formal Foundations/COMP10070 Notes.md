@@ -15,3 +15,5 @@
 | T   | F   | F   | F      | F     | T             |
 | F   | T   | T   | T      | T     | T             |
 | F   | F   | T   | T      | T     | T             |
+> In truth tables, all prime propositions **must be** written in **alphabetical order**
+
