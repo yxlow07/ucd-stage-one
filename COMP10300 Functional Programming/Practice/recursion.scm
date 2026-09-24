@@ -41,3 +41,10 @@
         (else (numNum (cdr ls)))
     )
 )
+
+(define (sqNum ls)
+    (cond
+        ((null? ls) '())
+        ((number? (car ls)) (cons (expt (car ls) 2) (sqNum (cdr ls))))
+    )
+)
