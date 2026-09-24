@@ -48,3 +48,10 @@
         ((number? (car ls)) (cons (expt (car ls) 2) (sqNum (cdr ls))))
     )
 )
+
+(define (mapTo ls func)
+    (cond
+        ((null? ls) '())
+        ((number? (car ls)) (cons (func (car ls)) (mapTo (cdr ls))))
+    )
+)
