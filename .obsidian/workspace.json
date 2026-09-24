@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "2903158c36dc3b69",
+        "id": "66420ea9def1f792",
         "type": "tabs",
         "children": [
           {
-            "id": "f8abddcb1500eb36",
+            "id": "2a9a461f496bab72",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "COMP10070 Formal Foundations/COMP10070 Notes.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "COMP10070 Notes"
+              "title": "New tab"
             }
           }
         ]
@@ -204,12 +200,12 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "f8abddcb1500eb36",
+  "active": "2a9a461f496bab72",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Lectures/W3 L6 Transformational Proofs.pdf",
     "COMP10300 Functional Programming/COMP10300 Notes.md",
     "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 2.5 .pdf",
-    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 2.5 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/~$ Tutorial 1 Solution.docx",
@@ -221,7 +217,6 @@
     "COMP10070 Formal Foundations/Lectures/W1 L2 Propositional Logic.pdf",
     "COMP10070 Formal Foundations/Lectures/W1 L1 Introduction to Formal Foundation.pdf",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 1 Solution.pdf",
-    "COMP10070 Formal Foundations/Lectures",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "COMP10330 Critical Thinking/img/Pasted image 20260920114944.png",
     "COMP10330 Critical Thinking/img/Pasted image 20260920114918.png",
