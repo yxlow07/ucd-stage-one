@@ -6,8 +6,8 @@
 | T   | F   | T   | T    | T     | T            |
 | F   | T   | F   | F    | T     | T            |
 | F   | F   | T   | F    | F     | T            |
-for ⇒, the only case that it will be false is T implies F, the rest is T
-
+> Every combinations have a T output, so it is considered a **tautology**
+> for ⇒, the only case that it will be false is T implies F, the rest is T
 
 | p   | q   | ¬p  | ¬p V q | p ⇒ q | p ⇒ q ⇔¬p V q |
 | --- | --- | --- | ------ | ----- | ------------- |
