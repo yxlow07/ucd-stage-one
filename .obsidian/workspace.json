@@ -4,19 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "77c3def9f9093faf",
+        "id": "2903158c36dc3b69",
         "type": "tabs",
         "children": [
           {
-            "id": "c7675725cb2a4d6c",
+            "id": "f8abddcb1500eb36",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 2.5 .pdf"
+                "file": "COMP10300 Functional Programming/COMP10300 Notes.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "W3 Tutorial 2.5"
+              "icon": "lucide-file",
+              "title": "COMP10300 Notes"
             }
           }
         ]
@@ -81,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "d5cb3437f13ee25c",
@@ -203,13 +204,14 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "c7675725cb2a4d6c",
+  "active": "dc31148ed18b6654",
   "lastOpenFiles": [
+    "COMP10300 Functional Programming/COMP10300 Notes.md",
+    "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 2.5 .pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 2.5 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/~$ Tutorial 1 Solution.docx",
-    "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 2.5 .pdf",
     "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 2.5.pdf",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "COMP10070 Formal Foundations/Lectures/W2 L3 Propositional Logic as a Language.pdf",
