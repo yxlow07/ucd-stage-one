@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "cbc7b29942f2d0aa",
+        "id": "66efde119cc8d908",
         "type": "tabs",
         "children": [
           {
-            "id": "ccfb75debc923f45",
+            "id": "0d8b418658b3ecdc",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -200,8 +200,9 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "ccfb75debc923f45",
+  "active": "0d8b418658b3ecdc",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/Lectures/W3 L5 Conditions, floats, operations.pdf",
     "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 2.5 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 3.pdf",
     "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 3 Solution.md",
