@@ -126,3 +126,14 @@ $$
 In a *balanced network*, *in flow* is equal to *out flow*
 To solve the problem, model each question as a graph (vertex and edges), then model as an SLE.
 ![[Pasted image 20260927014642.png]]
+
+
+$$
+\begin{array}\\
+X = 2P + 3K + 5N \\
+Y = P+3K+4N \\
+Z = P+N \\
+ \\
+\text{We want to find combination so it is } 10P + 9K + 10N
+\end{array}
+$$
