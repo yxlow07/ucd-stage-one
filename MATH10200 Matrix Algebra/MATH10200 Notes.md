@@ -147,10 +147,13 @@ R_{1} \leftrightarrow R_{2} \\
 R_{1} \to \frac{1}{3} R_{1}
 \end{array} } \left(
 \begin{array}{ccc|c}
-1 \\
+1 & 1 & 0 & 3 \\
+2 & 1 & 1 & 10 \\
+5 & 4 & 1 & 10
+\end{array} \xrightarrow{ \begin{array}
  \\
 
-\end{array}
+\end{array} } 
 \right)
 \end{array}
 $$
