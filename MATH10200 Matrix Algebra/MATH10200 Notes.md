@@ -189,12 +189,7 @@ $$
 $$
 
 $$
-\left(
-\begin{array}{cccc|c}
-1 & 0 & 0 & -1 & 0 \\
-0 & 1 & -1 & 0 & 0 \\
-0 & 0 & 1 & -\frac{1}{3} & 0 \\
-0 & 0 & 0 & 0 & 0
-\end{array}
-\right)
+$$
+$$
+\left( \begin{array}{cccc\|c} 1 & 0 & 0 & -1 & 0 \\ 0 & 1 & 0 & -\frac{1}{3} & 0 \\ 0 & 0 & 1 & -\frac{1}{3} & 0 \\ 0 & 0 & 0 & 0 & 0 \end{array} \right)
 $$
