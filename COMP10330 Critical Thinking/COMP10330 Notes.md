@@ -183,9 +183,45 @@ Examples:
 	- Understanding, perceptions vary across culture
 	- Individualistic prioritize personal control; collectivist prioritize social benefit over individual
 
+#### How to address digital privacy when developing apps at global scale
+- Build to minimize risk foundationally
+	- Refer to GDPR (EU)
+		- Privacy by default, opt-in instead of opt-out
+		- Data collection minimization
+		- Purposed data collection (Phone for 2FA not used for marketing)
+- Technical safeguarding
+	- End-to-end encryption
+	- privacy enhancing technologies (differential privacy (seeding on ML training))
+	- data localization, no cross-border data transfer
+	- code auditability
+- User empowerment
+	- clear consent given
+	- self service privacy controls
 # L6 Self Tracking Technologies and Impact on Users
 ### Self tracking technologies and quantified self movement
+#### Methods and tools
+- Self tracking process:
+![[Pasted image 20260927225952.png]]
+- Tools:
+	- Notebook
+	- Apps
+	- Wearables
+	- Smart IoT devices
+- Frequency
+	- Continuous
+	- Periodic
 
+![[Pasted image 20260927230046.png|613]]
+
+#### Concerns with self-tracking digital tools
+- Data might not reflect reality: Metrics simplification
+- Identity shaped with numbers: Reducing self to numbers reported
+- Exclusion and inaccurate records: Unequal access to tools and digital literacy
+- Discrimination: Concerns regarding data sharing & privacy
+- Empowerment & pressure: It can motivate, but also create anxiety, guilt, obsessive checking...
 ### Impact of tracking on users' self-knowledge and identity
-
+Impact
+- Makes our life visible: Sleep patterns
+- Supports self-awareness: Moods
+- Foster reflections: habits, trends, behaviours
 ### Balancing potential benefits and risks
