@@ -173,6 +173,15 @@ Examples:
 - Pre-selection
 - Opt-outable? (87 million Facebook profile data collection by British consulting firm Cambridge Analytica w/o consent)
 ### Who gets data privacy? (Global perspective)
+- Protected privacy vary by country and region, i.e. legal protection exists some place (EU GDPR)
+- Limited protections make people more vulnerable to exploitation
+- Unequal access is accentuated by inequities in digital literacy
+- E.g.
+	- EU: Apps respecting GDPR, data collection is optional;
+	- South Korea: App enabled citizens surveillance through real-time tracking (quarantine)
+- Cultural norms & expectations
+	- Understanding, perceptions vary across culture
+	- Individualistic prioritize personal control; collectivist prioritize social benefit over individual
 
 # L6 Self Tracking Technologies and Impact on Users
 ### Self tracking technologies and quantified self movement
