@@ -134,15 +134,46 @@ Identifiable data
 - Any information that can identify a natural person directly (Full name, PPS, email, phone, ...) or indirectly (Post codes, birthdates, IP)
 Non-identifiable data
 - Data from which a natural person cannot be identified, directly or indirectly (Anonymisation) 
-#### Data collection
+#### Data collection sources
 - Social Media: Posts, likes, shares, network (friends etc)
 - Health apps: Steps, HRV, sleep
 - Shopping: Purchase history, loyalty
 - IoT Devices: Voice assistants, home sensors
 - Public infra: CCTV, transport, public Wi-Fi
+#### Data privacy
+- Control over personal data
+- Protection from misuse or unwanted exposure
+- Transparency from collections
+#### Types of data collected
+- Identifying info (Email, phone)
+- Behavioural data (activity, usage, browsing)
+- Health & biometric data (heart rate, sleep)
+- Social & network (friends, followers, interaction)
+- Device & technical (IP, geolocation)
 ### Informed consent for personal data collection and use
+> Definition: Informed consent involves user understanding and agreeing to:
+> - What data is collected
+> - How it is used, shared, stored
+> - Potential risks
 
+Principles: **Clarity** (Understandable by all), **Voluntariness** (no coercion), **Comprehensiveness** (all relevant info provided)
+
+#### Dark patterns
+Design tricks that manipulate users into giving consent
+- Pre-checked box for data sharing
+- Hidden/Hard to find opt-outs
+- Confusing language/menus
+
+Impact:
+- Users think they consent freely, but are actually influenced/constrained
+
+Examples:
+- Forced actions
+- Confirm shaming (*yes, no I prefer to bleed to death*)
+- Pre-selection
+- Opt-outable? (87 million Facebook profile data collection by British consulting firm Cambridge Analytica w/o consent)
 ### Who gets data privacy? (Global perspective)
+
 # L6 Self Tracking Technologies and Impact on Users
 ### Self tracking technologies and quantified self movement
 
