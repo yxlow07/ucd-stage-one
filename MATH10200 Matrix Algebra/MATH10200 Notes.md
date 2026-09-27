@@ -150,10 +150,15 @@ R_{1} \to \frac{1}{3} R_{1}
 1 & 1 & 0 & 3 \\
 2 & 1 & 1 & 10 \\
 5 & 4 & 1 & 10
-\end{array} \xrightarrow{ \begin{array}
- \\
+\end{array}
+\right) \xrightarrow{ \begin{array} \\
+R_{2} - 2R_{1} \\
+R_{3} - 5R_{1}
+\end{array} } \left(
+\begin{array}{ccc|c}
+1 & 1 & 0 & 3 \\
 
-\end{array} } 
+\end{array}
 \right)
 \end{array}
 $$
