@@ -28,5 +28,5 @@
 
 (define (last ls)
     (cond ((null? (cdr ls)) (car (cdr ls)))
-        (else last (cdr ls)))
+        (else (last (cdr ls))))
 )

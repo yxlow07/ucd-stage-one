@@ -224,4 +224,27 @@ Impact
 - Makes our life visible: Sleep patterns
 - Supports self-awareness: Moods
 - Foster reflections: habits, trends, behaviours
+
+Reflection & performance
+- Self-tracking might shift reflection to performing for numbers
+- Self-worth linked to completing goals
+- Sharing data for external validation
+- Motivate & pressure
+
+Cons:
+- Numbers define identity and success (e.g. good day = achieving goals)
+- Dependence on external validation
+- Guilt, anxiety
+
+Gamifications
+- Points, streaks, badges, leaderboards
+- Fun and engaging
+- Causes dependency on reward, choices shaped by apps not user
 ### Balancing potential benefits and risks
+Individual privacy
+- Data rarely stays private (e.g. shared with companies, advertisers, employers, governments...)
+- privacy policy vague and hard to understand
+- E.g.
+	- In US, abortion bans are in place, it can be used as evidence in court proceedings to infer pregnancy loss or termination
+
+> Self-tracking technology: balancing potential for empowering users and risks for their wellbeing, autonomy, and safety.
