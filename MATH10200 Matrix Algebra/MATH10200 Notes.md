@@ -123,7 +123,7 @@ a\neq2,a\neq-1 \\
 $$
 
 # W3 Network Flow
-In a *balanced network*, *in flow* is equal to *out flow* ${}\to{}$ formulate 1 more constraint/equation
+In a *balanced network*, *in flow* is equal to *out flow* ${}\to{}$ *formulate 1 more constraint/equation*
 To solve the problem, model each question as a graph (vertex and edges), then model as an SLE.
 
 ![[Pasted image 20260927014642.png]]
@@ -187,9 +187,4 @@ $$
 \text{Now the matrix is consistent as }R_{1}, R_{2} \text{ represent same plane, so infinite solutions}
 \end{array}
 $$
-
-$$
-$$
-$$
-\left( \begin{array}{cccc\|c} 1 & 0 & 0 & -1 & 0 \\ 0 & 1 & 0 & -\frac{1}{3} & 0 \\ 0 & 0 & 1 & -\frac{1}{3} & 0 \\ 0 & 0 & 0 & 0 & 0 \end{array} \right)
-$$
+.
