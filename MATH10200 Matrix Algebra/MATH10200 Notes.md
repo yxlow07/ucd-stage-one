@@ -123,8 +123,9 @@ a\neq2,a\neq-1 \\
 $$
 
 # W3 Network Flow
-In a *balanced network*, *in flow* is equal to *out flow*
+In a *balanced network*, *in flow* is equal to *out flow* ${}\to{}$ formulate 1 more constraint/equation
 To solve the problem, model each question as a graph (vertex and edges), then model as an SLE.
+
 ![[Pasted image 20260927014642.png]]
 $$
 \begin{array}\\
