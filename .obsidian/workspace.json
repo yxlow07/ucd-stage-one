@@ -8,6 +8,20 @@
         "type": "tabs",
         "children": [
           {
+            "id": "c66534d4dfc9288d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "COMP10040 Computer Architecture/COMP10040 Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "COMP10040 Notes"
+            }
+          },
+          {
             "id": "c6eaaf57b4821e92",
             "type": "leaf",
             "state": {
@@ -20,8 +34,65 @@
               "icon": "lucide-file",
               "title": "COMP10070 Notes"
             }
+          },
+          {
+            "id": "d3a44516d62743e6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "COMP10110 Computer Programming I/COMP10110 Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "COMP10110 Notes"
+            }
+          },
+          {
+            "id": "17b508d487d05c3e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "COMP10300 Functional Programming/COMP10300 Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "COMP10300 Notes"
+            }
+          },
+          {
+            "id": "f5816867f6f17394",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "COMP10330 Critical Thinking/COMP10330 Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "COMP10330 Notes"
+            }
+          },
+          {
+            "id": "f4c18f9a2c5ee214",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "MATH10200 Matrix Algebra/MATH10200 Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "MATH10200 Notes"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -204,26 +275,27 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "dc31148ed18b6654",
+  "active": "f4c18f9a2c5ee214",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Problem.pdf",
-    "COMP10070 Formal Foundations/Tutorials/~$ Tutorial 1 Solution.docx",
-    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md",
-    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 1 Problem.pdf",
+    "COMP10040 Computer Architecture/COMP10040 Notes.md",
+    "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
-    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
-    "MATH10200 Matrix Algebra/Lectures/W3 Network Flow.pdf",
-    "COMP10040 Computer Architecture/~$W3 Data and Memory.ppt",
-    "COMP10040 Computer Architecture/W3 Data and Memory.ppt",
-    "COMP10330 Critical Thinking/Lectures/W3 L6 Self Tracking Technologies.pdf",
-    "COMP10110 Computer Programming I/Lectures/W3 L5 Conditions, floats, operations.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 2.5 Solution.md",
-    "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 3.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 3 Solution.md",
-    "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 2.5 .pdf",
-    "COMP10070 Formal Foundations/Lectures/W3 L6 Transformational Proofs.pdf",
     "COMP10300 Functional Programming/COMP10300 Notes.md",
+    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
+    "COMP10040 Computer Architecture/Lectures/W3 Data and Memory.pptx",
+    "COMP10040 Computer Architecture/Lectures/W2 Introduction The Evolution of Computing Part 2.pptx",
+    "COMP10040 Computer Architecture/Lectures/W2 Climate Crisis.pptx",
+    "COMP10040 Computer Architecture/Lectures/W1 Introduction The Evolution of Computing Part 1.pptx",
+    "COMP10040 Computer Architecture/Lectures",
+    "COMP10040 Computer Architecture/New folder",
+    "COMP10040 Computer Architecture/W3 Data and Memory.pptx",
+    "COMP10040 Computer Architecture/~$W3 Data and Memory.pptx",
+    "COMP10040 Computer Architecture/pptE8C7.tmp",
+    "COMP10040 Computer Architecture/~$W3 Data and Memory.ppt",
+    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md",
+    "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 2.5 Solution.md",
+    "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 3 Solution.md",
     "COMP10330 Critical Thinking/img/Pasted image 20260920114944.png",
     "COMP10330 Critical Thinking/img/Pasted image 20260920114918.png",
     "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
