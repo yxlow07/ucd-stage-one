@@ -130,10 +130,16 @@ To solve the problem, model each question as a graph (vertex and edges), then mo
 
 $$
 \begin{array}\\
-X = 2P + 3K + 5N \\
-Y = P+3K+4N \\
-Z = P+N \\
+\text{We want to find combination so it is } 10Ph + 9K + 10N \\
+Ph: 10 = 2x+y+z \\
+K: 9 = 3x+3y \\
+N: 10 = 5x+4y+z \\
  \\
-\text{We want to find combination so it is } 10P + 9K + 10N
+\text{To know whether there will be a solution, check if augmented matrix is consistent.} \\
+\begin{pmatrix}
+2 & 1 & 1 & 10 \\
+3 & 3 & 0 & 9 \\
+5 & 4 & 1 & 10
+\end{pmatrix}
 \end{array}
 $$
