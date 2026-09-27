@@ -17,7 +17,7 @@
   "concealRevealTimeout": 0,
   "colorPairedBracketsEnabled": true,
   "highlightCursorBracketsEnabled": true,
-  "mathPreviewEnabled": true,
+  "mathPreviewEnabled": false,
   "mathPreviewPositionIsAbove": true,
   "mathPreviewCursor": "▶",
   "mathPreviewBracketHighlighting": false,

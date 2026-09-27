@@ -136,10 +136,12 @@ K: 9 = 3x+3y \\
 N: 10 = 5x+4y+z \\
  \\
 \text{To know whether there will be a solution, check if augmented matrix is consistent.} \\
-\begin{pmatrix}
+\left(
+\begin{array}{ccc|c}
 2 & 1 & 1 & 10 \\
 3 & 3 & 0 & 9 \\
 5 & 4 & 1 & 10
-\end{pmatrix}
+\end{array}
+\right)
 \end{array}
 $$
