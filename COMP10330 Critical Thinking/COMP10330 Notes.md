@@ -127,6 +127,13 @@ Concerns:
 - Privacy, surveillance, vulnerability, loss of control
 - Companies and governments benefit more than individuals
 ### Personal Data, data privacy, data collection
+#### Personal Data
+> Definition: Any information relating to an identified or identifiable natural person
+
+Identifiable data
+- Any information that can identify a natural person directly (Full name, PPS, email, phone, ...) or indirectly (Post codes, birthdates, IP)
+Non-identifiable data
+- Data from which a natural person cannot be identified, directly or indirectly (Anonymisation) 
 #### Data collection
 - Social Media: Posts, likes, shares, network (friends etc)
 - Health apps: Steps, HRV, sleep
