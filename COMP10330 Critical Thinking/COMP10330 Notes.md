@@ -140,7 +140,6 @@ Non-identifiable data
 - Shopping: Purchase history, loyalty
 - IoT Devices: Voice assistants, home sensors
 - Public infra: CCTV, transport, public Wi-Fi
-
 ### Informed consent for personal data collection and use
 
 ### Who gets data privacy? (Global perspective)
