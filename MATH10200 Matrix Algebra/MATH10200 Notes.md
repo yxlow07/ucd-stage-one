@@ -157,7 +157,8 @@ R_{3} - 5R_{1}
 \end{array} } \left(
 \begin{array}{ccc|c}
 1 & 1 & 0 & 3 \\
-
+0 & -1 & 1 & 4 \\
+0 & -1 & 1 & 
 \end{array}
 \right)
 \end{array}
