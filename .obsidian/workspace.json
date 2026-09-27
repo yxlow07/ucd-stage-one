@@ -4,19 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "015a34618474408c",
+        "id": "4562248af1cc00bc",
         "type": "tabs",
         "children": [
           {
-            "id": "bbe6a1988b8f697f",
+            "id": "c6eaaf57b4821e92",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Problem.pdf"
+                "file": "COMP10070 Formal Foundations/COMP10070 Notes.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "W2 Tutorial 2 Problem"
+              "icon": "lucide-file",
+              "title": "COMP10070 Notes"
             }
           }
         ]
@@ -202,8 +204,9 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "bbe6a1988b8f697f",
+  "active": "dc31148ed18b6654",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Problem.pdf",
     "COMP10070 Formal Foundations/Tutorials/~$ Tutorial 1 Solution.docx",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 1 Problem.pdf",

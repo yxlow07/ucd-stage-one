@@ -1,3 +1,13 @@
+Alt keys for typing
+
+| Symbol | Meaning     | Alt Key   |
+| ------ | ----------- | --------- |
+| ∧      | Logical AND |           |
+| ¬      | Logical NOT | ALT + 170 |
+| ∨      | Logical OR  |           |
+| ⇔      | Equivalance |           |
+| ⇒      | Implication |           |
+
 # L5 Propositional Logic and Truth Tables
 
 | p   | q   | ¬q  | p^¬q | q v p | p^¬q ⇒ q v p |
