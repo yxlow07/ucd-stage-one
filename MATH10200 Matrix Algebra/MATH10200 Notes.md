@@ -135,7 +135,7 @@ Ph: 10 = 2x+y+z \\
 K: 9 = 3x+3y \\
 N: 10 = 5x+4y+z \\
  \\
-\text{To know whether there will be a solution, check if augmented matrix is consistent.} \\
+\text{To know whether there will be a solution, check if augmented matrix is consistent.} \\ \\
 \left(
 \begin{array}{ccc|c}
 2 & 1 & 1 & 10 \\
@@ -158,8 +158,10 @@ R_{3} - 5R_{1}
 \begin{array}{ccc|c}
 1 & 1 & 0 & 3 \\
 0 & -1 & 1 & 4 \\
-0 & -1 & 1 & 
+0 & -1 & 1 & -5
 \end{array}
-\right)
+\right) \\
+ \\
+\text{As we can see, final 2 rows of the matrix is parallel but not same. Therefore, there are no solutions to }
 \end{array}
 $$
