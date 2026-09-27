@@ -4,17 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "66efde119cc8d908",
+        "id": "015a34618474408c",
         "type": "tabs",
         "children": [
           {
-            "id": "0d8b418658b3ecdc",
+            "id": "bbe6a1988b8f697f",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "pdf",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Problem.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W2 Tutorial 2 Problem"
             }
           }
         ]
@@ -200,8 +202,14 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "dc31148ed18b6654",
+  "active": "bbe6a1988b8f697f",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/Tutorials/~$ Tutorial 1 Solution.docx",
+    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md",
+    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 1 Problem.pdf",
+    "COMP10070 Formal Foundations/COMP10070 Notes.md",
+    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
+    "MATH10200 Matrix Algebra/Lectures/W3 Network Flow.pdf",
     "COMP10040 Computer Architecture/~$W3 Data and Memory.ppt",
     "COMP10040 Computer Architecture/W3 Data and Memory.ppt",
     "COMP10330 Critical Thinking/Lectures/W3 L6 Self Tracking Technologies.pdf",
@@ -209,16 +217,9 @@
     "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 2.5 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 3.pdf",
     "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 3 Solution.md",
-    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 2.5 .pdf",
-    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Lectures/W3 L6 Transformational Proofs.pdf",
     "COMP10300 Functional Programming/COMP10300 Notes.md",
-    "COMP10070 Formal Foundations/Tutorials/~$ Tutorial 1 Solution.docx",
-    "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 2.5.pdf",
-    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
-    "COMP10070 Formal Foundations/Lectures/W2 L3 Propositional Logic as a Language.pdf",
-    "MATH10200 Matrix Algebra/Lectures/W3 Network Flow.pdf",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "COMP10330 Critical Thinking/img/Pasted image 20260920114944.png",
     "COMP10330 Critical Thinking/img/Pasted image 20260920114918.png",

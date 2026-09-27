@@ -123,3 +123,4 @@ a\neq2,a\neq-1 \\
 $$
 
 # W3 Network Flow
+In a *balanced network*, *in flow* is equal to *out flow* 
