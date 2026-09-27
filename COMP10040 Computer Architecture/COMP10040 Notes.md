@@ -18,3 +18,16 @@
 - How are AI computers different from conventional computers?
 - What is the future for computers?
 - Are all computers basically the same?
+### Evolution of Computing
+When did modern computing begin?
+Who were the pioneers of computing?
+What were the forces driving the development of computing?
+Is there a generic computing architecture? 
+What is a computer?
+How do computers represent numbers?
+How do computers represent data?
+What are the basic operations of any computer?
+
+#### Timeline
+1. Mechanical Computing (1800-1930)
+2. 
