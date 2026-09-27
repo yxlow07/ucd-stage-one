@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "COMP10040 Computer Architecture/COMP10040 Notes.md",
+                "file": "Societies/Netsoc/Application for Freshers' Rep and Sysadmin.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "COMP10040 Notes"
+              "title": "Application for Freshers' Rep and Sysadmin"
             }
           },
           {
@@ -111,8 +111,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "d5cb3437f13ee25c",
@@ -235,8 +234,12 @@
   },
   "active": "c66534d4dfc9288d",
   "lastOpenFiles": [
-    "COMP10040 Computer Architecture/img/Pasted image 20260927233058.png",
     "COMP10040 Computer Architecture/COMP10040 Notes.md",
+    "Societies/Netsoc/Application for Freshers' Rep and Sysadmin.md",
+    "Societies/Netsoc/desktop.ini",
+    "Societies/Netsoc",
+    "Societies",
+    "COMP10040 Computer Architecture/img/Pasted image 20260927233058.png",
     "COMP10040 Computer Architecture/img",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
@@ -250,9 +253,6 @@
     "COMP10040 Computer Architecture/Practicals/Quiz 1 Quiz 2 Answers.pdf",
     "COMP10040 Computer Architecture/Practicals/~$iz 1 Quiz 2 Answers.docx",
     "COMP10040 Computer Architecture/Practicals/Quiz 1 Quiz 2 Answers.docx",
-    "COMP10040 Computer Architecture/Practicals/Quiz 1 Quiz 2 Answers.docx.crdownload",
-    "COMP10040 Computer Architecture/Practicals",
-    "COMP10040 Computer Architecture/New folder",
     "COMP10330 Critical Thinking/img/Pasted image 20260927212042.png",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "MATH10200 Matrix Algebra/img/Pasted image 20260927014642.png",
