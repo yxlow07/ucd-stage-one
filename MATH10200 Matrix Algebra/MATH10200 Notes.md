@@ -187,3 +187,14 @@ $$
 \text{Now the matrix is consistent as }R_{1}, R_{2} \text{ represent same plane, so infinite solutions}
 \end{array}
 $$
+
+$$
+\left(
+\begin{array}{cccc|c}
+1 & 0 & 0 & -1 & 0 \\
+0 & 1 & -1 & 0 & 0 \\
+0 & 0 & 1 & -\frac{1}{3} & 0 \\
+0 & 0 & 0 & 0 & 0
+\end{array}
+\right)
+$$
