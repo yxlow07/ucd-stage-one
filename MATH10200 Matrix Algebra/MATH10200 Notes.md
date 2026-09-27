@@ -126,8 +126,6 @@ $$
 In a *balanced network*, *in flow* is equal to *out flow*
 To solve the problem, model each question as a graph (vertex and edges), then model as an SLE.
 ![[Pasted image 20260927014642.png]]
-
-
 $$
 \begin{array}\\
 \text{We want to find combination so it is } 10Ph + 9K + 10N \\
@@ -162,6 +160,7 @@ R_{3} - 5R_{1}
 \end{array}
 \right) \\
  \\
-\text{As we can see, final 2 rows of the matrix is parallel but not same. Therefore, there are no solutions to }
+\text{As we can see, final 2 rows of the matrix is parallel but not same.} \\
+\text{Therefore, there are no solutions to the SLE.}
 \end{array}
 $$
