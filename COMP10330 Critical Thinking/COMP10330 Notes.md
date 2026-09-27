@@ -112,3 +112,34 @@ Data presentation choices shape what users *notice* and what *behaviour* or *dec
 #### Diversity doesn't mean truthful representation
 - If datasets are diverse, presentation reduce visibility
 - Diversity is supported/limited by design choices -> becomes hidden, simplified or stereotyped
+
+# L5 Privacy and Consent in age of Big Data
+### Intro to Big Data
+> Definition: Large, complex dataset, collected from various sources, analysed with advanced tools (AI, ML) to find patterns, predict behaviour, support decisions
+> 
+> Three Vs: **Volume** (Amount), **Velocity** (Generation/processing speed), **Variety** (Types)
+
+Benefits of big data:
+- Convenience, personalization, efficiency
+- Insights for science, health, innovation
+
+Concerns:
+- Privacy, surveillance, vulnerability, loss of control
+- Companies and governments benefit more than individuals
+### Personal Data, data privacy, data collection
+#### Data collection
+- Social Media: Posts, likes, shares, network (friends etc)
+- Health apps: Steps, HRV, sleep
+- Shopping: Purchase history, loyalty
+- IoT Devices: Voice assistants, home sensors
+- Public infra: CCTV, transport, public Wi-Fi
+
+### Informed consent for personal data collection and use
+
+### Who gets data privacy? (Global perspective)
+# L6 Self Tracking Technologies and Impact on Users
+### Self tracking technologies and quantified self movement
+
+### Impact of tracking on users' self-knowledge and identity
+
+### Balancing potential benefits and risks

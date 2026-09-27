@@ -79,6 +79,36 @@
           }
         ],
         "currentTab": 4
+      },
+      {
+        "id": "e64af8013aa8cec7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "87ec9b944d8cb287",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10330 Critical Thinking/Lectures/W3 L5 Consent and Big Data 1.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W3 L5 Consent and Big Data 1"
+            }
+          },
+          {
+            "id": "8f85d5213a8c2e39",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10330 Critical Thinking/Lectures/W3 L6 Self Tracking Technologies.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W3 L6 Self Tracking Technologies"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -264,6 +294,10 @@
   },
   "active": "f5816867f6f17394",
   "lastOpenFiles": [
+    "COMP10330 Critical Thinking/img/Pasted image 20260927212042.png",
+    "COMP10330 Critical Thinking/COMP10330 Notes.md",
+    "COMP10330 Critical Thinking/Lectures/W3 L5 Consent and Big Data 1.pdf",
+    "COMP10330 Critical Thinking/Lectures/W3 L6 Self Tracking Technologies.pdf",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "MATH10200 Matrix Algebra/Lectures/W3 Network Flow.pdf",
     "MATH10200 Matrix Algebra/img/Pasted image 20260927014642.png",
@@ -272,15 +306,12 @@
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10300 Functional Programming/COMP10300 Notes.md",
-    "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "COMP10040 Computer Architecture/Lectures/W3 Data and Memory.pptx",
     "COMP10040 Computer Architecture/Lectures/W2 Introduction The Evolution of Computing Part 2.pptx",
     "COMP10040 Computer Architecture/Lectures/W2 Climate Crisis.pptx",
     "COMP10040 Computer Architecture/Lectures/W1 Introduction The Evolution of Computing Part 1.pptx",
     "COMP10040 Computer Architecture/Lectures",
     "COMP10040 Computer Architecture/New folder",
-    "COMP10040 Computer Architecture/W3 Data and Memory.pptx",
-    "COMP10040 Computer Architecture/~$W3 Data and Memory.pptx",
     "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 2.5 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 3 Solution.md",
