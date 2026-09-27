@@ -164,3 +164,25 @@ R_{3} - 5R_{1}
 \text{Therefore, there are no solutions to the SLE.}
 \end{array}
 $$
+
+$$
+\begin{array} \\
+\text{By making N to 19, the augmented matrix now looks like:} \\
+\left(
+\begin{array}{ccc|c}
+2 & 1 & 1 & 10 \\
+3 & 3 & 0 & 9 \\
+5 & 4 & 1 & 19
+\end{array}
+\right) \xrightarrow{ \dots } 
+\left(
+\begin{array}{ccc|c}
+1 & 1 & 0 & 3 \\
+0 & -1 & 1 & 4 \\
+0 & -1 & 1 & 4
+\end{array}
+\right) \\
+ \\
+\text{Now the matrix is consistent as }R_{1}, R_{2} \text{ represent same plane, so infinite solutions}
+\end{array}
+$$

@@ -6,7 +6,7 @@
       {
         "id": "4562248af1cc00bc",
         "type": "tabs",
-        "dimension": 63.161057692307686,
+        "dimension": 53.36538461538461,
         "children": [
           {
             "id": "c66534d4dfc9288d",
@@ -98,7 +98,7 @@
       {
         "id": "037befc2eaef76a9",
         "type": "tabs",
-        "dimension": 36.83894230769231,
+        "dimension": 46.63461538461539,
         "children": [
           {
             "id": "7a56ac126dd1aefd",
@@ -298,10 +298,10 @@
   },
   "active": "f4c18f9a2c5ee214",
   "lastOpenFiles": [
-    "MATH10200 Matrix Algebra/img/Pasted image 20260927014642.png",
-    "MATH10200 Matrix Algebra/img",
     "MATH10200 Matrix Algebra/Lectures/W3 Network Flow.pdf",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
+    "MATH10200 Matrix Algebra/img/Pasted image 20260927014642.png",
+    "MATH10200 Matrix Algebra/img",
     "COMP10040 Computer Architecture/COMP10040 Notes.md",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
