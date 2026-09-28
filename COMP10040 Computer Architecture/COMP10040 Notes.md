@@ -30,8 +30,8 @@ Electronic computing began during World War II in the 1940s, marking the transit
 - **Alan Turing**: Designed the Bombe machine to crack the Nazi Enigma code.
 - **Mauchly & Eckert**: Built the ENIAC computer.
 - **John Von Neumann**: Designed the "Stored Program" (data and program both stored in memory) computing architecture.
-- **Bardeen, Brattain, and Shockley**: Invented the transistor at Bell Laboratories.
-- **Jack Kilby**: Produced the first Integrated Circuit.
+- **Bardeen, Brattain, and William Shockley**: Invented the transistor at Bell Laboratories.
+- **Jack Kilby**: Produced the first Integrated Circuit at Texas Instruments
 ###### What were the forces driving the development of computing?
 - **World War II:** The paramount need for execution speed drove computing for hydrogen bomb design, weather prediction, and decrypting Nazi communications.
 - **The Cold War:** The race to put a man on the moon (Apollo project) and the need to enhance defense systems (atomic missiles, fighter aircraft) accelerated research into compact, fast, and low-energy microchip technology
@@ -51,6 +51,10 @@ The foundational architecture comprising a CPU, programs (on cards) with variabl
 The three basic components are the CPU, the Program (Cards) along with Variables, and the Output.
 ###### What legacy of the early computers is evident in modern, digital computers? 
 Modern computers still utilize the core 19th-century architectural concepts of a CPU, executing programs with variables, and producing an output. They also continue to rely on the fundamental programming structure of executing instructions sequentially. Finally, the fundamental Boolean logic principles and the binary (0 and 1) system established back then remain central to modern digital computer design.
+###### What technological advances or principles which were introduced in the period 1939-1945 in computers design are still evident in computers today? 
+The primary shift was that electronics became the fundamental technology for hardware implementation, moving away from mechanical parts. This period also introduced the principle that data and programs are represented in Binary, and established the use of elementary memory systems for storing programs.
+###### What were the applications and users of computers in this period? 
+The primary users were researchers, scientists, and the military. The applications were focused on wartime efforts and complex scientific calculations, including the design of a hydrogen bomb, weather prediction, cosmic-ray studies, thermal ignition, random-number studies, wind-tunnel design, and cryptography (such as cracking the Nazi Enigma code).
 #### Timeline
 1. Mechanical Computing (1800-1930)
 	- Jacquard Weaving Loom (Joseph Marie Jacquard): Woven pattern design on cloth by holes in punch card (0,1 to encode no thread or thread patterns)
