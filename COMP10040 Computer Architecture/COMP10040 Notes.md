@@ -81,3 +81,25 @@ The primary users were researchers, scientists, and the military. The applicatio
 - **Cost & Memory Capabilities:** Mainframes were strictly limited by the astronomical cost of memory, making image storage virtually impossible. Today, memory is abundant and cheap, enabling the global transfer of Zettabytes of data, streaming media, and IoT functionality.
 - **Power Consumption:** A single mainframe consumed massive amounts of on-site power. While modern personal devices are highly energy-efficient (e.g., ARM mobile processors use only 0.1 to 1 Watt), the collective Cloud infrastructure requires immense power, with global data centers consuming tens of Megawatts and emitting 1 billion tonnes of CO2 annually.
 - **User Interface:** The mainframe GUI was limited to paper cards and monochrome text. Today's environment utilizes high-quality LED screens, WiFi, internet connectivity, and wearable technology like VR headsets and smart glasses.
+
+###### How did the PCs improve the human GUI (General User Interface) ?
+PCs revolutionized the GUI by introducing **mouse devices**, monitors, and all-in-one systems featuring built-in **QWERTY keyboards**. Crucially, the operating systems evolved from text-based **DOS to Windows**, introducing a much more intuitive graphical experience.
+###### How and why did the range of applications expand ? What factors were involved ?
+Applications expanded because PCs were **a lot cheaper than mainframes and minicomputers**, yet their **processing speed and performance** continually improved due to advances in IC technology (*Moore’s Law*). The major factors involved were accessibility and convenience: **ordinary office space was adequate** and specialized **management teams were no longer required**, allowing diverse industries to adopt computing.
+###### How did software development change with the PC ?
+Software development transitioned from a restricted model—where the hardware vendor supplied a limited software suite—to an open ecosystem driven by independent **3rd party software vendors**.
+###### How did the change in software development affect the sales of PCs ?
+The shift to 3rd party developers resulted in **greater software choice and more competitive pricing**. This massive increase in affordable, varied applications made PCs highly versatile and attractive to the general public, directly fueling widespread adoption and skyrocketing PC sales.
+###### Name the top 4 microprocessor design companies in the world ? What type of microprocessors do they make e.g. General purpose, Graphical, Low power ?
+Based on the provided course materials, the prominent microprocessor design companies discussed are **Intel, AMD, ARM, and Apple**. 
+*   **Intel and AMD** design **general-purpose** processors (dual/quad core) for PCs, laptops, and data centers.
+*   **ARM and Apple** specialize in **low-power** processors tailored for battery-operated mobile computing and wearable devices, with ARM commanding 95% of the mobile market. 
+*   Additionally, processors specifically designed for **Artificial Intelligence (A.I.) utilize Graphical Processing Units (GPUs)**.
+###### What are the processing speeds (GHz) and number of transistors in the designs of these companies.
+*   **Intel Processors:** Operate at **2 to 4 GHz** clock rates and feature approximately **2.5 billion transistors** per chip.
+*   **Apple (A8 processor):** Operates at a **2 GHz** clock rate and contains **2 billion transistors**.
+*   **ARM (Cortex-A53):** Operates at a **2 GHz** clock rate and features **300 to 700 million transistors**.
+###### What computer/internet companies today owe their existence to the abundance of cheap, fast processors and huge, inexpensive memory resources ?
+Many modern technology companies simply would not exist without the advent of cheap memory and fast processors, as massive data analytics and cloud computing were previously impossible. 
+*   Specific examples include hyperscale data center operators like **Amazon, Google, and Facebook**. 
+*   Other businesses that require these enormous memory resources to operate include **ChatGPT, Netflix, Zoom, E-commerce platforms, and all social media networks**.
