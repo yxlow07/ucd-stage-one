@@ -61,4 +61,23 @@ The primary users were researchers, scientists, and the military. The applicatio
 	- Punch card programming: 
 2. Pre-WW2 Computing
 	- Nothing
-3. 
+
+###### What was the User Interface between humans and computers in the 1960-70s machines?
+- The primary user interface for machines like the DEC PDP-1 and IBM 360 relied heavily on physical media, specifically paper card entry and paper output.
+- Users interacted with these systems using basic input/output methods including punched cards, teletype machines, and paper.
+- By the late 1970s and 1980s, interfaces began incorporating basic "terminals" with text/character screens alongside paper.
+###### What were the applications for these machines?
+- These computers were considered general-purpose machines and were primarily utilized by big businesses.    
+- Specific commercial applications included managing airline bookings and processing accounts.
+###### What limited their application to solving problems?
+- **Memory constraints:** Computers from the 1970s through the 1990s were severely "memory-bound," meaning storing large amounts of data was incredibly costly (e.g., 1 MB of RAM cost $1 million in 1969). This restricted data mostly to text and completely prevented data-heavy applications like Artificial Intelligence or modern data analytics.
+- **High costs:** These systems required massive financial investments, costing $100,000+ for minicomputers and $500,000+ for mainframes, plus annual maintenance fees equal to 15-20% of the purchase price.
+- **Physical and operational demands:** They required large dedicated rooms with special raised floors, air-conditioning to prevent overheating, and vast amounts of electrical power (kW).
+- **Personnel requirements:** Operating these mainframes necessitated specialized management teams, computer engineers, and technicians.
+- **Lack of software choice:** Hardware vendors sold both the hardware and the software, which limited user choice and resulted in an uncompetitive market.
+###### Compare and contrast the differences between main-frames and today’s computing environment.
+- **Architecture & Access:** Mainframe environments were centralized locally, requiring users to physically access them via on-site terminals or teletype. Today's computing is decentralized at the user level (via mobile devices and laptops) but heavily backed by the Cloud, where data and processing are handled remotely by Hyperscale data centers containing hundreds of thousands of servers.
+- **Size & Portability:** Mainframes required warehouse-style rooms with extensive cabling and climate control. Today's user devices, such as smartphones, smartwatches, and 1Kg laptops, are highly portable and battery-powered.
+- **Cost & Memory Capabilities:** Mainframes were strictly limited by the astronomical cost of memory, making image storage virtually impossible. Today, memory is abundant and cheap, enabling the global transfer of Zettabytes of data, streaming media, and IoT functionality.
+- **Power Consumption:** A single mainframe consumed massive amounts of on-site power. While modern personal devices are highly energy-efficient (e.g., ARM mobile processors use only 0.1 to 1 Watt), the collective Cloud infrastructure requires immense power, with global data centers consuming tens of Megawatts and emitting 1 billion tonnes of CO2 annually.
+- **User Interface:** The mainframe GUI was limited to paper cards and monochrome text. Today's environment utilizes high-quality LED screens, WiFi, internet connectivity, and wearable technology like VR headsets and smart glasses.
