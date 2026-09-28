@@ -29,7 +29,7 @@ Electronic computing began during World War II in the 1940s, marking the transit
 - **Herman Hollerith**: Designed electromechanical tabulating machines for the 1890 U.S. Census.
 - **Alan Turing**: Designed the Bombe machine to crack the Nazi Enigma code.
 - **Mauchly & Eckert**: Built the ENIAC computer.
-- **John Von Neumann**: Designed the "Stored Program" computing architecture.
+- **John Von Neumann**: Designed the "Stored Program" (data and program both stored in memory) computing architecture.
 - **Bardeen, Brattain, and Shockley**: Invented the transistor at Bell Laboratories.
 - **Jack Kilby**: Produced the first Integrated Circuit.
 ###### What were the forces driving the development of computing?
