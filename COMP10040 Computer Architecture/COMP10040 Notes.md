@@ -30,4 +30,5 @@ What are the basic operations of any computer?
 
 #### Timeline
 1. Mechanical Computing (1800-1930)
+	1. Jacquard Weaving Loom (Joseph Marie Jacquard): Woven pattern design on cloth by holes in punch card (0,1 to encode no thread or thread patterns)
 2. 
