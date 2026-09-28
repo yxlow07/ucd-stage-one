@@ -47,8 +47,8 @@ Based on the evolution detailed in the slides, a computer is a general-purpose p
 How do computers represent numbers? How do computers represent data?
 Computers represent both numbers and data using a Binary (two-value) system consisting of 0 and 1, which corresponds to logical True and False states or physical On and Off states in switches like vacuum tubes and transistors.
 
-What are the basic operations of any computer?
-The basic operations are fundamental mathematical operations (like addition and subtraction) and Boolean logic functions (AND, OR, NOT), which are executed by electronic circuits known as gates.
+What are the basic operations of any computer? 
+The basic operations are fundamental mathematical operations (like addition and subtraction) and Boolean logic functions (AND, OR, NOT), which are executed by electronic circuits known as *gates*.
 #### Timeline
 1. Mechanical Computing (1800-1930)
 	- Jacquard Weaving Loom (Joseph Marie Jacquard): Woven pattern design on cloth by holes in punch card (0,1 to encode no thread or thread patterns)
