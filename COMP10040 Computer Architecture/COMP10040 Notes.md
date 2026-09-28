@@ -49,6 +49,18 @@ Computers represent both numbers and data using a Binary (two-value) system cons
 
 What are the basic operations of any computer? 
 The basic operations are fundamental mathematical operations (like addition and subtraction) and Boolean logic functions (AND, OR, NOT), which are executed by electronic circuits known as *gates*.
+
+What technology limitations impacted the range of applications and users in the 19th century?
+The primary limitations were cost and technology. The machines were heavy, mechanical devices that required precision engineering, making them difficult to mass-produce and install. Additionally, they were proposed to be steam-powered, which added further complications.
+
+What foundations of Computer science and architecture were established in the 19th century?
+The foundational architecture comprising a CPU, programs (on cards) with variables, and an output mechanism was established. Furthermore, the basic structure of algorithms was introduced, featuring sequential line-by-line instructions, basic mathematical operations, and the use of input, working, and output variables. The mathematical foundation of Boolean algebra—using a binary system of True/False or 0/1—was also formulated during this period.
+   
+What Three basic components do all the computing systems have in the 19th century? 
+The three basic components are the CPU, the Program (Cards) along with Variables, and the Output.
+
+What legacy of the early computers is evident in modern, digital computers? 
+Modern computers still utilize the core 19th-century architectural concepts of a CPU, executing programs with variables, and producing an output. They also continue to rely on the fundamental programming structure of executing instructions sequentially. Finally, the fundamental Boolean logic principles and the binary (0 and 1) system established back then remain central to modern digital computer design.
 #### Timeline
 1. Mechanical Computing (1800-1930)
 	- Jacquard Weaving Loom (Joseph Marie Jacquard): Woven pattern design on cloth by holes in punch card (0,1 to encode no thread or thread patterns)
