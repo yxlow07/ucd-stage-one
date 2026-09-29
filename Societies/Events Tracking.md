@@ -23,9 +23,27 @@ Who doesn't love a classic game of bingo? Channel your inner Betty and crush Ger
 # Film & Video Society
 
 # Games Society
+MON-28 Sep 2026
+MON War Games | Brava Lounge | 16:00-20:00
+
+TUES Coffee Morning | Red Room | 13:00-15:30 Video Games | Red Room | 15:30-18:00
+
+WED Card Games | Meeting Rooms | 10:00-13:00 RPG One Shots (Pirates) | Brava Lounge | 17:00-22:00
+
+THURS Coffee Morning | Meeting Rooms | 13:00-16:00 Board Games | Red Room | 17:00-21:00
+
+FRI West Marches | Red Room | 16:00-20:00
 # Investors & Entrepreneurs Society
 # Malaysian Society
 # Mountaineering
 # Music Society
 # Nutrition Society
+Wednesday 30th
+
+Make your own yogurt bowl!!!
+Come along on Wednesday at 9am at the red room in the student center. A great opportunity to make friends and fuel up for the morning!
+
+These event is free to members, and we also take society sign-ups at the door so bring some friends along!
+
+
 # Politics Society
