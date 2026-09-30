@@ -1,7 +1,7 @@
 {
   "textFontFamily": "",
   "interfaceFontFamily": "",
-  "baseFontSize": 15,
+  "baseFontSize": 19,
   "baseFontSizeAction": true,
   "enabledCssSnippets": [
     "bolder_bold",

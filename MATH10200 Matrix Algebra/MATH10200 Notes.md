@@ -187,4 +187,4 @@ $$
 \text{Now the matrix is consistent as }R_{1}, R_{2} \text{ represent same plane, so infinite solutions}
 \end{array}
 $$
-.
+![[Pasted image 20260930214718.png]]
