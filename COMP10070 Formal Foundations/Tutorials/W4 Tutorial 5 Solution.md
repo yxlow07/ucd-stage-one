@@ -25,8 +25,8 @@
 | p     | q   | p ^ q | q v p | ¬(q ∨ p) | p ∧ q ⇔ ¬(q ∨ p) |
 | ----- | --- | ----- | ----- | -------- | ---------------- |
 | T<br> | T   | T     | T     | F        | F                |
-| T     | F   | F     | T     | F        | F                |
-| F     | T   | F     | T     | F        | F                |
+| T     | F   | F     | T     | F        | T                |
+| F     | T   | F     | T     | F        | T                |
 | F     | F   | F     | F     | T        | F                |
 Final column is all F so they are not logically equivalent
 	b) p ∧ (q ∨ ¬r) ⇔ ¬q ∧ (r ∨ ¬p)
