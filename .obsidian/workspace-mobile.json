@@ -11,10 +11,32 @@
             "id": "4407aa555b2d2ec6",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "W4 Tutorial 5 Solution"
+            }
+          }
+        ]
+      },
+      {
+        "id": "2d059d502ff8cf88",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "90b4d2a3f5dc4184",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W4 Tutorial 5"
             }
           }
         ]
@@ -181,6 +203,8 @@
   },
   "active": "4407aa555b2d2ec6",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md",
     "COMP10040 Computer Architecture/W1 Introduction The Evolution of Computing Part 1.pptx",
     "COMP10040 Computer Architecture/W2 Introduction The Evolution of Computing Part 2.pptx",
     "COMP10040 Computer Architecture/W1 Introduction The Evolution of Computing Part 1.ppt",
@@ -192,8 +216,6 @@
     "Untitled.base",
     "Untitled 1.base",
     "Untitled.canvas",
-    "HandLayers 导出/20260918-131338-W2 Tutorial 1 Solution/W2 Tutorial 1 Solution-带批注.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 1 Solution.pdf",
-    "HandLayers 导出/20260918-131338-W2 Tutorial 1 Solution"
+    "HandLayers 导出/20260918-131338-W2 Tutorial 1 Solution/W2 Tutorial 1 Solution-带批注.pdf"
   ]
 }

@@ -19,3 +19,6 @@
 | F   | T   | T   | T     | T      | T              |
 | F   | F   | T   | T     | T      | T              |
 
+4. Truth tables
+	a) p ∧ q ⇔ ¬(q ∨ p)
+	
