@@ -4,7 +4,7 @@
 | ∧      | Logical AND |
 | ¬      | Logical NOT |
 | ∨      | Logical OR  |
-| ⇔      | Equivalance |
+|        | Equivalance |
 | ⇒      | Implication |
 
 # L5 Propositional Logic and Truth Tables

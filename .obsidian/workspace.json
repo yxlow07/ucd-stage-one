@@ -41,16 +41,48 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MATH10200 Matrix Algebra/MATH10200 Notes.md",
+                "file": "COMP10070 Formal Foundations/COMP10070 Notes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MATH10200 Notes"
+              "title": "COMP10070 Notes"
+            }
+          },
+          {
+            "id": "ec4cc5c4f01b7739",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "W4 Tutorial 5 Solution"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
+      },
+      {
+        "id": "5c2ba2dbf54ede64",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "73fb5ac2c0a7bf41",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W4 Tutorial 5"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -112,7 +144,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -219,22 +252,27 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "afb542cfbad01a46",
+  "active": "ec4cc5c4f01b7739",
   "lastOpenFiles": [
-    "Application for Fellowship.md",
+    "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5.pdf",
+    "COMP10070 Formal Foundations/Lectures/W2 L3 Propositional Logic as a Language.pdf",
+    "COMP10070 Formal Foundations/Lectures/W1 L2 Propositional Logic.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md",
+    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
+    "COMP10040 Computer Architecture/COMP10040 Notes.md",
+    "COMP10040 Computer Architecture/Practicals/Challenge Sheet 1.md",
+    "Societies/I&E/Application for Fellowship.md",
     "Societies/I&E",
     "Untitled",
     "MATH10200 Matrix Algebra/img/Pasted image 20260930214715.png",
     "MATH10200 Matrix Algebra/img/Pasted image 20260930214718.png",
     "TODO List.md",
     "MATH10200 Matrix Algebra/Lectures/W4 Matrix Algebra.pdf",
-    "COMP10040 Computer Architecture/Practicals/Challenge Sheet 1.md",
     "Societies/Events Tracking.md",
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20260928143305.png",
     "COMP10040 Computer Architecture/Practicals/img/desktop.ini",
     "COMP10040 Computer Architecture/Practicals/img/20260928_141629.jpg",
-    "COMP10040 Computer Architecture/Practicals/img",
-    "COMP10040 Computer Architecture/COMP10040 Notes.md"
+    "COMP10040 Computer Architecture/Practicals/img"
   ]
 }

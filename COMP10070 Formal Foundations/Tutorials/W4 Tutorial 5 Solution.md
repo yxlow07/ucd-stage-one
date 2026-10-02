@@ -1,0 +1,20 @@
+1. Definitions
+	a) Tautology proposition:
+	b) Contradiction proposition: 
+	c) Contingent proposition: 
+2. No.
+3. Truth tables
+	a) ¬(¬p) ⇔ p
+
+| p   | ¬p  | ¬(¬p) | ¬(¬p) ⇔ p |
+| --- | --- | ----- | --------- |
+| T   | F   | T     | T         |
+| F   | T   | F     | T         |
+	b) p ⇒ q ⇔ ¬p ∨ q
+
+| p   | q   | ¬p  | ¬p ∨ q | p ⇒ q | p ⇒ q ⇔ ¬p ∨ q |
+| --- | --- | --- | ------ | ----- | -------------- |
+| T   | T   | F   | T      | T     |                |
+| T   | F   | F   | F      | T     |                |
+| F   | T   | T   | T      | F     |                |
+| F   | F   | T   | T      | T     |                |
