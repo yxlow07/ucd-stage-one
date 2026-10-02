@@ -28,8 +28,17 @@
 | T     | F   | F     | T     | F        | F                |
 | F     | T   | F     | T     | F        | F                |
 | F     | F   | F     | F     | T        | F                |
+Final column is all F so they are not logically equivalent
 	b) p ∧ (q ∨ ¬r) ⇔ ¬q ∧ (r ∨ ¬p)
 
-| p   | q   | r   | ¬r  | (q v ¬r) |     |
-| --- | --- | --- | --- | -------- | --- |
-|     |     |     |     |          |     |
+| p   | q   | r   | ¬p  | ¬q  | ¬r  | (q v ¬r) | (r ∨ ¬p) | p ∧ (q ∨ ¬r) | ¬q ∧ (r ∨ ¬p) |
+| --- | --- | --- | --- | --- | --- | -------- | -------- | ------------ | ------------- |
+| T   | T   | T   | F   | F   | F   | T        | T        | T            | F             |
+| T   | T   | F   | F   | F   | T   | T        | F        | T            | F             |
+| T   | F   | T   | F   | T   | F   | F        | T        | F            | T             |
+| T   | F   | F   | F   | T   | T   | T        | F        | T            | F             |
+| F   | T   | T   | T   | F   | F   | T        | T        | F            | F             |
+| F   | T   | F   | T   | F   | T   | T        | T        | F            | F             |
+| F   | F   | T   | T   | T   | F   | F        | T        | F            | T             |
+| F   | F   | F   | T   | T   | T   | T        | T        | F            | T             |
+Final 2 columns are not logically equivalent

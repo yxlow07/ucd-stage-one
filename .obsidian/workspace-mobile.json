@@ -38,8 +38,21 @@
               "icon": "lucide-file-text",
               "title": "W4 Tutorial 5"
             }
+          },
+          {
+            "id": "d0f1af05118bec96",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Lectures/W3 L6 Transformational Proofs.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W3 L6 Transformational Proofs"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -201,10 +214,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4407aa555b2d2ec6",
+  "active": "d0f1af05118bec96",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5.pdf",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md",
+    "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5.pdf",
     "COMP10040 Computer Architecture/W1 Introduction The Evolution of Computing Part 1.pptx",
     "COMP10040 Computer Architecture/W2 Introduction The Evolution of Computing Part 2.pptx",
     "COMP10040 Computer Architecture/W1 Introduction The Evolution of Computing Part 1.ppt",
