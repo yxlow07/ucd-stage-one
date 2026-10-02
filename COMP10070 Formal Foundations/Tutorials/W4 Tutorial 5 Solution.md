@@ -1,3 +1,4 @@
+**Low Yu Xuan 26115598 (2/10/2026)**
 1. Definitions
 	a) Tautology proposition: A compound proposition which is true under all possible assignments of truth values to its prime proposition
 	b) Contradiction proposition: A compound proposition which is false under all possible assignments of truth values to its prime proposition
