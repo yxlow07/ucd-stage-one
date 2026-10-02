@@ -45,10 +45,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "COMP10070 Formal Foundations/Lectures/W3 L6 Transformational Proofs.pdf"
+                "file": "COMP10070 Formal Foundations/Lectures/W3 L5 Propositional Logic and Truth Tables.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W3 L6 Transformational Proofs"
+              "title": "W3 L5 Propositional Logic and Truth Tables"
             }
           }
         ],
@@ -214,9 +214,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d0f1af05118bec96",
+  "active": "4407aa555b2d2ec6",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/Lectures/W3 L5 Propositional Logic and Truth Tables.pdf",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md",
+    "COMP10070 Formal Foundations/Lectures/W3 L6 Transformational Proofs.pdf",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5.pdf",
     "COMP10040 Computer Architecture/W1 Introduction The Evolution of Computing Part 1.pptx",
     "COMP10040 Computer Architecture/W2 Introduction The Evolution of Computing Part 2.pptx",
@@ -227,8 +229,6 @@
     "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
     "MATH10200 Matrix Algebra/Notes.md",
     "Untitled.base",
-    "Untitled 1.base",
-    "Untitled.canvas",
-    "HandLayers 导出/20260918-131338-W2 Tutorial 1 Solution/W2 Tutorial 1 Solution-带批注.pdf"
+    "Untitled.canvas"
   ]
 }

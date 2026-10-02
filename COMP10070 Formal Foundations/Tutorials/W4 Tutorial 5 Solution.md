@@ -1,7 +1,7 @@
 1. Definitions
-	a) Tautology proposition:
-	b) Contradiction proposition: 
-	c) Contingent proposition: 
+	a) Tautology proposition: A compound proposition which is true under all possible assignments of truth calls to its prime proposition
+	b) Contradiction proposition: A compound proposition which is false under all possible assignments of truth values to its prime proposition
+	c) Contingent proposition: A compound proposition which is neither a tautology nor a contradiction.
 2. No.
 3. Truth tables
 	a) ¬(¬p) ⇔ p
