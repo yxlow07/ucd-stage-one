@@ -34,14 +34,7 @@
               "icon": "lucide-file",
               "title": "Challenge Sheet 1"
             }
-          }
-        ],
-        "currentTab": 1
-      },
-      {
-        "id": "5c2ba2dbf54ede64",
-        "type": "tabs",
-        "children": [
+          },
           {
             "id": "73fb5ac2c0a7bf41",
             "type": "leaf",
@@ -53,8 +46,33 @@
               "icon": "lucide-file-text",
               "title": "W4 Tutorial 6 Homework Sheet"
             }
+          },
+          {
+            "id": "30441c9a3b8230fe",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10330 Critical Thinking/Lectures/W4 L7 Gen AI and humans' role.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W4 L7 Gen AI and humans' role"
+            }
+          },
+          {
+            "id": "043094ccc4a21062",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10330 Critical Thinking/Lectures/W4 L8 Gen AI and costs.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W4 L8 Gen AI and costs"
+            }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -223,8 +241,13 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "b4decdc1b0db4475",
+  "active": "30441c9a3b8230fe",
   "lastOpenFiles": [
+    "COMP10330 Critical Thinking/Lectures/W4 L8 Gen AI and costs.pdf",
+    "COMP10330 Critical Thinking/Practicals/~$actical 4.docx",
+    "COMP10330 Critical Thinking/Lectures/W4 L7 Gen AI and humans' role.pdf",
+    "COMP10330 Critical Thinking/COMP10330 Notes.md",
+    "COMP10040 Computer Architecture/Practicals/Challenge Sheet 1.md",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 6 Homework Sheet.pdf",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5.pdf",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md",
@@ -236,17 +259,14 @@
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "COMP10040 Computer Architecture/COMP10040 Notes.md",
-    "COMP10040 Computer Architecture/Practicals/Challenge Sheet 1.md",
     "Societies/I&E/Application for Fellowship.md",
     "Societies/I&E",
     "Untitled",
     "MATH10200 Matrix Algebra/img/Pasted image 20260930214715.png",
     "MATH10200 Matrix Algebra/img/Pasted image 20260930214718.png",
     "TODO List.md",
-    "MATH10200 Matrix Algebra/Lectures/W4 Matrix Algebra.pdf",
     "Societies/Events Tracking.md",
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20260928143305.png",
-    "COMP10040 Computer Architecture/Practicals/img/desktop.ini",
     "COMP10040 Computer Architecture/Practicals/img/20260928_141629.jpg"
   ]
 }
