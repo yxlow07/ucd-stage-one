@@ -48,7 +48,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -217,8 +217,14 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "73fb5ac2c0a7bf41",
+  "active": "b4decdc1b0db4475",
   "lastOpenFiles": [
+    "Societies/iGEM Application/~$_Low_Yu_Xuan.docx",
+    "Societies/iGEM Application/CV_Low_Yu_Xuan.docx",
+    "Societies/iGEM Application",
+    "Societies/New folder",
+    "COMP10040 Computer Architecture/COMP10040 Notes.md",
+    "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 6 Homework Sheet.pdf",
     "COMP10330 Critical Thinking/Lectures/W4 L8 Gen AI and costs.pdf",
     "COMP10330 Critical Thinking/Lectures/W4 L7 Gen AI and humans' role.pdf",
     "COMP10330 Critical Thinking/Practicals/~WRL0628.tmp",
@@ -226,17 +232,11 @@
     "COMP10330 Critical Thinking/Practicals/~$actical 4.docx",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "COMP10040 Computer Architecture/Practicals/Challenge Sheet 1.md",
-    "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 6 Homework Sheet.pdf",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5.pdf",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md",
-    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 2.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W2 Tutorial 1.pdf",
     "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 3 Solution.md",
-    "COMP10070 Formal Foundations/Lectures/W2 L3 Propositional Logic as a Language.pdf",
-    "COMP10070 Formal Foundations/Lectures/W1 L2 Propositional Logic.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
-    "COMP10040 Computer Architecture/COMP10040 Notes.md",
     "Societies/I&E/Application for Fellowship.md",
     "MATH10200 Matrix Algebra/img/Pasted image 20260930214715.png",
     "MATH10200 Matrix Algebra/img/Pasted image 20260930214718.png",
