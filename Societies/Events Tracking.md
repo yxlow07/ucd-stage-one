@@ -40,5 +40,16 @@ Location: Quinn School of Business
 # Mountaineering (MouSoc)
 # Music Society (MusSoc)
 # Nutrition Society (NutSoc)
+Wednesday 7th
+
+Cereal Breakfast Morning 
+
+This week, we’re hosting a Breakfast Event! 🥐☕ Come along for a delicious breakfast and a chance to catch up with fellow Nutrition Society members. We’d love to see you there — bring your friends, your energy, and your appetite!
+
+Screenshot 2026-10-04 at 22.39.31.png
+
+📅 Date: 7th Oc
+⏰ Time: 10:00-10:30
+📍 Location: Meeting Room 5 and 6
 
 # Politics Society (PolSoc)
