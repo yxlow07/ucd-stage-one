@@ -1,0 +1,238 @@
+{
+  "main": {
+    "id": "72adf0bad749f533",
+    "type": "split",
+    "children": [
+      {
+        "id": "8ef63823382397fc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9549fc5ae4f56e81",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "COMP10040 Computer Architecture/COMP10040 Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "COMP10040 Notes"
+            }
+          },
+          {
+            "id": "73fb5ac2c0a7bf41",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "COMP10330 Critical Thinking/img/Pasted image 20260927230046.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20260927230046"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7b9f5435aad1b755",
+    "type": "split",
+    "children": [
+      {
+        "id": "b5e502c7309b829d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fe99b494f8e2b07d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "4ddea3306466a270",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "161d975ece821c8a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8dd583ab131fb7b5",
+    "type": "split",
+    "children": [
+      {
+        "id": "6451562a6cee97ef",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3ce83235f4e57a05",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "c2e93acd863a698e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "35de9d76a61991e6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "e7791b3819574057",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "982f5d09b34d53da",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false,
+      "pdf-notes:PDF.notes": false,
+      "pdf-notes:PDF.notes (New blank file)": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "vscode-editor:Create Code File": false
+    }
+  },
+  "active": "fe99b494f8e2b07d",
+  "lastOpenFiles": [
+    "COMP10330 Critical Thinking/Lectures/W5 L9 System Failure and Human Error.pdf",
+    "COMP10330 Critical Thinking/img/Pasted image 20260927225952.png",
+    "COMP10330 Critical Thinking/img/Pasted image 20260920114944.png",
+    "COMP10330 Critical Thinking/img/Pasted image 20260920114918.png",
+    "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 6 Homework Sheet.pdf",
+    "MATH10200 Matrix Algebra/Lectures/W4 Matrix Algebra.pdf",
+    "MATH10200 Matrix Algebra/Lectures/W5 Transpose and Graph Theory.pdf",
+    "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
+    "COMP10040 Computer Architecture/Practicals/Challenge Sheet 1.md",
+    "Societies/iGEM Application/~WRD0002.tmp",
+    "Societies/iGEM Application/~WRL0001.tmp",
+    "Societies/iGEM Application/~WRD0000.tmp",
+    "Societies/iGEM Application/CV_Low_Yu_Xuan.pdf",
+    "Societies/iGEM Application/~WRL0005.tmp",
+    "Societies/iGEM Application/~WRD0004.tmp",
+    "Societies/iGEM Application/~$_Low_Yu_Xuan.docx",
+    "COMP10040 Computer Architecture/COMP10040 Notes.md",
+    "COMP10330 Critical Thinking/COMP10330 Notes.md",
+    "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md",
+    "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 3 Solution.md",
+    "COMP10070 Formal Foundations/COMP10070 Notes.md",
+    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
+    "Societies/I&E/Application for Fellowship.md",
+    "MATH10200 Matrix Algebra/img/Pasted image 20260930214715.png",
+    "MATH10200 Matrix Algebra/img/Pasted image 20260930214718.png",
+    "TODO List.md",
+    "Societies/Events Tracking.md",
+    "COMP10040 Computer Architecture/Practicals/img/Pasted image 20260928143305.png",
+    "COMP10040 Computer Architecture/Practicals/img/20260928_141629.jpg"
+  ]
+}
