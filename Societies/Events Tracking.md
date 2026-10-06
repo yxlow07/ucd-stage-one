@@ -33,6 +33,7 @@ Location: Quinn School of Business
 # Film & Video Society (FilSoc)
 
 # Games Society (GamSoc)
+![[Pasted image 20261006232355.png]]
 
 # Investors & Entrepreneurs Society (IESoc)
 # Malaysian Society (MalSoc)
