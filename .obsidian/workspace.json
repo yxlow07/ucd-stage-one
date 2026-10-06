@@ -20,21 +20,8 @@
               "icon": "lucide-file",
               "title": "COMP10040 Notes"
             }
-          },
-          {
-            "id": "73fb5ac2c0a7bf41",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "COMP10330 Critical Thinking/img/Pasted image 20260927230046.png"
-              },
-              "icon": "lucide-image",
-              "title": "Pasted image 20260927230046"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"

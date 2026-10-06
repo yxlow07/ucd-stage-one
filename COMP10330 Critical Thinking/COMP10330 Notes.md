@@ -5,6 +5,7 @@
 - Consider diff perspectives
 - Understand the claim and its evidences
 - Using informed judgement to shape what we **believe** and **do**
+
 $$
 \begin{array}{l} \\
 \textbf{Process:} \\
