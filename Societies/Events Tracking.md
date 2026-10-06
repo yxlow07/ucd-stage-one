@@ -26,11 +26,26 @@ Date: Saturday 10th October
 Time: Doors open at 8:30 am
 Location: Quinn School of Business
 # Food Society (FooSoc)
+![[Pasted image 20261006232936.png]]
 
 # Badminton (BadSoc)
 # Engineering Society (EngSoc)
+DELLOITE CAREERS TALK
+Fancy knowing what actually happens after graduation? Deloitte are coming in on 15th October for a careers talk, so come along, hear about the different opportunities on offer, and get a better idea of what life in the real world might look like.  
+
+More details coming soon, keep an eye out.
 
 # Film & Video Society (FilSoc)
+Tuesday 6th: ‘The Florida Project’, 5pm, UCD Cinema
+‘Digger’, 8pm, UCD cinema 
+
+Wednesday 7th: Kino Cafe, 9-10:30am, Red Room, Student Centre 
+After dark screening ‘Portrait of a Lady on Fire’, 6pm, Newman Theatre R 
+
+Thursday 8th: ‘Uptown Girls’, 5pm, UCD Cinema 
+PUB QUIZ, 7:30pm, Farmer Browns Clonskeagh, max capacity of 60 people 
+
+Friday 9th: Intro to photography class, 11am-12pm, Red Room, Student Centre 📸
 
 # Games Society (GamSoc)
 ![[Pasted image 20261006232355.png]]
@@ -53,3 +68,9 @@ Screenshot 2026-10-04 at 22.39.31.png
 📍 Location: Meeting Room 5 and 6
 
 # Politics Society (PolSoc)
+Coffee Morning
+Time: 10am-12am
+Date: Wednesday 7th October
+Location: Global Lounge
+
+Come along to the best recurring polsoc event, our coffee morning. The global lounge is the perfect place to sit down, relax and there’s also board games which everyone plays every week which is actually really cute and whimsy so come along. Our public relations officer is still trying to convince me she can make me a better mocha than Bluebird (she’s failing) but you are welcome to come and judge for yourself!
