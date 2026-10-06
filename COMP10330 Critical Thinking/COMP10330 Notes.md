@@ -251,230 +251,167 @@ Individual privacy
 > Self-tracking technology: balancing potential for empowering users and risks for their wellbeing, autonomy, and safety.
 
 # L7 Understanding AI, Gen AI and Associated Costs
-### Artificial Intelligence (AI) and Generative AI (GenAI)
+### AI and GenAI
 #### Definitions of AI
-- **Nilsson (1998)**: Intelligent behavior in artifacts involving perception, reasoning, learning, communicating, and acting in complex environments
-- **Zuñiga et al. (2023)**: Tangible real-world capability of non-human machines to perform, task solve, communicate, interact, and act logically as biological humans
-- **Abbass (2021)**: Social and cognitive phenomena enabling machines to socially integrate with society to perform competitive cognitive tasks and communicate
+- Nilsson: Machines acting, reasoning, learning in complex envs
+- Zuñiga: Machines performing tasks and interacting logically like humans
+- Abbass: Machines integrating socially to perform cognitive tasks
 
 $$
-\text{Artificial Intelligence (AI)} \supset \text{Machine Learning (ML)} \supset \text{Deep Learning (DL)}
+\text{AI} \supset \text{ML} \supset \text{DL}
 $$
-- **AI**: Computer systems mimicking human intelligence to solve problems and understand language
-- **Machine Learning (ML)**: Teaching systems to learn from data to improve performance without explicit programming
-- **Deep Learning (DL)**: Layered neural networks finding complex patterns (e.g. speech and image recognition)
+- **AI**: Systems mimicking human intelligence to solve problems
+- **ML**: Learning patterns from data without explicit rules
+- **DL**: Multi-layered neural nets for complex patterns (images, speech)
 
 #### Generative AI (GenAI)
-> **Generative AI**: Computational techniques capable of generating seemingly new, meaningful content (text, images, audio) from training data (Feuerriegel et al., 2023).
+> Definition: AI that generates new content (text, image, audio) from training data
 
-- Examples: Chatbots (ChatGPT), image generation (DALL-E)
-- Glitches & artifacts: Incoherent fingers/hands, text misspelling in images
+- E.g. ChatGPT, Midjourney
+- Glitches: Extra/deformed fingers, garbled text in images
 
-### Known limitations of Generative AI
-- **Accuracy & reliability**: Sounds convincing and plausible, but can be:
-	- Inaccurate, incomplete, or fabricated ("hallucinations")
-	- Only valid in specific contexts or prompts
-	- Biased or outdated based on training data
-- **Transparency & control**:
-	- "Black boxes": Inner logic is opaque
-	- Users have minimal control over model biases
-	- Prompting responsibility does not equal responsibility for model errors
-- **Scope & context**:
-	- Struggles with niche, domain-specific knowledge
-	- Misses nuances and real-world context in complex queries
-	- Overgeneralises; inappropriate for rigorous academic/professional use
-- **Ethical & practical concerns**:
-	- Can amplify harmful/toxic material if prompted improperly
-	- Limited safeguards against unsafe outputs
-	- Plagiarism and IP/copyright disputes
-	- Substantial computational and environmental footprint
-
-> Users need critical thinking and verification skills to safely interact with Generative AI.
+### Limitations of GenAI
+- **Accuracy & Hallucinations**: Sounds plausible and authoritative, but can be wrong, biased, or made up
+- **Black box**: Opaque inner workings; users lack control over biases
+- **Context blind**: Misses real-world nuances; struggles with niche domains
+- **Ethics & IP**: Plagiarism, copyright issues, amplified toxic content
+- Needs critical thinking: Never trust outputs without verification
 
 ### Hype vs Reality
-- **Myth 1: "GenAI is sentient or conscious"**
-	- Often **anthropomorphised** (attributing human consciousness/agency)
-	- Reality: Statistical models predicting patterns from massive data; "invisible machinery pretending to be a person" / "spreadsheet with an attitude"
-- **Myth 2: "GenAI is objective and unbiased"**
-	- Reflects and amplifies societal biases:
-		1. **Training data**: Ingests historical human biases
-		2. **Design choices**: Human engineers choose objectives and data curation
-		3. **Context insensitivity**: Matches tokens without understanding real-world semantics
-		4. **Feedback loops**: Reinforces dominant majority patterns (e.g. covert dialect-based discrimination)
-- **Illusion of magic**: Fluent outputs mislead users into overestimating reliability and understanding
+- **Myth 1: Sentient / Conscious**
+	- Anthropomorphism: Attributing human mind/feelings to machines
+	- Reality: Statistical token predictor ("spreadsheet with an attitude")
+- **Myth 2: Objective & Unbiased**
+	- Reflects human biases in training data and developer choices
+	- Context-blind token matching amplifies stereotypes
+- **Illusion of magic**: Fluent language tricks users into overestimating understanding
 
-### Environmental costs of AI
+### Environmental Costs
 - **Life cycles**:
-	- **Software life cycle**: Data collection $\to$ Model building $\to$ Training $\to$ Validation $\to$ Deployment $\to$ Inference $\to$ Retirement
-	- **Hardware life cycle**: Raw material extraction $\to$ Production $\to$ Transport $\to$ Data centre construction $\to$ E-waste $\to$ Disposal
-- **Model Training vs Running at scale (Inference)**:
-	- **Training**: Massive upfront computational power; carbon footprint depends on datacenter location, grid source, and cooling
-	- **Inference**: Continuous daily queries add up to massive ongoing energy and resource consumption
-- **Direct vs Indirect impacts**:
-	- **Direct**: Carbon emissions, high water consumption for cooling, mineral mining, e-waste
-	- **Indirect**: Emissions driven by AI applications, hazardous e-waste disposal
-- Dual role: AI consumes vast resources, but can also aid in energy optimization and environmental monitoring
+	- Software: Data collection $\to$ Training $\to$ Deployment $\to$ Inference
+	- Hardware: Mining minerals $\to$ Data centres $\to$ E-waste
+- **Training vs Inference**:
+	- Training: Massive upfront compute, power, and water cooling
+	- Inference: Daily queries at scale = continuous energy drain
+- **Direct impacts**: Carbon emissions, high water cooling, mineral mining, e-waste
+- Dual role: High energy consumption vs used to optimize green tech
 
-### The human labour behind AI
-#### Data annotation and content moderation
-- AI relies on millions of human-labelled inputs (tagging, transcribing, flagging toxic content)
-- Micro-task platforms (e.g. Amazon Mechanical Turk, reCAPTCHA)
-- Work is low-paid, precarious, and invisible
+### The Human Labour Behind AI
+#### Data Annotation & Moderation
+- AI relies on millions of human labels (tagging, transcribing, filtering toxic content)
+- Micro-task platforms: MTurk, reCAPTCHA
+- Low-paid, precarious, psychologically taxing
 
 #### Ghost work
-> **Ghost work**: Hidden human labour required to keep AI systems functional (data labelling, moderation, quality verification).
-- Characteristics:
-	- Globally distributed, heavily concentrated in the Global South
-	- Insecure contracts, sub-minimum wages, rarely acknowledged by tech companies
-> AI is not auto-sufficient: it depends on invisible human labour, physical infrastructure, and natural resources.
+> **Ghost work**: Hidden human labour keeping AI functional (labelling, content moderation, quality checks)
+- Concentrated in Global South, sub-minimum wage, unacknowledged
+- AI isn't self-sufficient: Depends heavily on hidden human labour and physical resources
 
 # L8 (Gen)AI and the Human Role: Augmentation vs Replacement
-### The Mechanical Turk Analogy: Invisible Human Labour
-- **Mechanical Turk (1769)**:
-	- Wolfgang von Kempelen's "automated chess master"
-	- Reality: Illusion of automation — a skilled human chess player was concealed inside the cabinet
-- **From chess machines to AI**:
-	- Deep Blue (1997) & AlphaGo (2016): Presented as machine intelligence triumphs, yet relied entirely on millions of human-generated games
-- **Amazon Mechanical Turk (MTurk)**:
-	- Platform for low-paid micro-tasks
-	- *"Artificial Artificial Intelligence reverses the roles of computers and humans"* — Jeff Bezos
+### Invisible Human Labour
+- **Mechanical Turk (1769)**: Fake chess automaton with a human chess master hidden inside cabinet
+- **Chess machines to AI**: Deep Blue & AlphaGo hyped as machine genius, but built on millions of human games
+- **Amazon MTurk**: Crowdsourcing micro-tasks ("Artificial Artificial Intelligence" — humans doing machine work)
 
-### Five Levels of Automation (Burggräf et al., 2018)
+### Five Levels of Automation
 $$
-\text{1. Human only} \to \text{2. Assisted} \to \text{3. Highly-automated} \to \text{4. Fully automated} \to \text{5. Autonomous}
+\text{Human only} \to \text{Assisted} \to \text{Highly-automated} \to \text{Fully automated} \to \text{Autonomous}
 $$
-1. **Human only**: Self-reliant decision-making by human alone
-2. **Assisted**: Human makes decisions with assistance systems support
-3. **Highly-automated**: System automates major steps; human retains final decision
-4. **Fully automated**: System makes decisions; human intervenes only during errors
-5. **Autonomous**: Fully automated; no human needed
+1. **Human only**: Decisions by human alone
+2. **Assisted**: Machine suggests / supports
+3. **Highly-automated**: Machine does major steps, human makes final call
+4. **Fully automated**: Machine acts, human intervenes only on errors
+5. **Autonomous**: Fully automated, no human needed
 
 ### Non-Critical vs Critical Contexts
-#### In Non-Critical Contexts
-> Situations where errors carry low/negligible risk, and consequences are easily corrected.
+#### Non-Critical Contexts
+> Low risk; errors are easily corrected (writing drafts, coding help, brainstorming)
 
-- **Use cases**: Co-pilot for writing (drafting, editing), visuals generation, coding (debugging), everyday productivity
-- **Benefits**: Faster task completion, brainstorming, accessibility/language help, reduced cognitive load on repetitive work
-- **Risks**:
-	- Over-reliance leading to generic, unoriginal work
-	- Hallucinations and false citations
-	- Atrophy of foundational human skills and critical thinking
-	- Academic dishonesty and copyright ambiguity
-	- Reinforcing stereotypes
+- Benefits: Speed, brainstorming, lowers repetitive load
+- Risks: Skill atrophy, generic output, hallucinations, over-reliance
 
-#### In Critical Contexts
-> Contexts where lives, rights, or livelihoods are at stake (health, transport, law, safety).
+#### Critical Contexts
+> High stakes; lives, rights, or safety on the line (healthcare, transport, law)
 
 - **Traditional AI vs GenAI**:
-	- *Traditional AI*: Pattern recognition, anomaly detection, predictive diagnostics (e.g. cancer detection)
-	- *GenAI*: Communication, transcription, structured clinical summaries (e.g. therapy/GP notes)
-- **Mental health chatbots**:
-	- Low-barrier emotional support (e.g. Woebot), but lacks clinical safety protocols
-	- Can lead to dangerous advice, prompting state bans/regulations (e.g. Illinois, New Jersey)
-- **Training professionals**: Simulating patient interactions for therapist training (e.g. TherapyTrainer)
-- **Risks & failures**:
-	- Over-promising telehealth AI leading to collapse (e.g. Babylon Health bankruptcy)
-	- Need for feminist intersectionality to prevent bias against marginalized groups
+	- Traditional: Pattern recognition / diagnostics (e.g. cancer scan)
+	- GenAI: Communication, summaries (e.g. GP/therapy notes)
+- **Mental health chatbots**: Low-barrier support (e.g. Woebot), but lacks clinical safety protocols $\to$ dangerous advice
+- **Failures**: Overhyping leading to collapse (e.g. Babylon Health bankruptcy)
 
 ### The Automation Divide
-- **Most vulnerable roles**:
-	- Routine, repetitive, rules-based tasks (data entry, customer support, basic coding, warehouse sorting)
-	- Disproportionately lower-paid, non-critical sectors
-- **Resilient roles**:
-	- Roles demanding nuanced human judgment, empathy, creativity, and oversight
-	- Critical domains, manual crafts, complex ecosystem management
+- **Vulnerable roles**: Routine, rules-based tasks (data entry, basic coding, support)
+- **Resilient roles**: Requires empathy, human judgement, hands-on craft, complex oversight
 
 ### Responsible AI
-> **Responsible AI**: Code of behaviour governing the ethical consequences of autonomous systems — guiding AI design and, most importantly, human actions around AI use (Virginia Dignum, 2019).
+> Definition: Ethical principles guiding AI design and human usage
 
-- **Key principles**:
-	1. **Transparency**: Clear explanation of how decisions and outputs are made
-	2. **Fairness**: Avoiding and correcting bias or discrimination
-	3. **Accountability**: Holding developers, companies, and institutions liable for outcomes
-	4. **Privacy**: Protecting personal data and upholding informed consent
-	5. **Sustainability**: Accounting for social and environmental impact
-- Central question: *Who is held accountable when an AI assistant causes harm?*
+- Key principles:
+	1. **Transparency**: Explainable decisions and outputs
+	2. **Fairness**: Avoid and fix bias
+	3. **Accountability**: Who is liable when AI harms?
+	4. **Privacy**: Consent and data protection
+	5. **Sustainability**: Social and environmental footprint
 
 # L9 System Failure and Human Error
-### The Myth of Flawless Systems and Perfect Humans
-- Systems fail: Software bugs, hardware decay, network outages
-- Humans make errors: Fatigue, high cognitive load, stressful environments, misleading UI design
-- **Resilient technology design**: Anticipate errors instead of assuming perfection
+### Systems and Humans
+- Systems fail: Bugs, hardware decay, network outages
+- Humans make errors: Fatigue, high cognitive load, poor UI design
+- **Resilient design**: Anticipate errors instead of assuming perfection
 
-### Systems Failures
-- **Software failures**:
-	- Bugs and coding logic errors
-	- Poor handling of edge cases
-	- Unhandled exceptions
-	- Incompatibilities between OS/software versions
-	- Inaccessibility and exclusion by design
-- **Hardware failures**:
-	- Component wear, defects, and planned obsolescence
-	- Power surges and outages
-	- Overheating and thermal throttling
-	- Memory and storage corruption
-- **Infrastructure & network failures**:
-	- Connectivity disruptions
-	- Server crashes or traffic overloads
-	- Cloud service outages
-	- Cybersecurity breaches disrupting availability
+### System Failures
+- **Software**: Bugs, unhandled exceptions, edge cases, OS incompatibilities
+- **Hardware**: Component wear, power outages, overheating, memory corruption
+- **Infrastructure**: Network drops, server crashes, cloud outages, security breaches
 
-### Human Error (Reason, 1990)
-> Definition: A planned sequence of mental or physical activities fails to achieve its intended outcome, without the intervention of chance.
+### Human Error
+> Definition: Planned action fails to achieve intended outcome (not due to chance)
 
 #### Error Taxonomy
-1. **Slips and Lapses (Execution Failures)**:
-	- Intention was correct, but execution failed
-	- **Slips**: Observable action errors (doing the wrong action; e.g. clicking wrong button)
-	- **Lapses**: Memory or attention errors (forgetting to perform an action)
-	- Triggered during automatic/routine tasks under fatigue or distraction
-	- *E.g.* CHIRP incident: Experienced pilot intended to retract landing gear after takeoff, but raised the flaps instead due to habitual motor action
-2. **Mistakes (Planning & Decision Errors)**:
-	- Intended action is wrong; plan is inadequate
-	- Caused by flawed mental models or misunderstandings of system behavior
-	- Common in novel, ambiguous scenarios with unclear feedback
+1. **Slips & Lapses (Execution Failures)**:
+	- Plan was right, execution failed
+	- **Slips**: Action error (e.g. clicked wrong button)
+	- **Lapses**: Memory error (e.g. forgot a step)
+	- E.g. Pilot meant to retract landing gear, pulled flaps instead (habitual action)
+2. **Mistakes (Planning Errors)**:
+	- Plan was wrong from flawed mental model or bad info
+	- Common in novel, unfamiliar situations
 3. **Violations (Intentional Deviations)**:
-	- Deliberate departure from rules or safe procedures
-	- Usually non-malicious; caused by time pressure, clunky rules, or organizational incentives (e.g. engineer skipping security checks to hit a deadline)
+	- Deliberate rule-breaking (usually non-malicious; caused by time pressure or bad procedures)
 
-#### Cognitive & Contextual Factors
-- **Cognitive load**: Excessive information or multitasking
-- **Stress & fatigue**: Impairs attention, working memory, and decision quality
-- **Automation bias**: Complacency (over-trust) or unwarranted distrust of automated tools
-- **Poor visibility/feedback**: System state remains invisible or ambiguous to user
+#### Contributing Factors
+- **Cognitive load**: Info overload or multitasking
+- **Stress & fatigue**: Impairs memory and decisions
+- **Automation bias**: Blind trust (complacency) or distrust in tools
+- **Poor visibility**: System status is hidden or confusing
 
 #### Case Study: Boeing 737 MAX
-- Two crashes killing 346 people due to MCAS software failure
-- **System failure**: Single point of failure (one faulty sensor, no redundancy/cross-check); pilots not told MCAS existed
-- **Human factors**: Inadequate pilot training, poor sensor feedback, overwhelming cockpit alarms during crisis
+- Two crashes (346 deaths) from MCAS software failure
+- **System failure**: Single point of failure (one faulty sensor, no redundancy); pilots unaware MCAS existed
+- **Human factors**: Inadequate training, confusing sensor feedback, overwhelming cockpit alarms
 
 ### System Resilience
-> **Resilience**: The capacity of a system to anticipate, absorb, recover from, and adapt to disruptions (focuses on recovery and adaptation, not just failure prevention).
+> **Resilience**: Capacity to anticipate, absorb, recover from, and adapt to failures
 
 - **Robustness vs Resilience**:
-	- **Robustness**: Resisting disturbance to *prevent* failure (e.g. hospital backup generator)
-	- **Resilience**: Adapting to *cope with* failure and restore function (e.g. flexible emergency triage protocols)
-- **Learning from failure**: Post-incident analysis targeting systemic/latent weaknesses without punitive individual blame (e.g. NASA ASRS anonymous reporting)
+	- **Robustness**: Resisting disturbance to *prevent* failure (e.g. backup generator)
+	- **Resilience**: Adapting to *cope with* failure and recover (e.g. flexible emergency triage)
+- Learning from failure: Blameless post-mortems targeting root systemic issues (e.g. NASA ASRS anonymous reporting)
 
-### Designing for Efficient Recovery
-Four core design principles:
-1. **Supporting situational awareness**:
-	- Enables users to perceive what is happening, comprehend significance, and project future state
-	- Provide visual cues, real-time status updates, and contextual failure details (what failed, where, why)
-	- *E.g.* Air France AF447: Pitot tubes froze $\to$ conflicting instrument alarms $\to$ pilots lost situational awareness, leading to fatal stall
-2. **Clear feedback and error messages**:
-	- Plain language explanations of what went wrong and immediate impact
-	- Advance confirmation for destructive actions (e.g. "permanently delete 1,176 items?")
-	- Actionable recovery instructions ("Try X", "Restart Y"), avoid alarmist or blaming tone
+### Designing for Recovery
+1. **Situational awareness**:
+	- Visual cues and real-time status (what failed, where, why)
+	- E.g. AF447: Frozen pitot tubes $\to$ conflicting alarms $\to$ pilots lost situational awareness
+2. **Clear feedback & error messages**:
+	- Plain language explanations and next steps ("Try X", "Restart Y")
+	- Confirmations for destructive actions (e.g. "Delete 1,000 items?")
 3. **Graceful degradation**:
-	- Maintain partial/reduced functionality during component failure to prevent total system collapse
-	- Strategies: Offline/cached modes (e.g. offline documents), progressive feature reduction, prioritizing critical workflows (e.g. medical scanners falling back from 3D to 2D)
-4. **Manual override and recovery tools**:
-	- Restores human agency when automation misbehaves
-	- Overrides must be visible, easily accessible, and provide clear confirmation when manual mode is engaged (e.g. driver takeover in autonomous vehicles)
+	- Keep core functions working during partial failure (e.g. offline document mode)
+4. **Manual override**:
+	- Easy human takeover when automation fails (e.g. driver takeover in self-driving cars)
 
-### Resilience in Sociotechnical Systems
-Resilience requires integration across three pillars:
-- **Humans**: Training, situational awareness, cognitive support
-- **Technologies**: Redundancy, fault tolerance, graceful degradation
-- **Organisations**: Safety culture, open communication, blameless reviews
+### Sociotechnical Resilience
+Resilience needs 3 pillars:
+- **Humans**: Training, situational awareness
+- **Tech**: Redundancy, fault tolerance, graceful degradation
+- **Org**: Safety culture, open reporting, blameless reviews
