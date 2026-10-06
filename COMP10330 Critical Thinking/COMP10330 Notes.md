@@ -323,7 +323,6 @@ $$
 
 #### Ghost work
 > **Ghost work**: Hidden human labour required to keep AI systems functional (data labelling, moderation, quality verification).
-
 - Characteristics:
 	- Globally distributed, heavily concentrated in the Global South
 	- Insecure contracts, sub-minimum wages, rarely acknowledged by tech companies
