@@ -54,7 +54,7 @@ Marks Distribution
 
 ### Propositional Logic
 > **Proposition** - *Smallest building blocks for constructing arbitrarily complex statements*
-> Definition: A sentence which is either true or false
+> Definition: Underlying meaning of a declarative sentence, which is either true or false
 - Propositions can be assigned truth values
 
 > **Prime propositions**
@@ -64,15 +64,16 @@ Marks Distribution
 > Complex expressions constructed using prime propositions
 
 ### Propositional Connectives
+'* Ordered in precedence rules, brackets override
 
 | Symbol | Name         | Definition                                                                                  |
 | ------ | ------------ | ------------------------------------------------------------------------------------------- |
-| ∧      | Conjunction  | p ∧ q is *true* if and only if both p and q are *true*, p and q are called **conjuncts**    |
 | ¬      | Negation     | ¬p is *true* if and only if p is *false*                                                    |
+| ∧      | Conjunction  | p ∧ q is *true* if and only if both p and q are *true*, p and q are called **conjuncts**    |
 | ∨      | Disjunction  | p ∨ q is *true* if and only if p is *true* or q is *true*, p and q are called **disjuncts** |
-| ⇔      | Equivalance  | p ⇔ q is *true* if and only if p and q have the *same truth value.*                         |
-| ⇒      | Implication  | p ⇒ q is *false* if and only if p is *true* and q is *false*                                |
 | ⊕      | Exclusive OR | (p v q) ^ ¬(p ^ q)                                                                          |
+| ⇒      | Implication  | p ⇒ q is *false* if and only if p is *true* and q is *false*                                |
+| ⇔      | Equivalance  | p ⇔ q is *true* if and only if p and q have the *same truth value.*                         |
 '* Formalization means writing the argument in abstract form and using propositional connectives
 
 ### Ambiguity and Precision
@@ -90,7 +91,13 @@ Marks Distribution
 	- Rules for the syntax (Grammar)
 	- Semantic interpretation (Giving meaning to well-formed sentences)
 - Grammatical sentence: Well formed word-strings
-# L5 Propositional Logic and Truth Tables
+
+> **Formula**
+> Sentence (in this case, in propositional logic) written using the alphabet of the language (*symbols/identifiers*, *punctuation* and *propositional connectives*)
+
+> **Well-formed Formula**
+>  Formula that uses only the alphabet of the language and *obeys the grammatical rules* given in the syntax of the language
+### Truth tables
 
 | p   | q   | ¬q  | p^¬q | q v p | p^¬q ⇒ q v p |
 | --- | --- | --- | ---- | ----- | ------------ |
@@ -98,13 +105,13 @@ Marks Distribution
 | T   | F   | T   | T    | T     | T            |
 | F   | T   | F   | F    | T     | T            |
 | F   | F   | T   | F    | F     | T            |
-> Every combinations have a T output, so it is considered a **tautology**
-
-| p   | q   | ¬p  | ¬p V q | p ⇒ q | p ⇒ q ⇔¬p V q |
-| --- | --- | --- | ------ | ----- | ------------- |
-| T   | T   | F   | T      | T     | T             |
-| T   | F   | F   | F      | F     | T             |
-| F   | T   | T   | T      | T     | T             |
-| F   | F   | T   | T      | T     | T             |
 > In truth tables, all prime propositions **must be** written in **alphabetical order**
 
+> **Tautology/Valid Proposition**
+> Compound proposition which is true under all possible assignments of truth values to its prime propositions
+
+> **Contradiction/Inconsistent Proposition**
+> Compound proposition which is false under all possible assignments of truth values to its prime propositions
+
+> **Contingent Proposition**
+> Compound proposition which is neither a tautology nor a contradiction
