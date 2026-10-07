@@ -55,7 +55,8 @@
               "title": "W3 L6 Transformational Proofs"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       },
       {
         "id": "9f2f4f23807b6f2c",
@@ -247,9 +248,9 @@
   },
   "active": "cbd4c78366d57bdd",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/Tutorials/W5 Tutorial 7.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W5 Tutorial 7 Solution.md",
     "COMP10070 Formal Foundations/Lectures/W3 L6 Transformational Proofs.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W5 Tutorial 7 Solution.md",
+    "COMP10070 Formal Foundations/Tutorials/W5 Tutorial 7.pdf",
     "COMP10070 Formal Foundations/Lectures/W4 L7 Transformational Proofs 2.pdf",
     "COMP10070 Formal Foundations/Lectures/W4 L8 More Transformational Proofs.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
