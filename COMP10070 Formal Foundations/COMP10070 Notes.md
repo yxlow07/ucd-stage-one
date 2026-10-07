@@ -65,13 +65,17 @@ Marks Distribution
 
 ### Propositional Connectives
 
-| Symbol | Name        | Definition                                                                                  |
-| ------ | ----------- | ------------------------------------------------------------------------------------------- |
-| ∧      | Conjunction | p ∧ q is *true* if and only if both p and q are *true*, p and q are called **conjuncts**    |
-| ¬      | Negation    | ¬p is *true* if and only if p is *false*                                                    |
-| ∨      | Disjunction | p ∨ q is *true* if and only if p is *true* or q is *true*, p and q are called **disjuncts** |
-| ⇔      | Equivalance | p ⇔ q is *true* if and only if p and q have the *same truth value.*                         |
-| ⇒      | Implication | p ⇒ q is *false* if and only if p is *true* and q is *false*                                |
+| Symbol | Name         | Definition                                                                                  |
+| ------ | ------------ | ------------------------------------------------------------------------------------------- |
+| ∧      | Conjunction  | p ∧ q is *true* if and only if both p and q are *true*, p and q are called **conjuncts**    |
+| ¬      | Negation     | ¬p is *true* if and only if p is *false*                                                    |
+| ∨      | Disjunction  | p ∨ q is *true* if and only if p is *true* or q is *true*, p and q are called **disjuncts** |
+| ⇔      | Equivalance  | p ⇔ q is *true* if and only if p and q have the *same truth value.*                         |
+| ⇒      | Implication  | p ⇒ q is *false* if and only if p is *true* and q is *false*                                |
+| ⊕      | Exclusive OR | (p v q) ^ ¬(p ^ q)                                                                          |
+'* Formalization means writing the argument in abstract form and using propositional connectives
+
+### Ambiguity and Precision
 
 # L5 Propositional Logic and Truth Tables
 
@@ -82,7 +86,6 @@ Marks Distribution
 | F   | T   | F   | F    | T     | T            |
 | F   | F   | T   | F    | F     | T            |
 > Every combinations have a T output, so it is considered a **tautology**
-> for ⇒, the only case that it will be false is T implies F, the rest is T
 
 | p   | q   | ¬p  | ¬p V q | p ⇒ q | p ⇒ q ⇔¬p V q |
 | --- | --- | --- | ------ | ----- | ------------- |
