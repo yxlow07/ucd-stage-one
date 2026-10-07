@@ -4,75 +4,51 @@
     "type": "split",
     "children": [
       {
-        "id": "7361d9ef8a53dc16",
+        "id": "135a3ced72181968",
         "type": "tabs",
         "children": [
           {
-            "id": "218bdd272284236f",
+            "id": "09c5db073351d3ad",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W5 Tutorial 7.pdf"
+                "file": "COMP10070 Formal Foundations/Lectures/W1 L1 Introduction to Formal Foundation.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W5 Tutorial 7"
-            }
-          },
-          {
-            "id": "8d7462fc7e68fb2a",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Lectures/W4 L7 Transformational Proofs 2.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W4 L7 Transformational Proofs 2"
-            }
-          },
-          {
-            "id": "68f95b731d57da28",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Lectures/W4 L8 More Transformational Proofs.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W4 L8 More Transformational Proofs"
-            }
-          },
-          {
-            "id": "b221e7582d140ba0",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Lectures/W3 L6 Transformational Proofs.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W3 L6 Transformational Proofs"
+              "title": "W1 L1 Introduction to Formal Foundation"
             }
           }
         ]
       },
       {
-        "id": "9f2f4f23807b6f2c",
+        "id": "cc5d034614935dc5",
         "type": "tabs",
         "children": [
           {
-            "id": "cbd4c78366d57bdd",
+            "id": "6d8cd3b2ef9aee67",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W5 Tutorial 7 Solution.md",
+                "file": "COMP10070 Formal Foundations/COMP10070 Notes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "W5 Tutorial 7 Solution"
+              "title": "COMP10070 Notes"
+            }
+          },
+          {
+            "id": "bd85db47a1444182",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Logical Laws.jpg"
+              },
+              "icon": "lucide-image",
+              "title": "Logical Laws"
             }
           }
         ]
@@ -245,14 +221,17 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "cbd4c78366d57bdd",
+  "active": "09c5db073351d3ad",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/COMP10070 Notes.md",
+    "COMP10070 Formal Foundations/Lectures/W1 L1 Introduction to Formal Foundation.pdf",
+    "COMP10070 Formal Foundations/Logical Laws.jpg",
+    "TODO List.md",
+    "COMP10070 Formal Foundations/Lectures/W3 L6 Transformational Proofs.pdf",
+    "COMP10070 Formal Foundations/Lectures/W4 L8 More Transformational Proofs.pdf",
+    "COMP10070 Formal Foundations/Lectures/W4 L7 Transformational Proofs 2.pdf",
     "COMP10070 Formal Foundations/Tutorials/W5 Tutorial 7.pdf",
     "COMP10070 Formal Foundations/Tutorials/W5 Tutorial 7 Solution.md",
-    "COMP10070 Formal Foundations/Lectures/W3 L6 Transformational Proofs.pdf",
-    "COMP10070 Formal Foundations/Lectures/W4 L7 Transformational Proofs 2.pdf",
-    "COMP10070 Formal Foundations/Lectures/W4 L8 More Transformational Proofs.pdf",
-    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "Untitled.base",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md",
     "Societies/Events Tracking.md",
@@ -263,8 +242,6 @@
     "COMP10040 Computer Architecture/Practicals/Quiz 1 Quiz 2 Answers.pdf",
     "COMP10040 Computer Architecture/Lectures/W1 Evolution_of_Computing_Part_1.pdf",
     "COMP10040 Computer Architecture/Lectures/W3 Data and Memory.pdf",
-    "COMP10040 Computer Architecture/Lectures/Optimized Slides/~$W3 Data and Memory.pptx",
-    "COMP10070 Formal Foundations/Logical Laws.jpg",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 6 Homework Sheet Solution.md",
     "COMP10330 Critical Thinking/img/Pasted image 20260927230046.png",
     "COMP10330 Critical Thinking/img/Pasted image 20260927225952.png",
@@ -278,7 +255,6 @@
     "Societies/I&E/Application for Fellowship.md",
     "MATH10200 Matrix Algebra/img/Pasted image 20260930214715.png",
     "MATH10200 Matrix Algebra/img/Pasted image 20260930214718.png",
-    "TODO List.md",
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20260928143305.png"
   ]
 }

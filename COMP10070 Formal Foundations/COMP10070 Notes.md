@@ -1,3 +1,7 @@
+COMP10070 Formal Foundations 1
+Module Coordinator: John Dunnion
+
+
 
 | Symbol | Meaning     |
 | ------ | ----------- |
