@@ -23,7 +23,7 @@ Marks Distribution
 > **Logic**
 > Logic provides a way to deduce knowledge in each discipline from a relatively small number of explicitly stated facts or hypotheses
 
-### Problems with Natural Languages
+### Problems with Natural Languages*
 - Natural language is **expressive** and **flexible** but **ambiguous** and **imprecise**
 - There is **more than 1** natural language, but 1 precise one is better
 - ***Language of logic????***
@@ -44,14 +44,34 @@ Marks Distribution
 	- Allows reasoning about *validity* independent from factual truth of clauses
 	- Has two correctness: 1. Validity of abstract argument; 2. Correctness of material truth
 - Allows CS to perform SoC design principle
+### Arguments**
+> **Argument**
+> Relationship between statements, ordered in a way so that some sentences (*premises*) serve as basis to accept another statement (*conclusion*)
+- Deductive argument: Justified conclusion relying on basis of the premises
+- Inductive argument: Generalization of particular instances of knowledge, on basis of strong but inconclusive evidence??
+- All arguments can be either *valid* or *invalid*
+- Two forms: *Actual form* (sentence) and *Abstract form* (symbols)
 
-| Symbol | Meaning     |
-| ------ | ----------- |
-| ∧      | Logical AND |
-| ¬      | Logical NOT |
-| ∨      | Logical OR  |
-| ⇔      | Equivalance |
-| ⇒      | Implication |
+### Propositional Logic
+> **Proposition** - *Smallest building blocks for constructing arbitrarily complex statements*
+> Definition: A sentence which is either true or false
+- Propositions can be assigned truth values
+
+> **Prime propositions**
+> Most basic type of propositions, basic building blocks which are used to construct complex expressions
+
+> **Compound propositions**
+> Complex expressions constructed using prime propositions
+
+### Propositional Connectives
+
+| Symbol | Name        | Definition                                                                                  |
+| ------ | ----------- | ------------------------------------------------------------------------------------------- |
+| ∧      | Conjunction | p ∧ q is *true* if and only if both p and q are *true*, p and q are called **conjuncts**    |
+| ¬      | Negation    | ¬p is *true* if and only if p is *false*                                                    |
+| ∨      | Disjunction | p ∨ q is *true* if and only if p is *true* or q is *true*, p and q are called **disjuncts** |
+| ⇔      | Equivalance | p ⇔ q is *true* if and only if p and q have the *same truth value.*                         |
+| ⇒      | Implication | p ⇒ q is *false* if and only if p is *true* and q is *false*                                |
 
 # L5 Propositional Logic and Truth Tables
 
