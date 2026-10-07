@@ -59,7 +59,7 @@ f)
 4. p ⇒ q ⇔ ¬p ∨ q - Law of Implication
 		⇔ q ∨ ¬p - Law of commutativity of ∨
 		⇔ ¬(¬q) ∨ ¬p - Law of negation
-		⇔ ¬q ⇒ ¬p - Law of commutativity of ∨
+		⇔ ¬q ⇒ ¬p - Law of implication
 5. (p ∨ q) ∧ (¬p ∨ q) ⇔ (q ∨ p) ∧ (¬p ∨ q) Law of Commutativity of ∨
 				⇔ (q ∨ p) ∧ (q ∨ ¬p) Law of Commutativity of ∨ 
 				⇔ q ∨ (p ∧ ¬p)  Distributive Law of ∨
