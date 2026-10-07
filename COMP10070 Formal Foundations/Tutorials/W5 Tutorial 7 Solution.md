@@ -54,5 +54,9 @@ f)
 					⇔ ¬p ^ true - Law of exclusion of middle
 					⇔ ¬p - Law of Simplification I
 3. p ⇔ q ⇔ (p ⇒ q) ∧ (q ⇒ p) - Law of Equivalence
-		⇔ (q ⇒ p) ∧ (p ⇒ q) - 
-		⇔ q ⇔ p
+		⇔ (q ⇒ p) ∧ (p ⇒ q) - Law of Commutativity
+		⇔ q ⇔ p - Law of Equivalence
+4. p ⇒ q ⇐→ ¬p ∨ q 
+		⇐→ q ∨ ¬p 
+		⇐→ ¬(¬q) ∨ ¬p 
+		⇐→ ¬q ⇒ ¬p
