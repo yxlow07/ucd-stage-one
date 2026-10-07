@@ -1,11 +1,24 @@
-COMP10070 Formal Foundations 1
-Module Coordinator: John Dunnion
+**COMP10070 Formal Foundations 1**
+**Module Coordinator: John Dunnion**
 
 Marks Distribution
 - Tutorial Sheets: 15%
 - Attendance in Tutorials: 5%
 - Assessments: 80%
 	- 10% + 20% + 20% + 20% + 30 % = 80%
+
+Module Outline
+- *Introduction/Overview* 
+- *Propositional logic as a language* 
+- *Transformational proofs* 
+- Deductive proofs 
+- Predicate Logic 
+- Predicates and Quantifiers 
+- Further predicate logic 
+- Interpretation of formulæ 
+- Proofs in predicate logic 
+- Proof by mathematical induction 
+- Finite-state theory 
 
 | Symbol | Meaning     |
 | ------ | ----------- |
