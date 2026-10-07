@@ -159,3 +159,9 @@ Marks Distribution
 - Law of Simplification II
 	- p ∨ (p ∧ q) ≡ p 
 	- p ∧ (p ∨ q) ≡ p
+
+> **Rule of Substitution**
+> Substitute logically equivalent formula for a sub-formulae w/o changing its meaning
+
+> **Rule of Transitivity**
+> If p ≡ q and q ≡ r then p ≡ r
