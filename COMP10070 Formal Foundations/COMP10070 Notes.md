@@ -7,7 +7,7 @@ Marks Distribution
 - Assessments: 80%
 	- 10% + 20% + 20% + 20% + 30 % = 80%
 
-Module Outline
+### Module Outline
 - *Introduction/Overview* 
 - *Propositional logic as a language* 
 - *Transformational proofs* 
@@ -23,7 +23,9 @@ Module Outline
 > **Logic**
 > Logic provides a way to deduce knowledge in each discipline from a relatively small number of explicitly stated facts or hypotheses
 
-Problems with
+### Problems with Natural Languages
+- Natural language is expressive and flexible but **ambiguous** and **imprecise**
+- 
 
 | Symbol | Meaning     |
 | ------ | ----------- |
