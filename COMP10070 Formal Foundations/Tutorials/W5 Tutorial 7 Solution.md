@@ -57,6 +57,7 @@ f)
 		⇔ (q ⇒ p) ∧ (p ⇒ q) - Law of Commutativity
 		⇔ q ⇔ p - Law of Equivalence
 4. p ⇒ q ⇔ ¬p ∨ q - Law of Implication
-		⇔ q ∨ ¬p - Law of 
-		⇔ ¬(¬q) ∨ ¬p 
-		⇔ ¬q ⇒ ¬p
+		⇔ q ∨ ¬p - Law of commutativity of ∨
+		⇔ ¬(¬q) ∨ ¬p - Law of negation
+		⇔ ¬q ⇒ ¬p - Law of commutativity of ∨
+5. 
