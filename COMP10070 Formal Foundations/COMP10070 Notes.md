@@ -99,12 +99,12 @@ Marks Distribution
 >  Formula that uses only the alphabet of the language and *obeys the grammatical rules* given in the syntax of the language
 ### Truth tables
 
-| p   | q   | ¬q  | p^¬q | q v p | p^¬q ⇒ q v p |
-| --- | --- | --- | ---- | ----- | ------------ |
-| T   | T   | F   | F    | T     | T            |
-| T   | F   | T   | T    | T     | T            |
-| F   | T   | F   | F    | T     | T            |
-| F   | F   | T   | F    | F     | T            |
+| p   | q   | ¬q  | p^¬q | q v p | p^¬q ⇒ q v p  |
+| --- | --- | --- | ---- | ----- | ------------- |
+| T   | T   | F   | F    | T     | T             |
+| T   | F   | T   | T    | T     | T             |
+| F   | T   | F   | F    | T     | T             |
+| F   | F   | T   | F    | F     | T (tautology) |
 > In truth tables, all prime propositions **must be** written in **alphabetical order**
 
 > **Tautology/Valid Proposition**
@@ -115,3 +115,44 @@ Marks Distribution
 
 > **Contingent Proposition**
 > Compound proposition which is neither a tautology nor a contradiction
+
+### Logical Proofs
+> **Logical Equivalence**
+> Two formulae is logically equivalent iff their equivalence is a tautology
+
+> **Logical Implication**
+> Formulae p logically imply formulae q iff their implication is a tautology
+
+### Logical Laws
+- Commutative laws (Flipping sides on the symbol)
+	- p ∧ q ≡ q ∧ p
+	- p ∨ q ≡ q ∨ p
+- Associative laws (Only associative through same symbols)
+	- p ∧ (q ∧ r) ≡ (p ∧ q) ∧ r
+	- p ∨ (q ∨ r) ≡ (p ∨ q) ∨ r
+- Distributive laws (Work both ways, like multiplication)
+	- p ∨ (q ∧ r) ≡ (p ∨ q) ∧ (p ∨ r)
+	- p ∧ (q ∨ r) ≡ (p ∧ q) ∨ (p ∧ r) 
+- De Morgan's Law (Diff between 1st and 2nd is basically order of precedence.. distribute ¬ and flip inner symbol)
+	- 1st: ¬(p ∧ q) ≡ ¬p ∨ ¬q
+	- 2nd: ¬(p ∨ q) ≡ ¬p ∧ ¬q
+- Law of Negation / Involution Law
+	- ¬(¬p ) ≡ p
+- Law of Excluded Middle (Complement Law)
+	- p ∨ ¬p ≡ true
+- Law of Contradiction (Complement Law)
+	- p ∧ ¬p ≡ false
+- Law of Implication 
+	- p ⇒ q ≡ ¬p ∨ q 
+- Contrapositive Law 
+	- p ⇒ q ≡ ¬ q ⇒ ¬p 
+- Law of Equivalence 
+	- (p ⇔ q) ≡ (p ⇒ q) ∧ (q ⇒ p)
+- Idempotence
+	- p ∨ p ≡ p 
+	- p ∧ p ≡ p
+- Law of Simplification I
+	- p ∧ true ≡ p 
+	- p ∨ true ≡ true 
+	- p ∧ false ≡ false 
+	- p ∨ false ≡ p
