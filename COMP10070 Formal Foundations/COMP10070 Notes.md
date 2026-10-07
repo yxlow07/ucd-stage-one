@@ -76,7 +76,11 @@ Marks Distribution
 '* Formalization means writing the argument in abstract form and using propositional connectives
 
 ### Ambiguity and Precision
+> **Ambiguous Sentence**
+> Sentence with more than one meaning, can be removed by examining context/querying the author
 
+> **Imprecise/Vague Sentence**
+> Sentence with one meaning but distinction between true and false is not clear (qualitative)
 # L5 Propositional Logic and Truth Tables
 
 | p   | q   | ¬q  | p^¬q | q v p | p^¬q ⇒ q v p |

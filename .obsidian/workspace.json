@@ -13,10 +13,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "COMP10070 Formal Foundations/Lectures/W1 L2 Propositional Logic.pdf"
+                "file": "COMP10070 Formal Foundations/Lectures/W2 L3 Propositional Logic as a Language.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W1 L2 Propositional Logic"
+              "title": "W2 L3 Propositional Logic as a Language"
             }
           }
         ]
@@ -221,11 +221,11 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "6d8cd3b2ef9aee67",
+  "active": "09c5db073351d3ad",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/Logical Laws.jpg",
-    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Lectures/W1 L2 Propositional Logic.pdf",
+    "COMP10070 Formal Foundations/COMP10070 Notes.md",
+    "COMP10070 Formal Foundations/Logical Laws.jpg",
     "COMP10070 Formal Foundations/Lectures/W1 L1 Introduction to Formal Foundation.pdf",
     "TODO List.md",
     "COMP10070 Formal Foundations/Lectures/W3 L6 Transformational Proofs.pdf",
