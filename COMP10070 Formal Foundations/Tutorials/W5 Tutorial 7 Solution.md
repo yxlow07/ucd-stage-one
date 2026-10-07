@@ -47,5 +47,12 @@ f)
 | T   | F   | T     | F        |
 | F   | T   | T     | F        |
 | F   | F   | F     | T        |
-2. /
-3. 
+2. ¬(p ∨ q) ∨ (¬p ∧ q) ⇔ ¬p
+	¬(p ∨ q) ∨ (¬p ∧ q) ⇔ (¬p ^ ¬q) v (¬p ^ q) - De Morgan's 2nd Law
+					⇔ ¬p ^ (¬q v q) - Distributive law of ^
+					⇔ ¬p ^ (¬q v q) - Law of commutativity of v
+					⇔ ¬p ^ true - Law of exclusion of middle
+					⇔ ¬p - Law of Simplification I
+3. p ⇔ q ⇔ (p ⇒ q) ∧ (q ⇒ p) - Law of Equivalence
+		⇔ (q ⇒ p) ∧ (p ⇒ q) - 
+		⇔ q ⇔ p
