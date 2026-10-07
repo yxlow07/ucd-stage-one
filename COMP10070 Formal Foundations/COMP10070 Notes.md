@@ -81,6 +81,14 @@ Marks Distribution
 
 > **Imprecise/Vague Sentence**
 > Sentence with one meaning but distinction between true and false is not clear (qualitative)
+
+### Language
+> Language is a set (finite or infinite) of sentences, each finite in length and constructed out of a finite set of elements
+
+- To define a language, we need:
+	- Alphabets/symbols
+	- Rules for the syntax (Grammar)
+	- Semantic interpretation (Giving meaning to well-formed sentences)
 # L5 Propositional Logic and Truth Tables
 
 | p   | q   | ¬q  | p^¬q | q v p | p^¬q ⇒ q v p |
