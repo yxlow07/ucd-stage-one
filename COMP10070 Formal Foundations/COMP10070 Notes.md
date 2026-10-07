@@ -24,8 +24,26 @@ Marks Distribution
 > Logic provides a way to deduce knowledge in each discipline from a relatively small number of explicitly stated facts or hypotheses
 
 ### Problems with Natural Languages
-- Natural language is expressive and flexible but **ambiguous** and **imprecise**
-- 
+- Natural language is **expressive** and **flexible** but **ambiguous** and **imprecise**
+- There is **more than 1** natural language, but 1 precise one is better
+- ***Language of logic????***
+- Syntactic/Semantic/Pragmatic Issues: Two negatives make a positive (not really), two positive make a positive...
+
+### Logic
+- Concentrate on the correctness of the argument form, irrespective of the discipline under study
+- Avoid being involved in the logic of subject matter
+- Address the form of the argument, not the content, is the function of logic
+- Argument forms
+	- Analysis of argument to identify the structure
+	- Make judgement as to whether argument is acceptable or not, referred to as *validity*
+- A program can be viewed as *argument*
+	- Inputs -> Outputs
+	- Correctness is when program produces correct results if the input data conforms to the stated specification
+- Abstract form
+	- Remove all subject matters and repetitive clauses -> define a symbol to represent it
+	- Allows reasoning about *validity* independent from factual truth of clauses
+	- Has two correctness: 1. Validity of abstract argument; 2. Correctness of material truth
+- Allows CS to perform SoC design principle
 
 | Symbol | Meaning     |
 | ------ | ----------- |
