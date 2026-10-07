@@ -89,6 +89,7 @@ Marks Distribution
 	- Alphabets/symbols
 	- Rules for the syntax (Grammar)
 	- Semantic interpretation (Giving meaning to well-formed sentences)
+- Grammatical sentence: Well formed word-strings
 # L5 Propositional Logic and Truth Tables
 
 | p   | q   | ¬q  | p^¬q | q v p | p^¬q ⇒ q v p |
