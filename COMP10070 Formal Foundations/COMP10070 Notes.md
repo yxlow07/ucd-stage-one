@@ -1,7 +1,11 @@
 COMP10070 Formal Foundations 1
 Module Coordinator: John Dunnion
 
-
+Marks Distribution
+- Tutorial Sheets: 15%
+- Attendance in Tutorials: 5%
+- Assessments: 80%
+	- 10% + 20% + 20% + 20% + 30 % = 80%
 
 | Symbol | Meaning     |
 | ------ | ----------- |
