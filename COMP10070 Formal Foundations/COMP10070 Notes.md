@@ -156,3 +156,6 @@ Marks Distribution
 	- p ∨ true ≡ true 
 	- p ∧ false ≡ false 
 	- p ∨ false ≡ p
+- Law of Simplification II
+	- p ∨ (p ∧ q) ≡ p 
+	- p ∧ (p ∨ q) ≡ p
