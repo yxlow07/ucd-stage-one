@@ -23,6 +23,8 @@ Module Outline
 > **Logic**
 > Logic provides a way to deduce knowledge in each discipline from a relatively small number of explicitly stated facts or hypotheses
 
+Problems with
+
 | Symbol | Meaning     |
 | ------ | ----------- |
 | ∧      | Logical AND |
