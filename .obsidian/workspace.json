@@ -40,18 +40,6 @@
               "icon": "lucide-file",
               "title": "COMP10070 Notes"
             }
-          },
-          {
-            "id": "bd85db47a1444182",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Lectures/W4 L7 Transformational Proofs 2.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W4 L7 Transformational Proofs 2"
-            }
           }
         ]
       }
