@@ -28,7 +28,12 @@ Marks Distribution
 - There is **more than 1** natural language, but 1 precise one is better
 - ***Language of logic????***
 - Syntactic/Semantic/Pragmatic Issues: Two negatives make a positive (not really), two positive make a positive...
+### Ambiguity and Precision
+> **Ambiguous Sentence**
+> Sentence with more than one meaning, can be removed by examining context/querying the author
 
+> **Imprecise/Vague Sentence**
+> Sentence with one meaning but distinction between true and false is not clear (qualitative)
 ### Logic
 - Concentrate on the correctness of the argument form, irrespective of the discipline under study
 - Avoid being involved in the logic of subject matter
@@ -76,18 +81,11 @@ Marks Distribution
 | ⇔      | Equivalance  | p ⇔ q is *true* if and only if p and q have the *same truth value.*                         |
 '* Formalization means writing the argument in abstract form and using propositional connectives
 
-### Ambiguity and Precision
-> **Ambiguous Sentence**
-> Sentence with more than one meaning, can be removed by examining context/querying the author
-
-> **Imprecise/Vague Sentence**
-> Sentence with one meaning but distinction between true and false is not clear (qualitative)
-
 ### Language
 > Language is a set (finite or infinite) of sentences, each finite in length and constructed out of a finite set of elements
 
 - To define a language, we need:
-	- Alphabets/symbols
+	- Alphabets/symbols/identifiers
 	- Rules for the syntax (Grammar)
 	- Semantic interpretation (Giving meaning to well-formed sentences)
 - Grammatical sentence: Well formed word-strings

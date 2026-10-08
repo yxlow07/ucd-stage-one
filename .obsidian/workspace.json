@@ -4,28 +4,8 @@
     "type": "split",
     "children": [
       {
-        "id": "135a3ced72181968",
-        "type": "tabs",
-        "dimension": 45.279615153337346,
-        "children": [
-          {
-            "id": "09c5db073351d3ad",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Lectures/W4 L8 More Transformational Proofs.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W4 L8 More Transformational Proofs"
-            }
-          }
-        ]
-      },
-      {
         "id": "cc5d034614935dc5",
         "type": "tabs",
-        "dimension": 54.72038484666266,
         "children": [
           {
             "id": "6d8cd3b2ef9aee67",
