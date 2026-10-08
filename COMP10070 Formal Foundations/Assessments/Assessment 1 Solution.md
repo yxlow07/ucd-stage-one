@@ -111,8 +111,7 @@ The above is **not logically equivalent**, because the final two column of the t
 | F   | F   | F   | T   | T   | T   | T        | T        | T             | F            |
 The above is **not logically equivalent**, because the final two column of the truth table is not the same, they don't have the same truth values.
 
-10. (p ∨ q) ∧ (¬p ∨ q) ⇐→ q
-	(p ∨ q) ∧ (¬p ∨ q) 
+10. (p ∨ q) ∧ (¬p ∨ q) 
 	⇐→ (q ∨ p) ∧ (¬p ∨ q) Law of Commutativity of ∨
 	⇐→ (q ∨ p) ∧ (q ∨ ¬p) Law of Commutativity of ∨
 	⇐→ q ∨ (p ∧ ¬p) Distributive law of ∨
