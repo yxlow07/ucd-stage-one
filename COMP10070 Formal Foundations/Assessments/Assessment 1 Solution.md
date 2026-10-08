@@ -4,9 +4,9 @@
 	c) It is a proposition. It is false.
 	d) It is a proposition. It is true.
 	e) It is a proposition. It is false.
-3. A formula is a sentence made up of alphabets of the language, which can be the symbols or alphabets or identifiers, punctuations and connectives.
-4. A well-formed formula is a formula that is made up of strictly the defined alphabets or symbols of the language and follow the syntax rules or grammatical rules of the language.
-5. a) Not a well-formed formula, ¬ symbol is not in front of a symbol, ∧ has only one conjunct. There are two ∧ together with no symbols in between
+3. A formula is a sentence made up of alphabets of the language, which can be the symbols or identifiers, punctuations and connectives.
+4. A well-formed formula is a sentence that is made up of strictly the defined alphabets or symbols of the language and follow the syntax rules or grammatical rules of the language.
+5. a) Not a well-formed formula, ¬ is not in front of a symbol, ∧ has only one conjunct. There are two ∧ together with no symbols in between
 	b) Well-formed formula
 	c) Not a well-formed formula, 2 and 3 are not identifiers of the language.
 	d) Well-formed formula
