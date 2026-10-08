@@ -136,6 +136,7 @@ Marks Distribution
 - De Morgan's Law (Diff between 1st and 2nd is basically order of precedence.. distribute ¬ and flip inner symbol)
 	- 1st: ¬(p ∧ q) ≡ ¬p ∨ ¬q
 	- 2nd: ¬(p ∨ q) ≡ ¬p ∧ ¬q
+	- Note: Not necessarily 2 elements only, can be p,q,r
 - Law of Negation / Involution Law
 	- ¬(¬p ) ≡ p
 - Law of Excluded Middle (Complement Law)

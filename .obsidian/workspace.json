@@ -6,6 +6,7 @@
       {
         "id": "135a3ced72181968",
         "type": "tabs",
+        "dimension": 45.279615153337346,
         "children": [
           {
             "id": "09c5db073351d3ad",
@@ -13,10 +14,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "COMP10070 Formal Foundations/Lectures/W3 L6 Transformational Proofs.pdf"
+                "file": "COMP10070 Formal Foundations/Lectures/W4 L8 More Transformational Proofs.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W3 L6 Transformational Proofs"
+              "title": "W4 L8 More Transformational Proofs"
             }
           }
         ]
@@ -24,6 +25,7 @@
       {
         "id": "cc5d034614935dc5",
         "type": "tabs",
+        "dimension": 54.72038484666266,
         "children": [
           {
             "id": "6d8cd3b2ef9aee67",
@@ -43,12 +45,12 @@
             "id": "bd85db47a1444182",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "pdf",
               "state": {
-                "file": "COMP10070 Formal Foundations/Logical Laws.jpg"
+                "file": "COMP10070 Formal Foundations/Lectures/W4 L7 Transformational Proofs 2.pdf"
               },
-              "icon": "lucide-image",
-              "title": "Logical Laws"
+              "icon": "lucide-file-text",
+              "title": "W4 L7 Transformational Proofs 2"
             }
           }
         ]
@@ -223,16 +225,16 @@
   },
   "active": "6d8cd3b2ef9aee67",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/Lectures/W4 L7 Transformational Proofs 2.pdf",
     "COMP10070 Formal Foundations/Lectures/W3 L6 Transformational Proofs.pdf",
+    "COMP10070 Formal Foundations/Logical Laws.jpg",
+    "COMP10070 Formal Foundations/Lectures/W4 L8 More Transformational Proofs.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Lectures/W3 L5 Propositional Logic and Truth Tables.pdf",
     "COMP10070 Formal Foundations/Lectures/W2 L3 Propositional Logic as a Language.pdf",
     "COMP10070 Formal Foundations/Lectures/W1 L2 Propositional Logic.pdf",
-    "COMP10070 Formal Foundations/Logical Laws.jpg",
     "COMP10070 Formal Foundations/Lectures/W1 L1 Introduction to Formal Foundation.pdf",
     "TODO List.md",
-    "COMP10070 Formal Foundations/Lectures/W4 L8 More Transformational Proofs.pdf",
-    "COMP10070 Formal Foundations/Lectures/W4 L7 Transformational Proofs 2.pdf",
     "COMP10070 Formal Foundations/Tutorials/W5 Tutorial 7.pdf",
     "COMP10070 Formal Foundations/Tutorials/W5 Tutorial 7 Solution.md",
     "Untitled.base",
