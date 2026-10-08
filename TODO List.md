@@ -7,4 +7,4 @@
 - [ ] Onboard Jarvis with efficient and free resources
 - [ ] Job scraper and applicator
 
-${}{}$
+
