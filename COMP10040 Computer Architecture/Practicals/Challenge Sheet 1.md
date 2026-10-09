@@ -27,4 +27,9 @@
 6. Embodied energy is the sum of all energy required to manufacture or fabricate a product, from its materials to the product. In context of the laptop, it is 
 	Laptop Footprint (manufacturing): **900 kgCO₂**
 	Laptop Footprint (usage): 34.23 kgCO₂ * 3 = **102.69 kgCO₂**
-	Total: 
+	Total: 900 + 102.69 = **1002.69 kgCO₂**
+7. To reduce the carbon footprint, I can extend the usage of my devices, use my devices for a longer period of time before buying a new one. Moreover, I should adopt sustainable practices while using my devices, such as using a solar grid to power my ICT devices.
+8. 750W * 1300 hours = 975kWh
+	Laptop: 975k / 164.25k = **5.94 laptops**
+	Mobile Phone: 7.5 hours * 365 days * 5 W = 13.69 kW
+				975k / 13.69k = **71.23 mobile phones**
