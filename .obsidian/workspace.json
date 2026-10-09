@@ -40,19 +40,8 @@
               "icon": "lucide-file-text",
               "title": "W2 Climate Crisis"
             }
-          },
-          {
-            "id": "db942e3b26b44abd",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
