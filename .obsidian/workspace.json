@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "1f5d34c380fc76c6",
+        "id": "84b579bf3709db3e",
         "type": "tabs",
         "children": [
           {
-            "id": "674b4cdf5b7d59bc",
+            "id": "d3e2711524d8ca55",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "TODO List.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "TODO List"
+              "title": "New tab"
             }
           }
         ]
@@ -190,10 +186,11 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "674b4cdf5b7d59bc",
+  "active": "fe99b494f8e2b07d",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/Assessments/Assessment 1 Solution.md",
     "COMP10070 Formal Foundations/Assessments/img/Pasted image 20261008113449.png",
+    "TODO List.md",
+    "COMP10070 Formal Foundations/Assessments/Assessment 1 Solution.md",
     "COMP10070 Formal Foundations/Assessments/img",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Assessments/Assessment 1.pdf",
@@ -206,7 +203,6 @@
     "COMP10070 Formal Foundations/Lectures/W3 L5 Propositional Logic and Truth Tables.pdf",
     "COMP10070 Formal Foundations/Lectures/W2 L3 Propositional Logic as a Language.pdf",
     "COMP10070 Formal Foundations/Lectures/W1 L2 Propositional Logic.pdf",
-    "TODO List.md",
     "COMP10070 Formal Foundations/Tutorials/W5 Tutorial 7 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md",
     "Societies/Events Tracking.md",
