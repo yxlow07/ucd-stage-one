@@ -19,3 +19,4 @@
 	Calculation in decimal:
 	${}54+156=210{}$
 	${}128+64+16+2=210{}$ (Verified, same output)
+5. a. Laptop Footprint: 7.5 hours * 7 days * 

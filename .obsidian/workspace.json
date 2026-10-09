@@ -33,10 +33,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "COMP10040 Computer Architecture/Lectures/W3 Data and Memory.pdf"
+                "file": "COMP10040 Computer Architecture/Lectures/W2 Climate Crisis.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W3 Data and Memory"
+              "title": "W2 Climate Crisis"
             }
           }
         ]
@@ -211,18 +211,18 @@
   },
   "active": "d3e2711524d8ca55",
   "lastOpenFiles": [
+    "COMP10040 Computer Architecture/Lectures/W2 Climate Crisis.pdf",
+    "COMP10040 Computer Architecture/Lectures/W3 Data and Memory.pdf",
+    "COMP10040 Computer Architecture/Practicals/Challenge Sheet 1.md",
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261009094105.png",
     "COMP10040 Computer Architecture/Lectures/W4 Instruction Execution.pdf",
-    "COMP10040 Computer Architecture/Lectures/W2 Climate Crisis.pdf",
     "COMP10040 Computer Architecture/Lectures/Optimized Slides/W2 Climate Crisis.pdf",
     "COMP10040 Computer Architecture/Lectures/Optimized Slides/~$W2 Climate Crisis.pptx",
     "COMP10040 Computer Architecture/Lectures/Optimized Slides/~$W3 Data and Memory.pptx",
     "COMP10040 Computer Architecture/Lectures/Optimized Slides/~$W4 Instruction Execution.pptx",
     "COMP10040 Computer Architecture/Lectures/Optimized Slides/W4 Instruction Execution.pptx",
     "COMP10040 Computer Architecture/Lectures/Optimized Slides/W2 Climate Crisis.pptx",
-    "COMP10040 Computer Architecture/Lectures/W3 Data and Memory.pdf",
     "COMP10040 Computer Architecture/Lectures/W2 Evolution_of_Computing_Part_2.pdf",
-    "COMP10040 Computer Architecture/Practicals/Challenge Sheet 1.md",
     "COMP10070 Formal Foundations/Assessments/Assessment 1 Solution.md",
     "COMP10070 Formal Foundations/Assessments/img/Pasted image 20261008113449.png",
     "TODO List.md",
@@ -244,7 +244,6 @@
     "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 3 Solution.md",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "Societies/I&E/Application for Fellowship.md",
-    "MATH10200 Matrix Algebra/img/Pasted image 20260930214715.png",
-    "MATH10200 Matrix Algebra/img/Pasted image 20260930214718.png"
+    "MATH10200 Matrix Algebra/img/Pasted image 20260930214715.png"
   ]
 }
