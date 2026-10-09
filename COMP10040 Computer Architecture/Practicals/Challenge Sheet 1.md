@@ -24,6 +24,7 @@
 	b. Google/ChatGPT searches: 20 search * 365 days * 0.5 gCO₂ = **3.65 kgCO₂**
 	c. Video streaming e.g Netflix/Youtube: 3 hours * 365 days * 300 gCO₂ = **328.5 kgCO₂** 
 	d. Data storage: 3 * 1024GB * 5 kWh * 208.42 gCO₂/kWh = **3201.33 kgCO₂**
-6. Embodied energy is the sum of all energy required to manufacture or fabricate a product, from its materials to the product.
-	Laptop Footprint (manufacturing): 900 kgCO₂
-	Laptop Footprint (usage): 34.23 kgCO₂ * 3 = 102.69 kgCO₂
+6. Embodied energy is the sum of all energy required to manufacture or fabricate a product, from its materials to the product. In context of the laptop, it is 
+	Laptop Footprint (manufacturing): **900 kgCO₂**
+	Laptop Footprint (usage): 34.23 kgCO₂ * 3 = **102.69 kgCO₂**
+	Total: 

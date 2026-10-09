@@ -40,8 +40,19 @@
               "icon": "lucide-file-text",
               "title": "W2 Climate Crisis"
             }
+          },
+          {
+            "id": "db942e3b26b44abd",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -211,10 +222,10 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "d3e2711524d8ca55",
+  "active": "db942e3b26b44abd",
   "lastOpenFiles": [
-    "COMP10040 Computer Architecture/Lectures/W2 Climate Crisis.pdf",
     "COMP10040 Computer Architecture/Practicals/Challenge Sheet 1.md",
+    "COMP10040 Computer Architecture/Lectures/W2 Climate Crisis.pdf",
     "COMP10040 Computer Architecture/Lectures/W3 Data and Memory.pdf",
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261009094105.png",
     "COMP10040 Computer Architecture/Lectures/W4 Instruction Execution.pdf",
