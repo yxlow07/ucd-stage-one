@@ -19,4 +19,8 @@
 	Calculation in decimal:
 	${}54+156=210{}$
 	${}128+64+16+2=210{}$ (Verified, same output)
-5. a. Laptop Footprint: 7.5 hours * 7 days * 
+5. a. Laptop Footprint: 7.5 hours * 365 days * 60 W = 164.25kW
+					208.42 gCO₂/kWh * 164.25kW = **34.233 kgCO₂**
+	b. Google/ChatGPT searches: 20 search * 365 days * 0.5 gCO₂ = **3.65 kgCO₂**
+	c. Video streaming e.g Netflix/Youtube: 3 hours * 365 days * 300 gCO₂ = **328.5 kgCO₂** 
+	d. Data storage: 3 * 1024GB * 5 kWh * 208.42 gCO₂/kWh = **3201.33 kgCO₂**

@@ -6,6 +6,7 @@
       {
         "id": "84b579bf3709db3e",
         "type": "tabs",
+        "dimension": 52.40384615384615,
         "children": [
           {
             "id": "d3e2711524d8ca55",
@@ -26,6 +27,7 @@
       {
         "id": "46ec4d3158e01488",
         "type": "tabs",
+        "dimension": 47.59615384615385,
         "children": [
           {
             "id": "013c788c1069f0cd",
@@ -209,11 +211,11 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "d3e2711524d8ca55",
+  "active": "013c788c1069f0cd",
   "lastOpenFiles": [
+    "COMP10040 Computer Architecture/Practicals/Challenge Sheet 1.md",
     "COMP10040 Computer Architecture/Lectures/W2 Climate Crisis.pdf",
     "COMP10040 Computer Architecture/Lectures/W3 Data and Memory.pdf",
-    "COMP10040 Computer Architecture/Practicals/Challenge Sheet 1.md",
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261009094105.png",
     "COMP10040 Computer Architecture/Lectures/W4 Instruction Execution.pdf",
     "COMP10040 Computer Architecture/Lectures/Optimized Slides/W2 Climate Crisis.pdf",
