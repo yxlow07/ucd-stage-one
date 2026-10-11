@@ -1,0 +1,78 @@
+# Push
+- [ ] Overhead Press (Shoulders) x8 reps
+	- [ ] Set 1
+	- [ ] Set 2
+	- [ ] Set 3
+- [ ] Bench Press (Chest) x5 reps
+	- [ ] Set 1
+	- [ ] Set 2
+	- [ ] Set 3
+- [ ] Triceps Dips (Triceps) x8 reps
+	- [ ] Set 1
+	- [ ] Set 2
+	- [ ] Set 3
+- [ ] Lateral Raise (Shoulder) x5 reps
+	- [ ]  Set 1
+	- [ ] Set 2
+	- [ ] Set 3
+- [ ] Dumbbell Extension (Triceps) x8 reps
+	- [ ]  Set 1
+	- [ ] Set 2
+	- [ ] Set 3
+- [ ] Triceps Cable Pushdown (Triceps) x8 reps
+	- [ ]  Set 1
+	- [ ] Set 2
+	- [ ] Set 3
+- [ ] Pushups (chest) x30
+	- [ ]  Set 1
+	- [ ] Set 2
+# Pull
+- [ ] Pull Ups (Back) x5 reps
+	- [ ] Set 1
+	- [ ] Set 2
+	- [ ] Set 3
+	- [ ] Set 4
+	- [ ] Set 5
+- [ ] Barbell Rows (Back) x5 reps
+	- [ ] Set 1
+	- [ ] Set 2
+	- [ ] Set 3
+- [ ] Dumbbell Shrug (Shoulders) x8 reps
+	- [ ] Set 1
+	- [ ] Set 2
+	- [ ] Set 3
+- [ ] Preacher Curl (Biceps) x8 reps
+	- [ ]  Set 1
+	- [ ] Set 2
+	- [ ] Set 3
+- [ ] Hammer Curl (Biceps) x8 reps
+	- [ ]  Set 1
+	- [ ] Set 2
+	- [ ] Set 3
+- [ ] Grip Press (Fingers) x12 reps
+	- [ ] Set 1
+	- [ ] Set 2
+	- [ ] Set 3
+# Legs
+- [ ] Barbell Squats x5 reps
+	- [ ] Set 1
+	- [ ] Set 2
+	- [ ] Set 3
+	- [ ] Set 4
+	- [ ] Set 5
+- [ ] Deadlift x5 reps
+	- [ ] Set 1
+	- [ ] Set 2
+	- [ ] Set 3
+- [ ] Leg Extension x8 reps
+	- [ ] Set 1
+	- [ ] Set 2
+	- [ ] Set 3
+- [ ] Lying Leg Curl x8 reps
+	- [ ]  Set 1
+	- [ ] Set 2
+	- [ ] Set 3
+- [ ] Calf Raises x8 reps
+	- [ ]  Set 1
+	- [ ] Set 2
+	- [ ] Set 3
