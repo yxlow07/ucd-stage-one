@@ -354,65 +354,137 @@ $$
 	5. **Sustainability**: Social and environmental footprint
 
 # L9 System Failure and Human Error
-### Systems and Humans
-- Systems fail: Bugs, hardware decay, network outages
-- Humans make errors: Fatigue, high cognitive load, poor UI design
+### Myth of Flawless Systems & Perfect Humans
+- Systems fail: software, hardware, infrastructure
+- Humans make errors: fatigue, stress, knowledge gaps, bad UI design
 - **Resilient design**: Anticipate errors instead of assuming perfection
 
 ### System Failures
-- **Software**: Bugs, unhandled exceptions, edge cases, OS incompatibilities
-- **Hardware**: Component wear, power outages, overheating, memory corruption
-- **Infrastructure**: Network drops, server crashes, cloud outages, security breaches
+- **Software**: Bugs, unhandled exceptions, poor edge case handling, version incompatibility, inaccessibility/exclusion by design (e.g. sketch.london)
+- **Hardware**: Wear & tear, defects, planned obsolescence (e.g. Apple Watch battery), power outages, overheating, memory corruption
+- **Infrastructure**: Connectivity drops, server overloads (e.g. M&S pausing orders), cloud outages, cyberattacks
 
-### Human Error
-> Definition: Planned action fails to achieve intended outcome (not due to chance)
+### Human Error (Reason, 1990)
+> Definition: Planned sequence of mental or physical activities fails to achieve intended outcome (not due to chance)
 
 #### Error Taxonomy
 1. **Slips & Lapses (Execution Failures)**:
-	- Plan was right, execution failed
-	- **Slips**: Action error (e.g. clicked wrong button)
-	- **Lapses**: Memory error (e.g. forgot a step)
-	- E.g. Pilot meant to retract landing gear, pulled flaps instead (habitual action)
+	- Intention was correct, execution failed (routine/automatic tasks under fatigue/distraction)
+	- **Slips**: Action error / doing wrong thing (e.g. CHIRP report: pilot pulled flaps instead of undercarriage)
+	- **Lapses**: Memory or attention error / forgetting a step
 2. **Mistakes (Planning Errors)**:
-	- Plan was wrong from flawed mental model or bad info
-	- Common in novel, unfamiliar situations
+	- Intended action is wrong; flawed mental model of system behaviour
+	- Common in novel/ambiguous situations with unclear feedback
 3. **Violations (Intentional Deviations)**:
-	- Deliberate rule-breaking (usually non-malicious; caused by time pressure or bad procedures)
+	- Deliberate deviations from rules, but rarely malicious (driven by time pressure, bad procedures, org culture)
+	- E.g. Dev skipping security checks to hit deadline; technician disabling sensitive alarm
 
 #### Contributing Factors
-- **Cognitive load**: Info overload or multitasking
-- **Stress & fatigue**: Impairs memory and decisions
-- **Automation bias**: Blind trust (complacency) or distrust in tools
-- **Poor visibility**: System status is hidden or confusing
+- Cognitive load, stress, fatigue
+- **Automation bias**: Over-trusting (complacency) or under-trusting automated systems
+- Poor visibility / feedback: User cannot see system state or consequences
 
 #### Case Study: Boeing 737 MAX
-- Two crashes (346 deaths) from MCAS software failure
-- **System failure**: Single point of failure (one faulty sensor, no redundancy); pilots unaware MCAS existed
-- **Human factors**: Inadequate training, confusing sensor feedback, overwhelming cockpit alarms
+- 2 fatal crashes (346 deaths) from MCAS software pushing nose down
+- **System failure**: Single point of failure (one faulty sensor, no redundancy); pilots not informed MCAS existed
+- **Human factors**: Inadequate pilot training, lack of clear feedback, overwhelming cockpit alarms
 
 ### System Resilience
-> **Resilience**: Capacity to anticipate, absorb, recover from, and adapt to failures
+> **Resilience**: Capacity of a system to anticipate, absorb, recover from, and adapt to disruptions (focuses on recovery & adaptation, not just preventing failure)
 
 - **Robustness vs Resilience**:
-	- **Robustness**: Resisting disturbance to *prevent* failure (e.g. backup generator)
-	- **Resilience**: Adapting to *cope with* failure and recover (e.g. flexible emergency triage)
-- Learning from failure: Blameless post-mortems targeting root systemic issues (e.g. NASA ASRS anonymous reporting)
+	- **Robust**: Resists disturbance to *prevent* failure (e.g. hospital backup generator)
+	- **Resilient**: Adapts to *cope with* failure and recover (e.g. flexible triage during shortages)
+- **Learning from failure**: Post-incident reviews finding latent systemic issues; blameless reporting mechanisms (e.g. NASA ASRS anonymous reporting)
 
-### Designing for Recovery
+### Designing for Efficient Recovery (4 Principles)
 1. **Situational awareness**:
-	- Visual cues and real-time status (what failed, where, why)
-	- E.g. AF447: Frozen pitot tubes $\to$ conflicting alarms $\to$ pilots lost situational awareness
+	- Perceive state, understand meaning, anticipate next step
+	- Clear visual cues, real-time status, contextual info (what, where, why)
+	- E.g. Rio-Paris AF447 (2009): Pitot tubes froze $\to$ autopilot cut off $\to$ contradictory alarms $\to$ pilot pulled nose up $\to$ lost awareness of stall
 2. **Clear feedback & error messages**:
-	- Plain language explanations and next steps ("Try X", "Restart Y")
-	- Confirmations for destructive actions (e.g. "Delete 1,000 items?")
+	- Plain language, no blame/alarmist tone, offer recovery paths ("Try X", "Restart Y")
+	- Show impact *before* and *after* action (e.g. "1,000 records will be deleted")
 3. **Graceful degradation**:
-	- Keep core functions working during partial failure (e.g. offline document mode)
-4. **Manual override**:
-	- Easy human takeover when automation fails (e.g. driver takeover in self-driving cars)
+	- Maintain partial/core functionality under failure; prevents total collapse
+	- E.g. Medical imaging falls back to 2D slices if 3D fails; Word offline copy
+4. **Manual override & recovery tools**:
+	- Restores human agency; clearly visible, easy to toggle, confirms switch to manual
+	- Needs training/simulation (e.g. driver takeover in autonomous vehicles)
 
 ### Sociotechnical Resilience
-Resilience needs 3 pillars:
-- **Humans**: Training, situational awareness
-- **Tech**: Redundancy, fault tolerance, graceful degradation
-- **Org**: Safety culture, open reporting, blameless reviews
+Resilience spans 3 levels:
+- **Technical**: Redundancy, fault tolerance, graceful degradation
+- **Human**: Training, situational awareness, cognitive support
+- **Organisational**: Safety culture, open communication, blameless reporting
+
+# L10 Designing Systems for Just Decisions
+### Detecting Failure in Technical Systems
+- Unreliable systems can't diagnose themselves:
+  > "A system that has become unreliable cannot be trusted to tell you it is unreliable."
+  > "We cannot trust anything to tell us it cannot be trusted."
+- E.g. Windows "not responding" popups; AWS CloudWatch (the only AWS service Amazon doesn't use internally — if AWS goes down, CloudWatch is down too)
+- Independent auditing needed: A system cannot be trusted to self-report discrimination or failure (Perrow, 1984 *Normal Accidents*)
+
+### Defining Fairness in Decision Making
+- Decisions involve 3 components:
+  1. **Data**: What are we talking about?
+  2. **People**: Who are we talking about?
+  3. **Model/System**: How is the data used and the decision made?
+- **FATE**: Fairness, Accountability, Transparency, Ethics / Alignment / Measurement Modelling
+- Interventions occur across time: Before, During, and After decisions
+- **The Impossibility of Universal Fairness**:
+  - 28+ mathematical definitions of fairness (Verma & Rubin, 2018)
+  - E.g. Demographic parity, Equalised odds, Predictive parity, False positive/negative rate balance, Fairness through unawareness...
+  - Mathematical conflict: Satisfying one definition often violates another (trade-offs are inevitable)
+
+### Real World Case Studies
+#### 1. CervicalCheck Screening (Ireland)
+- Auditing found 206 false negative smear tests; 161 not communicated/handled properly
+- Illustrates asymmetric real-world harm of errors:
+  - **False Positive**: Told you may have cancer when you don't $\to$ stress, painful follow-up tests
+  - **False Negative**: Told you don't have cancer when you do $\to$ no treatment, fatal
+
+#### 2. COMPAS Recidivism Algorithm (ProPublica, 2016)
+- Commercial algorithm predicting criminal re-offense risk (Low / Med / High)
+- Overall accuracy was roughly equal across races (~59% white, ~63% black)
+- BUT error distributions were heavily biased:
+  - **False Positive** (labeled high risk, didn't reoffend): Black defendants ~2x more likely (45% vs 23%) $\to$ denied bail / harsher jail time
+  - **False Negative** (labeled low risk, did reoffend): White defendants ~2x more likely (48% vs 28%) $\to$ released
+- Key lesson: Equal predictive accuracy can hide severe racial disparities in error types
+
+#### 3. Amazon's AI Recruitment Tool (~2014)
+- Trained on 10 years of CVs from male-dominated tech workforce
+- Learned and amplified historical human bias:
+  - Penalized CVs containing the word "women's" (e.g. "Women's Tennis Club")
+  - Favored aggressive/male-coded verbs ("owned", "led" vs "contributed")
+- Result: System selected less qualified men over qualified women (historical bias & missing data problem)
+  - **False Positive**: Hired unqualified male candidate
+  - **False Negative**: Rejected qualified female candidate
+
+#### 4. The Challenger Shuttle Disaster (1986)
+- Exploded 73s into flight (7 crew killed) due to O-ring seal failure at 30°F
+- **Flawed data visualisation**: Morton Thiokol engineer slides displayed cluttered tables showing only flights with damage
+- **Edward Tufte redesign**: Plotted temperature vs O-ring damage for *all* flights (including flights with 0 incidents) $\to$ clear exponential damage curve below 65°F
+- Key lesson: Omitting zero-incident data and poor visualization obscured the failure state and led to a fatal launch decision
+
+### Connecting Model, System, and Social (Raman et al., 2025)
+> "When you invent the ship, you invent the shipwreck." — Paul Virilio
+
+Technical systems have profound effects beyond code; engineers are responsible across 3 interconnected layers:
+$$
+\text{AI/ML Model} \xrightarrow{\text{used in}} \text{Technical System} \xrightarrow{\text{effects}} \text{Society} \xrightarrow{\text{regulates}} \text{System \& Model}
+$$
+1. **Model** (Data Scientists): Raw algorithmic capability (e.g. model generates an image)
+2. **System** (UX / System Designers): Product built around model (e.g. system makes an animated movie)
+3. **Society** (Governments / Regulators): Broader impact (e.g. animator unemployment, copyright, regulation)
+
+### The "Trolley Problem" Problem
+- Classic ethical dilemma (Foot, 1967; Thomson, 1976; MIT Moral Machine 2016/2018)
+- Problematic framing: Reduces system safety to an inescapable last-second kill decision inside the AI model
+- Real solutions exist at all 3 system levels to prevent the dilemma entirely:
+  - **Model level**: Adjust AI decision logic, collision priorities, rules
+  - **System level**: Vehicle-level safety mechanisms (speed limits, steering limits, lane enforcement, automatic emergency braking)
+  - **Societal level**: Urban infrastructure (pedestrianised zones, protective bollards, speed bumps)
+
 
