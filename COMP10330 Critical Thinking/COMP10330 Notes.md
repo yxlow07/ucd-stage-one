@@ -421,8 +421,8 @@ Resilience spans 3 levels:
 # L10 Designing Systems for Just Decisions
 ### Detecting Failure in Technical Systems
 - Unreliable systems can't diagnose themselves:
-  > "A system that has become unreliable cannot be trusted to tell you it is unreliable."
-  > "We cannot trust anything to tell us it cannot be trusted."
+> "A system that has become unreliable cannot be trusted to tell you it is unreliable."
+   We cannot trust anything to tell us it cannot be trusted."
 - E.g. Windows "not responding" popups; AWS CloudWatch (the only AWS service Amazon doesn't use internally — if AWS goes down, CloudWatch is down too)
 - Independent auditing needed: A system cannot be trusted to self-report discrimination or failure (Perrow, 1984 *Normal Accidents*)
 

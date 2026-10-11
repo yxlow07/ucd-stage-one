@@ -22,53 +22,21 @@
             }
           },
           {
-            "id": "f0ec4e3a2eacdccd",
+            "id": "1b050f4f77d8a8b2",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 6 Homework Sheet Solution.md",
+                "file": "Events Tracking.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "W4 Tutorial 6 Homework Sheet Solution"
-            }
-          },
-          {
-            "id": "3f81fb8ce81d6e8e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W5 Tutorial 8 Solution.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "W5 Tutorial 8 Solution"
+              "title": "Events Tracking"
             }
           }
         ],
         "currentTab": 1
-      },
-      {
-        "id": "04c7ad2a8c82680f",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "9a92762dff7b36a1",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 6 Homework Sheet.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W4 Tutorial 6 Homework Sheet"
-            }
-          }
-        ]
       }
     ],
     "direction": "vertical"
@@ -130,8 +98,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -238,12 +205,14 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "f0ec4e3a2eacdccd",
+  "active": "1b050f4f77d8a8b2",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/Tutorials/W5 Tutorial 8 Solution.md",
-    "COMP10070 Formal Foundations/COMP10070 Notes.md",
-    "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 6 Homework Sheet Solution.md",
     "Workout.md",
+    "COMP10330 Critical Thinking/COMP10330 Notes.md",
+    "Events Tracking.md",
+    "COMP10070 Formal Foundations/Tutorials/W5 Tutorial 8 Solution.md",
+    "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 6 Homework Sheet Solution.md",
+    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 6 Homework Sheet.pdf",
     "COMP10330 Critical Thinking/Lectures/W5 L10 Designing Systems for Just Decisions.pdf",
     "COMP10300 Functional Programming/Practice/practical5.scm",
@@ -263,10 +232,8 @@
     "TODO List.md",
     "COMP10070 Formal Foundations/Logical Laws.jpg",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md",
-    "Societies/Events Tracking.md",
     "Societies/img/Pasted image 20261006232936.png",
     "Societies/img/Pasted image 20261006232355.png",
-    "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "COMP10330 Critical Thinking/img/Pasted image 20260927230046.png",
     "COMP10330 Critical Thinking/img/Pasted image 20260927225952.png",
     "COMP10330 Critical Thinking/img/Pasted image 20260920114944.png",
