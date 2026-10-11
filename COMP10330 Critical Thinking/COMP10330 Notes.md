@@ -415,3 +415,4 @@ Resilience needs 3 pillars:
 - **Humans**: Training, situational awareness
 - **Tech**: Redundancy, fault tolerance, graceful degradation
 - **Org**: Safety culture, open reporting, blameless reviews
+
