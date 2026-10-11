@@ -1,3 +1,5 @@
+# Instructions for LLM
+Read the following societies and their events
 # Internet Society (NetSoc)
 Celebrate International Ada Lovelace Day with Ada’s Tea & Tech STEM Social, in collaboration with [@ucdnetsoc](https://www.instagram.com/ucdnetsoc/) 👩‍🔬💻🧬  
   
@@ -11,7 +13,7 @@ What to expect?
   
 Bring your friends, test your knowledge, show off your creativity, and connect with fellow STEM students! 🌸✨
 # Food Society (FooSoc)
-![[Pasted image 20261012003525.png]]
+
 
 # Badminton (BadSoc)
 # Engineering Society (EngSoc)
