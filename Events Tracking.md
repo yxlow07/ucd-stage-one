@@ -11,6 +11,7 @@ What to expect?
   
 Bring your friends, test your knowledge, show off your creativity, and connect with fellow STEM students! 🌸✨
 # Food Society (FooSoc)
+![[Pasted image 20261012003525.png]]
 
 # Badminton (BadSoc)
 # Engineering Society (EngSoc)
