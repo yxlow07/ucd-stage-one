@@ -14,79 +14,79 @@ Both final columns are identical, indicating tautology (logically equivalent)
 
 (b) p ∨ p ⇔ p 
 
-| p   | p ∨ p |
-| --- | ----- |
-| T   |   T   |
-| F   |   F   |
+| p   | p ∨ p | p   |
+| --- | ----- | --- |
+| T   | T     | T   |
+| F   | F     | F   |
 Both final columns are identical, indicating tautology (logically equivalent)
 
 (c) p ∧ p ⇔ p 
 
-| p   | p ∧ p |
-| --- | ----- |
-| T   |   T   |
-| F   |   F   |
+| p   | p ∧ p | p   |
+| --- | ----- | --- |
+| T   | T     | T   |
+| F   | F     | F   |
 Both final columns are identical, indicating tautology (logically equivalent)
 
 (d) p ∨ ¬p ⇔ true 
 
-| p   | ¬p  | p ∨ ¬p |
-| --- | --- | ------ |
-| T   |  F  |   T    |
-| F   |  T  |   T    |
+| p   | ¬p  | p ∨ ¬p | true |
+| --- | --- | ------ | ---- |
+| T   | F   | T      | T    |
+| F   | T   | T      | T    |
 Both final columns are identical, indicating tautology (logically equivalent)
 
 (e) p ∧ ¬p ⇔ false 
 
-| p   | ¬p  | p ∧ ¬p |
-| --- | --- | ------ |
-| T   |  F  |   F    |
-| F   |  T  |   F    |
+| p   | ¬p  | p ∧ ¬p | false |
+| --- | --- | ------ | ----- |
+| T   | F   | F      | F     |
+| F   | T   | F      | F     |
 Both final columns are identical, indicating tautology (logically equivalent)
 
 (f) ¬(¬p) ⇔ p 
 
-| p   | ¬p  | ¬(¬p) |
-| --- | --- | ----- |
-| T   |  F  |   T   |
-| F   |  T  |   F   |
+| p   | ¬p  | ¬(¬p) | p   |
+| --- | --- | ----- | --- |
+| T   | F   | T     | T   |
+| F   | T   | F     | F   |
 Both final columns are identical, indicating tautology (logically equivalent)
 (g) p ⇒ q ⇔ ¬p ∨ q 
 
-| p   | q   | p ⇒ q | ¬p  | ¬p ∨ q |
-| --- | --- | ----- | --- | ------ |
-| T   |  T  |   T   |  F  |   T    |
-| T   |  F  |   F   |  F  |   F    |
-| F   |  T  |   T   |  T  |   T    |
-| F   |  F  |   T   |  T  |   T    |
+| p   | q   | ¬p  | p ⇒ q | ¬p ∨ q |
+| --- | --- | --- | ----- | ------ |
+| T   | T   | F   | T     | T      |
+| T   | F   | F   | F     | F      |
+| F   | T   | T   | T     | T      |
+| F   | F   | T   | T     | T      |
 Both final columns are identical, indicating tautology (logically equivalent)
 
 (h) ¬(p ∧ q) ⇔ ¬p ∨ ¬q (De Morgan’s 1st Law)
 
-| p   | q   | p ∧ q | ¬(p ∧ q) | ¬p  | ¬q  | ¬p ∨ ¬q |
-| --- | --- | ----- | -------- | --- | --- | ------- |
-| T   |  T  |   T   |     F    |  F  |  F  |    F    |
-| T   |  F  |   F   |     T    |  F  |  T  |    T    |
-| F   |  T  |   F   |     T    |  T  |  F  |    T    |
-| F   |  F  |   F   |     T    |  T  |  T  |    T    |
+| p   | q   | ¬p  | ¬q  | p ∧ q | ¬(p ∧ q) | ¬p ∨ ¬q |
+| --- | --- | --- | --- | ----- | -------- | ------- |
+| T   | T   | F   | F   | T     | F        | F       |
+| T   | F   | F   | T   | F     | T        | T       |
+| F   | T   | T   | F   | F     | T        | T       |
+| F   | F   | T   | T   | F     | T        | T       |
 Both final columns are identical, indicating tautology (logically equivalent)
 
 (i) ¬(p ∨ q) ⇔ ¬p ∧ ¬q (De Morgan’s 2nd Law)
 
-| p   | q   | p ∨ q | ¬(p ∨ q) | ¬p  | ¬q  | ¬p ∧ ¬q |
-| --- | --- | ----- | -------- | --- | --- | ------- |
-| T   |  T  |   T   |     F    |  F  |  F  |    F    |
-| T   |  F  |   T   |     F    |  F  |  T  |    F    |
-| F   |  T  |   T   |     F    |  T  |  F  |    F    |
-| F   |  F  |   F   |     T    |  T  |  T  |    T    |
+| p   | q   | ¬p  | ¬q  | p ∨ q | ¬(p ∨ q) | ¬p ∧ ¬q |
+| --- | --- | --- | --- | ----- | -------- | ------- |
+| T   | T   | F   | F   | T     | F        | F       |
+| T   | F   | F   | T   | T     | F        | F       |
+| F   | T   | T   | F   | T     | F        | F       |
+| F   | F   | T   | T   | F     | T        | T       |
 Both final columns are identical, indicating tautology (logically equivalent)
 
 (j) p ⇔ q ⇔ (p ⇒ q) ∧ (q ⇒ p)
 
-| p   | q   | p ⇒ q | q ⇒ p | (p ⇒ q) ∧ (q ⇒ p) |
-| --- | --- | ----- | ----- | ----------------- |
-| T   |  T  |   T   |   T   |          T          |
-| T   |  F  |   F   |   T   |          F          |
-| F   |  T  |   T   |   F   |          F          |
-| F   |  F  |   T   |   T   |          T          |
+| p   | q   | p ⇒ q | q ⇒ p | p ⇔ q | (p ⇒ q) ∧ (q ⇒ p) |
+| --- | --- | ----- | ----- | ----- | ----------------- |
+| T   | T   | T     | T     |   T   | T                 |
+| T   | F   | F     | T     |   F   | F                 |
+| F   | T   | T     | F     |   F   | F                 |
+| F   | F   | T     | T     |   T   | T                 |
 Both final columns are identical, indicating tautology (logically equivalent)
