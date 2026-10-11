@@ -17,6 +17,11 @@ Bring your friends, test your knowledge, show off your creativity, and connect w
 # Engineering Society (EngSoc)
 
 # Film & Video Society (FilSoc)
+Thursday 15th: (Collab w/ Italian Society) 
+
+Pre-screening Italian snacks, 4 pm, Red Room, Student Centre 
+
+‘La Chimera’, 5 pm, UCD Cinema
 
 # Games Society (GamSoc)
 
