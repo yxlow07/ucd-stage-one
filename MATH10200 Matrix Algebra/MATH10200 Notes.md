@@ -128,42 +128,7 @@ To solve the problem, model each question as a graph (vertex and edges), then mo
 
 ![[Pasted image 20260927014642.png]]
 $$
-\begin{array}\\
-\text{We want to find combination so it is } 10Ph + 9K + 10N \\
-Ph: 10 = 2x+y+z \\
-K: 9 = 3x+3y \\
-N: 10 = 5x+4y+z \\
- \\
-\text{To know whether there will be a solution, check if augmented matrix is consistent.} \\ \\
-\left(
-\begin{array}{ccc|c}
-2 & 1 & 1 & 10 \\
-3 & 3 & 0 & 9 \\
-5 & 4 & 1 & 10
-\end{array}
-\right) \xrightarrow{ \begin{array}\\
-R_{1} \leftrightarrow R_{2} \\
-R_{1} \to \frac{1}{3} R_{1}
-\end{array} } \left(
-\begin{array}{ccc|c}
-1 & 1 & 0 & 3 \\
-2 & 1 & 1 & 10 \\
-5 & 4 & 1 & 10
-\end{array}
-\right) \xrightarrow{ \begin{array} \\
-R_{2} - 2R_{1} \\
-R_{3} - 5R_{1}
-\end{array} } \left(
-\begin{array}{ccc|c}
-1 & 1 & 0 & 3 \\
-0 & -1 & 1 & 4 \\
-0 & -1 & 1 & -5
-\end{array}
-\right) \\
- \\
-\text{As we can see, final 2 rows of the matrix is parallel but not same.} \\
-\text{Therefore, there are no solutions to the SLE.}
-\end{array}
+
 $$
 
 $$
