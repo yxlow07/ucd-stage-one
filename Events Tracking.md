@@ -26,7 +26,7 @@ const events = [
 # Mountaineering (MouSoc)
 # Music Society (MusSoc)
 # Nutrition Society (NutSoc)
-Wednesday 14th
+Tuesday 13th
 
 Scoops and Hoops Walk
 
