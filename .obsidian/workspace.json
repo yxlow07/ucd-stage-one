@@ -20,21 +20,8 @@
               "icon": "lucide-file",
               "title": "Workout"
             }
-          },
-          {
-            "id": "d70b751ba033ddeb",
-            "type": "leaf",
-            "state": {
-              "type": "vscode-editor",
-              "state": {
-                "file": "COMP10110 Computer Programming I/Practical/Practical 5/main.c"
-              },
-              "icon": "lucide-file",
-              "title": "main"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -203,8 +190,9 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "d70b751ba033ddeb",
+  "active": "d3e2711524d8ca55",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/Practical/Practical 5/main.c",
     "MATH10200 Matrix Algebra/Lectures/W5 Transpose and Graph Theory.pdf",
     "COMP10040 Computer Architecture/Practicals/Challenge Sheet 1.md",
     "Workout.md",
