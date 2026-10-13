@@ -80,8 +80,8 @@ SLEs can be
 
 ## Additional Note
 $$
-\begin{array}\\
-\text{Problem: Find values of a where the SLEs has a solution} \\
+\begin{array}{l}
+\text{Problem: Find values of a where the SLE has a solution} \\
 \begin{pmatrix}
 a & 1 & 1 \\
 2 & a-1 & 1
@@ -99,14 +99,14 @@ a & 1 & 1 \\
 2 & a-1 & 1 \\
 a & 1 & 1
 \end{pmatrix}
-\xrightarrow{\begin{array}\\R_{2}-\frac{a}{2}R_{1}\\{\frac{1}{2}R_{1}}\end{array}}
+\xrightarrow{\begin{array}{c}\\R_{2}-\frac{a}{2}R_{1}\\{\frac{1}{2}R_{1}}\end{array}}
 \begin{pmatrix}
 1 & \frac{a-1}{2} & \frac{1}{2} \\
 0 & \frac{{2-a^2+a}}{2} & \frac{{2-a}}{2}
 \end{pmatrix}
 $$
 $$
-\begin{array}\\
+\begin{array}{c}
 \dots \xrightarrow{2R_{2}}
 \begin{pmatrix}
 1 & \frac{{a-1}}{2} & \frac{1}{2} \\
