@@ -13,6 +13,12 @@ const events = [
 ]
 ```
 # Internet Society (NetSoc)
+Bytes & Bites
+
+Where: Innovation Academy, O’Brien Centre for Science
+When: 17:00 - 19:00, Thursday 15th October
+
+If you, like me, realised only this week that being registered at an academic institution involves actually studying and doing your assignments, have no fear1, for our weekly study session is here. Fill in the form below by 23:59 on Tuesday 13th October to tell us what kind of pizza you’d like to have.
 
 # Badminton (BadSoc)
 # Engineering Society (EngSoc)
