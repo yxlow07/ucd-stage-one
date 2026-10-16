@@ -47,6 +47,28 @@ Course 15 – Agents in MDP environments (Markov Decision Processes)
 Course 16 – Introduction to NLP
 Course 17 – Language Models and LLMs
 
+## Tutorials
+
+- Tutorial 00 Pandas - A Quick Introduction
+- Tutorial 01 Naive Bayes
+- Tutorial 03 Support Vector Machines
+- Tutorial 04 Random Forests
+- Tutorial 05 Principal Component Analysis
+- Tutorial 06 K-Means
+- Tutorial 07 Gaussian Mixtures
+- Tutorial 08 Kernel Density Estimation
+- Tutorial 09 Advanced Clustering
+- Tutorial 10 NLP Text Classification 1
+- Tutorial 11 NLP Text Classification 2
+
+## Limited Lot Materials
+
+- Limited Lot 01 Engineering NLP Pipelines and Constrained LLM Architectures
+- Limited Lot 02 Policy and Value Iteration
+- Limited Lot 03 Practical Exercises
+- Limited Lot 04 IOAI Survival Kit
+- Limited Lot 05 Q-Learning
+
 ## Key concepts
 - Search algorithms (BFS, DFS, A*)
 - Heuristics and optimization
@@ -78,5 +100,3 @@ Course 17 – Language Models and LLMs
 - Artificial Intelligence: A Modern Approach – Stuart Russell, Peter Norvig
 - Pattern Recognition and Machine Learning – Christopher Bishop
 - Online platforms: Coursera, DeepLearning.ai
-
-## Tutorials
