@@ -11,11 +11,11 @@
 	⇐→ p ^ (q v r) .. *Distributive Law of ^*
 4. ¬q ∧ (p ⇒ q) ⇒ ¬p
 	⇐→ ¬q ^ (¬p v q) ⇒ ¬p .. Law of Implication
-	⇐→ (¬q ^ ¬p) v (¬q ^ q) ⇒ ¬p .. Law of Distributivity 
-	⇐→ (¬q ^ ¬p) v false ⇒ ¬p .. Law of 
-	⇐→ (¬q ^ ¬p) ⇒ ¬p .. Law of 
-	⇐→ ¬(q v p) ⇒ ¬p .. Law of 
-	⇐→ ¬¬(q v p) v ¬p .. Law of 
-	⇐→ q v (p v ¬p) .. Law of 
-	⇐→ q v true .. Law of 
-	⇐→ true .. Law of 
+	⇐→ (¬q ^ ¬p) v (¬q ^ q) ⇒ ¬p .. Law of Distributivity
+	⇐→ (¬q ^ ¬p) v false ⇒ ¬p .. Law of Contradiction
+	⇐→ (¬q ^ ¬p) ⇒ ¬p .. Law of Simplification I
+	⇐→ ¬(q v p) ⇒ ¬p .. De Morgan's 2nd Law
+	⇐→ ¬¬(q v p) v ¬p .. Law of Implication
+	⇐→ q v (p v ¬p) .. Law of Negation 
+	⇐→ q v true .. Law of Associativity of v
+	⇐→ true .. Law of
