@@ -20,46 +20,55 @@ Students learn to model complex problems, develop decision-making algorithms, an
 Course 1 – Introduction to Artificial Intelligence
 History, applications, types of AI
 Modern examples (AI in scientific research)
+
 ### Problem finding and solving
 Course 2 – Informed Search
 Course 3 – Local and Online Search
 Course 4 – Constraint Satisfaction Problems (CSP)
 Course 5 – Game Search (Minimax, Alpha-Beta)
+
 ### Probability and reasoning
 Course 6 – Introduction to Probability and Bayesian Networks
-Lecture 7 – Inference in Bayesian Networks
+Course 7 – Inference in Bayesian Networks
+
 ### Machine learning
 Course 8 – Introduction to Machine Learning
 Course 9 – Decision Trees
-Lecture 10 – Linear Regression
+Course 10 – Linear Regression
 Course 11 – Logistic Regression
+
 ### Deep Learning
 Course 12 – Introduction to Neural Networks
-Lecture 13 – Convolutional Neural Networks (CNN)
+Course 13 – Convolutional Neural Networks (CNN)
+
 ### Intelligent agents
 Course 14 – Introduction to Intelligent Agents
 Course 15 – Agents in MDP environments (Markov Decision Processes)
+
 ### Natural language processing
 Course 16 – Introduction to NLP
 Course 17 – Language Models and LLMs
-Key concepts
-Search algorithms (BFS, DFS, A*)
-Heuristics and optimization
-Probabilistic models
-Bayesian Networks
-Supervised and unsupervised learning
-Artificial neural networks
-Deep Learning
-Reinforcement Learning (MDP)
-Natural language processing
-Large Language Models
-Acquired skills
+
+## Key concepts
+- Search algorithms (BFS, DFS, A*)
+- Heuristics and optimization
+- Probabilistic models
+- Bayesian Networks
+- Supervised and unsupervised learning
+- Artificial neural networks
+- Deep Learning
+- Reinforcement Learning (MDP)
+- Natural language processing
+- Large Language Models
+
+## Acquired skills
 Modeling complex problems
 Implementing AI algorithms
 Performance analysis of ML models
 Understanding modern AI systems
 Building basic smart applications
-Applications
+
+## Applications
 Recommendation systems
 Autonomous cars
 Chatbots and virtual assistants
