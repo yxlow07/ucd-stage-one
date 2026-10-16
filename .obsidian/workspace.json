@@ -156,7 +156,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -263,7 +264,7 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "fe99b494f8e2b07d",
+  "active": "0063177eebeef49f",
   "lastOpenFiles": [
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 11.pdf",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 11 Solution.md",
