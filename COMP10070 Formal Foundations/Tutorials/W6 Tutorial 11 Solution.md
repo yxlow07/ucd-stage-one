@@ -10,3 +10,12 @@
 	⇐→ (p ^ q) v (p ^ r) .. *Law of Negation*
 	⇐→ p ^ (q v r) .. *Distributive Law of ^*
 4. ¬q ∧ (p ⇒ q) ⇒ ¬p
+	¬q ^ (¬p v q) => ¬p .. 
+	(¬q ^ ¬p) v (¬q ^ q) => ¬p
+	(¬q ^ ¬p) v false => ¬p
+	(¬q ^ ¬p) => ¬p
+	¬(q v p) => ¬p
+	¬¬(q v p) v ¬p
+	q v (p v ¬p)
+	q v true
+	true
