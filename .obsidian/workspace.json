@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Workout.md",
+                "file": "Events Tracking.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Workout"
+              "title": "Events Tracking"
             }
           },
           {
@@ -61,8 +61,7 @@
               "title": "TODO List"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -231,8 +230,10 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "bba5ec6319828079",
+  "active": "d3e2711524d8ca55",
   "lastOpenFiles": [
+    "Workout.md",
+    "MATH10200 Matrix Algebra/Lectures/W5 Transpose and Graph Theory.pdf",
     "COMP10110 Computer Programming I/Practical/Practical 5/downloaded_pdfs/Lecture-Intro.pdf",
     "COMP10110 Computer Programming I/Practical/Practical 5/downloaded_pdfs/Glitch_Editorial.pdf",
     "COMP10110 Computer Programming I/Practical/Practical 5/downloaded_pdfs/Editorial_Magic_Of_Words.pdf",
@@ -243,11 +244,8 @@
     "COMP10110 Computer Programming I/Practical/Practical 5/links",
     "COMP10110 Computer Programming I/Practical/Practical 5/Untitled-1.html",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
-    "MATH10200 Matrix Algebra/Lectures/W5 Transpose and Graph Theory.pdf",
     "TODO List.md",
     "Events Tracking.md",
-    "Workout.md",
-    "COMP10110 Computer Programming I/Practical/Practical 5/main.c",
     "COMP10040 Computer Architecture/Practicals/Challenge Sheet 1.md",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "img/Pasted image 20261012003525.png",
