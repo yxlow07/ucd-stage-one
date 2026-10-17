@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "44d955726592d7ca",
+        "id": "c65fba72b3e623ea",
         "type": "tabs",
         "children": [
           {
-            "id": "ad403b4d06f3ae99",
+            "id": "f15da1d0d2c6b789",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -186,8 +186,12 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "fe99b494f8e2b07d",
+  "active": "f15da1d0d2c6b789",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/Lectures/W4 L8 More Transformational Proofs.pdf",
+    "COMP10070 Formal Foundations/Lectures/W6 Ex Transformational Proofs An Algebraic Proof.pdf",
+    "COMP10070 Formal Foundations/Lectures/W6 L9 Deductive Proofs in Propositional Logic.pdf",
+    "COMP10070 Formal Foundations/Lectures/W6 L8 Inference Rules for Deductive Proofs.pdf",
     "COMP10330 Critical Thinking/Lectures/W6 L11 Emotion and Technology.pdf",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 9 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 9.pdf",
@@ -203,10 +207,6 @@
     "COMP10110 Computer Programming I/Practical/Practical 5/downloaded_pdfs/tutorial2.pdf",
     "COMP10110 Computer Programming I/Practical/Practical 5/downloaded_pdfs/_NLP-ONIA_Tutorial_1_-_Clasificare_texte.pdf",
     "COMP10110 Computer Programming I/Practical/Practical 5/downloaded_pdfs/Clustering_avansat.pdf",
-    "COMP10110 Computer Programming I/Practical/Practical 5/downloaded_pdfs/08_Kernel-Density-Estimation.pdf",
-    "COMP10110 Computer Programming I/Practical/Practical 5/downloaded_pdfs/07_Gaussian-Mixtures.pdf",
-    "COMP10110 Computer Programming I/Practical/Practical 5/downloaded_pdfs/06_K-Means.pdf",
-    "COMP10110 Computer Programming I/Practical/Practical 5/downloaded_pdfs/05_Principal-Component-Analysis.pdf",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 11 Solution.md",
     "Events Tracking.md",
