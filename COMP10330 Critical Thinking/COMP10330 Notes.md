@@ -487,4 +487,3 @@ $$
   - **System level**: Vehicle-level safety mechanisms (speed limits, steering limits, lane enforcement, automatic emergency braking)
   - **Societal level**: Urban infrastructure (pedestrianised zones, protective bollards, speed bumps)
 
-
