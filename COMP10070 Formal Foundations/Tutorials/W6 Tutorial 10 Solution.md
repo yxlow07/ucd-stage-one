@@ -7,11 +7,11 @@
 	⇐→ (¬p ^ q) v (¬q ^ p) .. *Law of Simplification I*
 	⇐→ (¬q ^ p) v (¬p ^ q) .. *Law of Commutativity*
 	⇐→ (p ^ ¬q) v (¬p ^ q) .. *Law of Commutativity*
-2. (¬(p ∧ q) ∨ (p ∨ q)) ∧ (¬(p ∨ q) ∨ (p ∧ q)) ⇐→
-	(¬(p ∧ q) ∨ (p ∨ q)) ∧ ((¬p ^ ¬q) ∨ (p ∧ q))
-	((¬p v ¬q) ∨ (p ∨ q)) ∧ ((¬p ^ ¬q) ∨ (p ∧ q))
-	((p v q) v (¬p v ¬q)) ∧ ((¬p ^ ¬q) ∨ (p ∧ q))
-	(p v ¬p v q v ¬q) ∧ ((¬p ^ ¬q) ∨ (p ∧ q))
-	(true v true) ∧ ((¬p ^ ¬q) ∨ (p ∧ q))
-	true ∧ ((¬p ^ ¬q) ∨ (p ∧ q))
-	(¬p ^ ¬q) ∨ (p ∧ q)
+2. (¬(p ∧ q) ∨ (p ∨ q)) ∧ (¬(p ∨ q) ∨ (p ∧ q)) 
+	⇐→ (¬(p ∧ q) ∨ (p ∨ q)) ∧ ((¬p ^ ¬q) ∨ (p ∧ q))
+	⇐→ ((¬p v ¬q) ∨ (p ∨ q)) ∧ ((¬p ^ ¬q) ∨ (p ∧ q))
+	⇐→ ((p v q) v (¬p v ¬q)) ∧ ((¬p ^ ¬q) ∨ (p ∧ q))
+	⇐→ (p v ¬p v q v ¬q) ∧ ((¬p ^ ¬q) ∨ (p ∧ q))
+	⇐→ (true v true) ∧ ((¬p ^ ¬q) ∨ (p ∧ q))
+	⇐→ true ∧ ((¬p ^ ¬q) ∨ (p ∧ q))
+	⇐→ (¬p ^ ¬q) ∨ (p ∧ q)
