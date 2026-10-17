@@ -13,26 +13,33 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TODO List.md",
+                "file": "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 10 Solution.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "TODO List"
-            }
-          },
-          {
-            "id": "36605ef1e8a3e7be",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "title": "W6 Tutorial 10 Solution"
             }
           }
-        ],
-        "currentTab": 1
+        ]
+      },
+      {
+        "id": "f674671266b0e6ac",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7bdbc2a891ad2e13",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 10.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W6 Tutorial 10"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -94,7 +101,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -201,8 +209,12 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "fe99b494f8e2b07d",
+  "active": "2067ec0287499de7",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 10.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 10 Solution.md",
+    "TODO List.md",
+    "img/Pasted image 20261012003525.png",
     "COMP10110 Computer Programming I/Practical/Practical 5/downloaded_pdfs/INDEX.md",
     "COMP10110 Computer Programming I/Practical/Practical 5/downloaded_pdfs/tutorial2.pdf",
     "COMP10110 Computer Programming I/Practical/Practical 5/downloaded_pdfs/_NLP-ONIA_Tutorial_1_-_Clasificare_texte.pdf",
@@ -213,8 +225,6 @@
     "COMP10110 Computer Programming I/Practical/Practical 5/downloaded_pdfs/05_Principal-Component-Analysis.pdf",
     "COMP10110 Computer Programming I/Practical/Practical 5/downloaded_pdfs/04_Random-Forests.pdf",
     "COMP10110 Computer Programming I/Practical/Practical 5/downloaded_pdfs/03_Support-Vector-Machines.pdf",
-    "COMP10110 Computer Programming I/Practical/Practical 5/downloaded_pdfs/01_Naive-Bayes.pdf",
-    "TODO List.md",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 11 Solution.md",
@@ -222,7 +232,6 @@
     "Workout.md",
     "COMP10040 Computer Architecture/Practicals/Challenge Sheet 1.md",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
-    "img/Pasted image 20261012003525.png",
     "COMP10070 Formal Foundations/Tutorials/W5 Tutorial 8 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 6 Homework Sheet Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W5 Tutorial 7 Solution.md",
