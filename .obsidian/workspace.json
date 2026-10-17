@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "f53ec1360a571e14",
+        "id": "27e032d9930cbb99",
         "type": "tabs",
         "children": [
           {
-            "id": "6e110803063f0b4c",
+            "id": "37ad64b1592fa353",
             "type": "leaf",
             "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10110 Computer Programming I/Lectures/W1 L1 Introduction to Comp Programming.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W1 L1 Introduction to Comp Programming"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -188,19 +186,20 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "6e110803063f0b4c",
+  "active": "37ad64b1592fa353",
   "lastOpenFiles": [
-    "COMP10110 Computer Programming I/Practical/Practical 5/main.c",
-    "COMP10040 Computer Architecture/Lectures/W4 Instruction Execution.pdf",
-    "COMP10110 Computer Programming I/Papers/Midterm Exam 2025-2026 SAMPLE.pdf",
-    "COMP10110 Computer Programming I/Papers",
-    "COMP10110 Computer Programming I/New folder",
-    "COMP10040 Computer Architecture/Lectures/Original Slides/03_Instruction_Execution.ppt",
-    "COMP10040 Computer Architecture/Lectures/Original Slides/02_Data_Information_and_Memory.ppt",
-    "COMP10040 Computer Architecture/Lectures/Original Slides/02_Evolution_of_Computing.ppt",
-    "COMP10040 Computer Architecture/Lectures/Original Slides/02 Climate Crisis.pptx",
-    "COMP10040 Computer Architecture/Lectures/Original Slides/01_Evolution_of_Computing.ppt",
-    "COMP10040 Computer Architecture/Lectures/Original Slides/01_Evolution_of_Computing.ppt.crdownload",
+    "COMP10110 Computer Programming I/Lectures/W1 L1 Introduction to Comp Programming.pdf",
+    "COMP10110 Computer Programming I/Lectures/W5 L8 Lazy Evaluation, Reversal of array and inplace reversal.pdf",
+    "COMP10110 Computer Programming I/Lectures/W5 L9 Stds, Arrays, Memory Errors, Edge Cases.pdf",
+    "COMP10110 Computer Programming I/Lectures/W6 L10 File IO, Dowhile, Switch case.pdf",
+    "COMP10110 Computer Programming I/Lectures/W4 L7 Nested loops, assignment shorthands, loop design, post_pre_increment.pdf",
+    "COMP10110 Computer Programming I/Lectures/W4 L6 For loops, while loops.pdf",
+    "COMP10110 Computer Programming I/Lectures/W6 L11 Arrays adv, Conv stoi, lexicography, rw char_str, strings.pdf",
+    "COMP10110 Computer Programming I/Lectures/W6 File IO, Dowhile, Switch case.pdf",
+    "COMP10110 Computer Programming I/Lectures/W5 Lazy Evaluation, Reversal of array and inplace reversal.pdf",
+    "COMP10110 Computer Programming I/Lectures/W6 L8 Stds, Arrays, Memory Errors, Edge Cases.pdf",
+    "COMP10110 Computer Programming I/Lectures/W5 L7 Nested loops, assignment shorthands, loop design, post_pre_increment.pdf",
+    "COMP10110 Computer Programming I/ASCII Character Codes.png",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 9 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 10 Solution.md",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
@@ -226,7 +225,6 @@
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md",
     "Societies/img/Pasted image 20261006232936.png",
     "Societies/img/Pasted image 20261006232355.png",
-    "COMP10330 Critical Thinking/img/Pasted image 20260927230046.png",
     "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
     "COMP10040 Computer Architecture/COMP10040 Notes.md",
     "COMP10070 Formal Foundations/Tutorials/W3 Tutorial 3 Solution.md",
