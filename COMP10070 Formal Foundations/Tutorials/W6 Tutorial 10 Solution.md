@@ -8,4 +8,4 @@
 	⇐→ (¬q ^ p) v (¬p ^ q) .. *Law of Commutativity*
 	⇐→ (p ^ ¬q) v (¬p ^ q) .. *Law of Commutativity*
 2. (¬(p ∧ q) ∨ (p ∨ q)) ∧ (¬(p ∨ q) ∨ (p ∧ q)) ⇐→
-	
+	(¬(p ∧ q) ∨ (p ∨ q)) ∧ ((¬p ^ ¬q) ∨ (p ∧ q))
