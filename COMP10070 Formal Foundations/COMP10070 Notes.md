@@ -52,8 +52,8 @@ Marks Distribution
 ### Arguments**
 > **Argument**
 > Relationship between statements, ordered in a way so that some sentences (*premises*) serve as basis to accept another statement (*conclusion*)
-- Deductive argument: Justified conclusion relying on basis of the premises
-- Inductive argument: Generalization of particular instances of knowledge, on basis of strong but inconclusive evidence??
+- **Deductive argument**: Justified conclusion relying on basis of the premises
+- **Inductive argument**: Generalization of particular instances of knowledge, on basis of strong but inconclusive evidence??
 - All arguments can be either *valid* or *invalid*
 - Two forms: *Actual form* (sentence) and *Abstract form* (symbols)
 
@@ -166,3 +166,22 @@ Marks Distribution
 > If p ≡ q and q ≡ r then p ≡ r
 
 ### Arguments
+#### Proofs
+`if..else` statements can be rewritten to logical statements
+```
+if P then S1
+else if Q then S2
+else if R then S3
+else S4
+```
+can be rewritten as
+```
+if P then S1
+else if ¬P ^ Q then S2
+else if ¬P ^ ¬Q ^ R then S3
+else if ¬P ^ ¬Q ^ ¬R then S4
+```
+'* we call the conditions v weaker than ^
+'* i.e. `¬P ^ ¬Q ^ ¬R` is stronger than `¬(P ^ Q ^ R)` because after DM1st Law, `¬P v ¬Q v ¬R` where OR is weaker than AND
+
+#### Arguments
