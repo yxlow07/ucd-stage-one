@@ -164,3 +164,5 @@ Marks Distribution
 
 > **Rule of Transitivity**
 > If p ≡ q and q ≡ r then p ≡ r
+
+### Arguments
