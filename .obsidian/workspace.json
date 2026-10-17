@@ -4,17 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "c65fba72b3e623ea",
+        "id": "f53ec1360a571e14",
         "type": "tabs",
         "children": [
           {
-            "id": "f15da1d0d2c6b789",
+            "id": "6e110803063f0b4c",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "pdf",
+              "state": {
+                "file": "COMP10110 Computer Programming I/Lectures/W1 L1 Introduction to Comp Programming.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W1 L1 Introduction to Comp Programming"
             }
           }
         ]
@@ -186,19 +188,19 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "fe99b494f8e2b07d",
+  "active": "6e110803063f0b4c",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/Practical/Practical 5/main.c",
+    "COMP10040 Computer Architecture/Lectures/W4 Instruction Execution.pdf",
+    "COMP10110 Computer Programming I/Papers/Midterm Exam 2025-2026 SAMPLE.pdf",
+    "COMP10110 Computer Programming I/Papers",
+    "COMP10110 Computer Programming I/New folder",
     "COMP10040 Computer Architecture/Lectures/Original Slides/03_Instruction_Execution.ppt",
     "COMP10040 Computer Architecture/Lectures/Original Slides/02_Data_Information_and_Memory.ppt",
     "COMP10040 Computer Architecture/Lectures/Original Slides/02_Evolution_of_Computing.ppt",
     "COMP10040 Computer Architecture/Lectures/Original Slides/02 Climate Crisis.pptx",
     "COMP10040 Computer Architecture/Lectures/Original Slides/01_Evolution_of_Computing.ppt",
     "COMP10040 Computer Architecture/Lectures/Original Slides/01_Evolution_of_Computing.ppt.crdownload",
-    "COMP10040 Computer Architecture/Lectures/Original Slides",
-    "COMP10040 Computer Architecture/Lectures/New folder",
-    "COMP10070 Formal Foundations/Lectures/W4 L8 More Transformational Proofs.pdf",
-    "COMP10070 Formal Foundations/Lectures/W6 Ex Transformational Proofs An Algebraic Proof.pdf",
-    "COMP10070 Formal Foundations/Lectures/W6 L9 Deductive Proofs in Propositional Logic.pdf",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 9 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 10 Solution.md",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
