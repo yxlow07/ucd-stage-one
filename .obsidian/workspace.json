@@ -53,8 +53,7 @@
               "title": "COMP10070 Notes"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -224,7 +223,7 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "2067ec0287499de7",
+  "active": "7bdbc2a891ad2e13",
   "lastOpenFiles": [
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 10 Solution.md",
