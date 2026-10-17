@@ -12,4 +12,6 @@
 	((¬p v ¬q) ∨ (p ∨ q)) ∧ ((¬p ^ ¬q) ∨ (p ∧ q))
 	((p v q) v (¬p v ¬q)) ∧ ((¬p ^ ¬q) ∨ (p ∧ q))
 	(p v ¬p v q v ¬q) ∧ ((¬p ^ ¬q) ∨ (p ∧ q))
-	(true v true)
+	(true v true) ∧ ((¬p ^ ¬q) ∨ (p ∧ q))
+	true ∧ ((¬p ^ ¬q) ∨ (p ∧ q))
+	((¬p ^ ¬q) ∨ (p ∧ q))
