@@ -491,7 +491,6 @@ $$
 ### The Concept of Emotion
 > **Emotion** (Ortony, 2022): Mental state that is **intentional** (about something), **valenced** (+ / -), and **conscious** (felt).
 > Usually with: Physiological response & Behavioural expression.
-
 - **Product experience**: E.g. Apple unboxing (anticipation, delight)
 
 #### Emotion Classification
