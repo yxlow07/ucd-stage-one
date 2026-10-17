@@ -201,6 +201,8 @@ else if ¬P ^ ¬Q ^ ¬R then S4
 - Each rule has 2 parts, separated by horizontal line
 	- Top: List of formulæ that must already appear in the proof in order that inference rules can be applied, each variable can stand for arbitrarily complex proposition
 	- Bottom: Formula that can be deduced application of inference rule
+- Validity: If all premises are true, then conclusion must also be true
+- We only examine the line where **a**
 - Structure of truth table
 
 | Prime props | Premises | Premises (conjuct) | Conclusion | Implication   |
