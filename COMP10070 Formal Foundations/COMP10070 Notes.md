@@ -195,4 +195,9 @@ else if ¬P ^ ¬Q ^ ¬R then S4
 
 - **Inference rules**: Primitive valid argument form, which enables elimination (E) or introduction (I) of logical connective
 - Most inference rules are logical implications, ⇛
-- Logical laws are logical equivalences?? ⇐→
+- Logical laws are logical equivalences?? ⇔
+
+#### Structure of Inference Rules
+- Each rule has 2 parts, separated by horizontal line
+	- Top: List of formulæ that must already appear in the proof in order that inference rules can be applied, each variable can stand for arbitrarily complex proposition
+	- Bottom: Formula that can be deduced application of inference rule
