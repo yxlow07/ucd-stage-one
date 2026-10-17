@@ -165,7 +165,8 @@ Marks Distribution
 > **Rule of Transitivity**
 > If p ≡ q and q ≡ r then p ≡ r
 
-### Arguments
+
+### Deductive Proofs
 #### Proofs
 `if..else` statements can be rewritten to logical statements
 ```
@@ -188,3 +189,10 @@ else if ¬P ^ ¬Q ^ ¬R then S4
 - Deduction: Justified conclusion relying only on basis of premises
 - Induction: Generalization of particular knowledges, based on strong but inconclusive evidence
 - Premise ${}\to{}$ Conclusion
+
+### Deductive Proofs
+> Establish validity of an argument by using simpler arguments (*inference rules*) that are valid
+
+- **Inference rules**: Primitive valid argument form, which enables elimination (E) or introduction (I) of logical connective
+- Most inference rules are logical implications, ⇛
+- Logical laws are logical equivalences?? ⇐→
