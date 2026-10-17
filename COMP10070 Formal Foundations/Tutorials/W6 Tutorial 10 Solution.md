@@ -21,12 +21,12 @@
 	⇐→ ((b ∧ c) ∧ (¬a ∨ a)) ∨ (a ∧ ¬b ∧ c) ∨ (a ∧ b ∧ ¬c) ∨ (a ∧ b ∧ c) .. *Law of Distributivity of ^ over v*
 	⇐→ ((b ∧ c) ∧ true) ∨ (a ∧ ¬b ∧ c) ∨ (a ∧ b ∧ ¬c) ∨ (a ∧ b ∧ c) .. *Law of Excluded Middle*
 	⇐→ (b ∧ c) ∨ (a ∧ ¬b ∧ c) ∨ (a ∧ b ∧ ¬c) ∨ (a ∧ b ∧ c) .. *Law of Simplification I*
-	⇐→ (b ∧ c) ∨ (a ∧ ¬b ∧ c) ∨ (a ∧ b ∧ c) ∨ (a ∧ b ∧ ¬c) ∨ (a ∧ b ∧ c) 
-	⇐→ (b ∧ c) ∨ ((a ∧ c) ∧ ¬b) ∨ ((a ∧ c) ∧ b) ∨ (a ∧ b ∧ ¬c) ∨ (a ∧ b ∧ c)
-	⇐→ (b ∧ c) ∨ ((a ∧ c) ∧ (¬b ∨ b)) ∨ (a ∧ b ∧ ¬c) ∨ (a ∧ b ∧ c)
-	⇐→ (b ∧ c) ∨ ((a ∧ c) ∧ true) ∨ (a ∧ b ∧ ¬c) ∨ (a ∧ b ∧ c)
-	⇐→ (b ∧ c) ∨ (a ∧ c) ∨ (a ∧ b ∧ ¬c) ∨ (a ∧ b ∧ c)
-	⇐→ (b ∧ c) ∨ (a ∧ c) ∨ ((a ∧ b) ∧ ¬c) ∨ ((a ∧ b) ∧ c)
-	⇐→ (b ∧ c) ∨ (a ∧ c) ∨ ((a ∧ b) ∧ (¬c ∨ c))
-	⇐→ (b ∧ c) ∨ (a ∧ c) ∨ ((a ∧ b) ∧ true)
-	⇐→ (b ∧ c) ∨ (a ∧ c) ∨ (a ∧ b)
+	⇐→ (b ∧ c) ∨ (a ∧ ¬b ∧ c) ∨ (a ∧ b ∧ c) ∨ (a ∧ b ∧ ¬c) ∨ (a ∧ b ∧ c) .. *Law of Idempotence*
+	⇐→ (b ∧ c) ∨ ((a ∧ c) ∧ ¬b) ∨ ((a ∧ c) ∧ b) ∨ (a ∧ b ∧ ¬c) ∨ (a ∧ b ∧ c) .. *Law of Commutativity of ^*
+	⇐→ (b ∧ c) ∨ ((a ∧ c) ∧ (¬b ∨ b)) ∨ (a ∧ b ∧ ¬c) ∨ (a ∧ b ∧ c) .. *Law of Distributivity of ^ over v*
+	⇐→ (b ∧ c) ∨ ((a ∧ c) ∧ true) ∨ (a ∧ b ∧ ¬c) ∨ (a ∧ b ∧ c) .. *Law of Excluded Middle*
+	⇐→ (b ∧ c) ∨ (a ∧ c) ∨ (a ∧ b ∧ ¬c) ∨ (a ∧ b ∧ c) .. *Law of Simplification I*
+	⇐→ (b ∧ c) ∨ (a ∧ c) ∨ ((a ∧ b) ∧ ¬c) ∨ ((a ∧ b) ∧ c) .. *Law of Commutativity of ^*
+	⇐→ (b ∧ c) ∨ (a ∧ c) ∨ ((a ∧ b) ∧ (¬c ∨ c)) .. *Law of Distributivity of ^ over v*
+	⇐→ (b ∧ c) ∨ (a ∧ c) ∨ ((a ∧ b) ∧ true) .. *Law of Excluded Middle*
+	⇐→ (b ∧ c) ∨ (a ∧ c) ∨ (a ∧ b) .. *Law of Simplification I*
