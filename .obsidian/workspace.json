@@ -4,41 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "b22452a3a4ef7cc4",
+        "id": "44d955726592d7ca",
         "type": "tabs",
-        "dimension": 52.28365384615385,
         "children": [
           {
-            "id": "1bcb06c32e44bc68",
+            "id": "ad403b4d06f3ae99",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 9 Solution.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "W6 Tutorial 9 Solution"
-            }
-          }
-        ]
-      },
-      {
-        "id": "a63687d1de61a920",
-        "type": "tabs",
-        "dimension": 47.71634615384615,
-        "children": [
-          {
-            "id": "fdeccf580abbb107",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 9.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W6 Tutorial 9"
+              "title": "New tab"
             }
           }
         ]
@@ -103,8 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -211,10 +186,10 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "1bcb06c32e44bc68",
+  "active": "ad403b4d06f3ae99",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 9.pdf",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 9 Solution.md",
+    "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 9.pdf",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 10 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 10.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
