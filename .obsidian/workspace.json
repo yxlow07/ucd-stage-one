@@ -13,10 +13,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "COMP10070 Formal Foundations/Lectures/W4 L8 More Transformational Proofs.pdf"
+                "file": "COMP10070 Formal Foundations/Lectures/W6 Ex Transformational Proofs An Algebraic Proof.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W4 L8 More Transformational Proofs"
+              "title": "W6 Ex Transformational Proofs An Algebraic Proof"
             }
           }
         ]
@@ -209,10 +209,11 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "f8009daec46d1a9d",
+  "active": "ee973107f7f824f4",
   "lastOpenFiles": [
     "COMP10070 Formal Foundations/Lectures/W4 L8 More Transformational Proofs.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
+    "COMP10070 Formal Foundations/Lectures/W6 Ex Transformational Proofs An Algebraic Proof.pdf",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "COMP10300 Functional Programming/MIT Scheme Reference Manual.pdf",
     "COMP10300 Functional Programming/COMP10300 Notes.md",
@@ -223,7 +224,6 @@
     "COMP10110 Computer Programming I/Lectures/W4 L7 Nested loops, assignment shorthands, loop design, post_pre_increment.pdf",
     "COMP10110 Computer Programming I/Lectures/W4 L6 For loops, while loops.pdf",
     "COMP10110 Computer Programming I/Lectures/W6 L11 Arrays adv, Conv stoi, lexicography, rw char_str, strings.pdf",
-    "COMP10110 Computer Programming I/Lectures/W6 File IO, Dowhile, Switch case.pdf",
     "COMP10110 Computer Programming I/ASCII Character Codes.png",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 9 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 10 Solution.md",

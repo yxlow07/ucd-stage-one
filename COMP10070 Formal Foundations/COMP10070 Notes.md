@@ -185,3 +185,6 @@ else if ¬P ^ ¬Q ^ ¬R then S4
 '* i.e. `¬P ^ ¬Q ^ ¬R` is stronger than `¬(P ^ Q ^ R)` because after DM1st Law, `¬P v ¬Q v ¬R` where OR is weaker than AND
 
 #### Arguments
+- Deduction: Justified conclusion relying only on basis of premises
+- Induction: Generalization of particular knowledges, based on strong but inconclusive evidence
+- Premise ${}\to{}$ Conclusion
