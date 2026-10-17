@@ -10,8 +10,8 @@
 2. (¬(p ∧ q) ∨ (p ∨ q)) ∧ (¬(p ∨ q) ∨ (p ∧ q)) 
 	⇐→ (¬(p ∧ q) ∨ (p ∨ q)) ∧ ((¬p ^ ¬q) ∨ (p ∧ q)) .. *De Morgan's 2nd Law*
 	⇐→ ((¬p v ¬q) ∨ (p ∨ q)) ∧ ((¬p ^ ¬q) ∨ (p ∧ q)) .. *De Morgan's 1st Law*
-	⇐→ ((p v q) v (¬p v ¬q)) ∧ ((¬p ^ ¬q) ∨ (p ∧ q)) .. *Law of Associativity of v*
-	⇐→ (p v ¬p v q v ¬q) ∧ ((¬p ^ ¬q) ∨ (p ∧ q)) .. *Law of Commu*
-	⇐→ (true v true) ∧ ((¬p ^ ¬q) ∨ (p ∧ q))
+	⇐→ ((p v q) v (¬p v ¬q)) ∧ ((¬p ^ ¬q) ∨ (p ∧ q)) .. *Law of Communtativity of v*
+	⇐→ (p v ¬p v q v ¬q) ∧ ((¬p ^ ¬q) ∨ (p ∧ q)) .. *Law of Associativity of v*
+	⇐→ (true v true) ∧ ((¬p ^ ¬q) ∨ (p ∧ q)) .. *Law of Excluded Middle*
 	⇐→ true ∧ ((¬p ^ ¬q) ∨ (p ∧ q))
 	⇐→ (¬p ^ ¬q) ∨ (p ∧ q)
