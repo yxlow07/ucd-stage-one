@@ -1,4 +1,11 @@
 1. (p ∨ q) ∧ ¬(p ∧ q) 
 	⇐→ (p v q) ^ (¬p v ¬q) .. *De Morgan's 1st Law*
-	((p v q) ^ ¬p) v ((p v q) ^ ¬q) .. *Law of distributivity*
+	⇐→ ((p v q) ^ ¬p) v ((p v q) ^ ¬q) .. *Law of Distributivity*
+	⇐→ (¬p ^ (p v q)) v (¬q ^ (p v q)) .. *Law of Commutativity*
+	⇐→ ((¬p ^ p) v (¬p ^ q)) v ((¬q ^ p) v (¬q ^ q)) .. *Law of Distributivity*
+	⇐→ (false v (¬p ^ q)) v ((¬q ^ p) v false) .. *Law of Contradiction*
+	⇐→ (¬p ^ q) v (¬q ^ p) .. *Law of Simplification I*
+	⇐→ (¬q ^ p) v (¬p ^ q) .. *Law of Commutativity*
+	⇐→ (p ^ ¬q) v (¬p ^ q) .. *Law of Commutativity*
+2. (¬(p ∧ q) ∨ (p ∨ q)) ∧ (¬(p ∨ q) ∨ (p ∧ q)) ⇐→
 	
