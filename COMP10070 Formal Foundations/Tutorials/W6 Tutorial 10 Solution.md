@@ -16,3 +16,5 @@
 	⇐→ true ∧ ((¬p ^ ¬q) ∨ (p ∧ q)) *Law of Simplification*
 	⇐→ (¬p ^ ¬q) ∨ (p ∧ q) *Law of Simplification I*
 3. (¬a ∧ b ∧ c) ∨ (a ∧ ¬b ∧ c) ∨ (a ∧ b ∧ ¬c) ∨ (a ∧ b ∧ c)
+	(¬a ∧ b ∧ c) ∨ (a ∧ b ∧ c) ∨ (a ∧ ¬b ∧ c) ∨ (a ∧ b ∧ ¬c) ∨ (a ∧ b ∧ c)
+	()
