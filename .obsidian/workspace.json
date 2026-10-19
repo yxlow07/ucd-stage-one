@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "493e6cb0588b6a2c",
+        "id": "9088c085f8480c8a",
         "type": "tabs",
         "children": [
           {
-            "id": "f8009daec46d1a9d",
+            "id": "4a0abe2806a748a3",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "COMP10330 Critical Thinking/COMP10330 Notes.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "COMP10330 Notes"
+              "title": "New tab"
             }
           }
         ]
@@ -190,8 +186,10 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "f8009daec46d1a9d",
+  "active": "4a0abe2806a748a3",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/Practical/Practical 6/main.c",
+    "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "COMP10330 Critical Thinking/Practicals/~WRL3870.tmp",
     "COMP10330 Critical Thinking/Practicals/~WRD3792.tmp",
     "COMP10330 Critical Thinking/Practicals/~WRD2989.tmp",
@@ -199,11 +197,9 @@
     "COMP10040 Computer Architecture/Lectures/W3 Data and Memory.pdf",
     "COMP10040 Computer Architecture/Lectures/W2 Climate Crisis.pdf",
     "COMP10040 Computer Architecture/Lectures/W1 Evolution_of_Computing_Part_1.pdf",
-    "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "MATH10200 Matrix Algebra/Lectures/W7 Inverse, Adjoint, Minors, Cofactors and Determinants.pdf",
     "COMP10330 Critical Thinking/Practicals/~WRL1901.tmp",
     "COMP10330 Critical Thinking/Practicals/~WRD1815.tmp",
-    "COMP10330 Critical Thinking/Lectures/W6 L11 Emotion and Technology.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "Events Tracking.md",
     "COMP10300 Functional Programming/COMP10300 Notes.md",
