@@ -11,12 +11,14 @@
             "id": "ee973107f7f824f4",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "COMP10070 Formal Foundations/Lectures/W6 L8 Inference Rules for Deductive Proofs.pdf"
+                "file": "Events Tracking.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "W6 L8 Inference Rules for Deductive Proofs"
+              "icon": "lucide-file",
+              "title": "Events Tracking"
             }
           }
         ]
@@ -209,7 +211,7 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "f8009daec46d1a9d",
+  "active": "ee973107f7f824f4",
   "lastOpenFiles": [
     "COMP10070 Formal Foundations/Lectures/W6 L8 Inference Rules for Deductive Proofs.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
