@@ -40,3 +40,21 @@ Presented by Nobuko Ijichi from UCD Centre for Japanese Studies.
 Time: 12.00-12.45pm
 Date: Monday 19th October 2026
 Venue: The Global Lounge (Lower Ground Floor of Gerard Manley Hopkins Building, Belfield campus) 
+
+14:30 - 17:30	
+Chinese Cultural Experience	
+Experience one of China's most celebrated traditional festivals through a series of hands-on cultural activities. Participants will have the opportunity to wear traditional Hanfu, make colourful lanterns, create snow skin mooncakes, and capture a memorable Chinese cultural experience.	
+Atrium, Confucius Building
+
+Global Science & Engineering Table Quiz
+Put your knowledge to the test in this lively, in-person table quiz celebrating scientific and engineering discoveries, innovations and achievements from around the world.
+
+Gather your team, bring your curiosity, and connect with colleagues from different countries and regions. We encourage each table to include participants representing at least three different countries or regions—making this a truly global battle of brains!
+
+Lunch is included for participants! 
+
+Date: Wednesday 21st October 
+Time: 12pm - 2pm 
+Location: Daedalus Building library
+Team Size:  Up to 5 per table
+
