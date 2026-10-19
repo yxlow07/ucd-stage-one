@@ -16,6 +16,8 @@ const events = [
 
 # Badminton (BadSoc)
 # Engineering Society (EngSoc)
+Midterm Study
+Midterms are unfortunately creeping up on us (not me, thank god), so EngSoc is here to make the suffering a little more bearable. Join us on Tuesday 20th and Wednesday 21st October, 6-9pm in O’Connor L0.06 for lovely treats to keep you going while you pretend to understand your notes. Stay for the full three hours or just pop in whenever: every bit of studying counts, and so does the snacking.
 
 # Film & Video Society (FilSoc)
 Tuesday 20th: HUMPHREYS AWARD CEREMONY 
@@ -36,6 +38,12 @@ Wednesday 21st: Kino Cafe, 12:30pm-2pm, Red Room, Student Centre
 # Nutrition Society (NutSoc)
 
 # Politics Society (PolSoc)
+Coffee Morning
+Time: 10am-12am
+Date: Wednesday 21st October
+Location: Meeting Rooms
+
+And we’re back! We love coffee, we love yapping and we love the meeting rooms! Come along for biscuits, tea, hot chocolate and of course coffee. Try and forget about the fact that we got so close to having the full day off (I actually have to prepare for my tutorial now).
 
 # Global Events (UCDGlob)
 Matcha Morning - 12pm Monday 19th Oct. 2026 @ Global Lounge
