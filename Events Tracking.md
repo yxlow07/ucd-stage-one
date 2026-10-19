@@ -13,17 +13,7 @@ const events = [
 ]
 ```
 # Internet Society (NetSoc)
-VR Workshop
-**Where**: Innovation Academy - Shackleton, O’Brien Centre for Science  
-**When**: 17:00 - 19:00, Monday 19th October (**TODAY**)
 
-Are all of the assignments piling up in the real world getting to you? Enter virtual reality for a bit at our second workshop of the year and learn about all the cool new advancements in the field of AR/VR from guest speakers **Assistant Professor Abey Campbell** and **Leo Humphreys Newman**.
-
-Bytes and Bites
-Where: Innovation Academy, O’Brien Centre for Science
-When: 17:00 - 19:00, Thursday 22nd October
-
-You know it, you love it. What more do I need to say?
 # Badminton (BadSoc)
 # Engineering Society (EngSoc)
 
