@@ -18,6 +18,14 @@ const events = [
 # Engineering Society (EngSoc)
 
 # Film & Video Society (FilSoc)
+Tuesday 20th: HUMPHREYS AWARD CEREMONY 
+
+‘New York Our Time’, 5pm, UCD Cinema 
+
+Post-screening Q&A session with Vivienne Dick followed by a reception for the attendees 
+
+
+Wednesday 21st: Kino Cafe, 12:30pm-2pm, Red Room, Student Centre 
 
 # Games Society (GamSoc)
 
