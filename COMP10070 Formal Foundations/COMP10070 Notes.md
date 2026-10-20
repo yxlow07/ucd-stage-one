@@ -211,4 +211,8 @@ else if ¬P ^ ¬Q ^ ¬R then S4
 | p, q        | p, q     | p ^ q              | p ^ q      | p ^ q ⇒ p ^ q |
 ### Inference Rules
 1. Conjunction ∧_I
+p
+q
+__
+p ^ q
 2. 
