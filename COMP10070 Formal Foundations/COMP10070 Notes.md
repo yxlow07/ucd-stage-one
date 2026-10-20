@@ -206,22 +206,22 @@ else if ¬P ^ ¬Q ^ ¬R then S4
 	- This is because the only way implication can fail is when `T => F`, where all premises need to be T, as `F => T` is vacuously true, 
 - Structure of truth table, implication of premises and conjunction should be tautology
 
-| Prime props | Premises | Premises (conjuct) | Conclusion | Implication   |
-| ----------- | -------- | ------------------ | ---------- | ------------- |
-| p, q        | p, q     | p ^ q              | p ^ q      | p ^ q ⇒ p ^ q |
+| Prime props | Premises | Premises (conjuct) | Conclusion | Implication                            |
+| ----------- | -------- | ------------------ | ---------- | -------------------------------------- |
+| p, q        | p, q     | p ^ q              | p ^ q      | p ^ q ⇒ p ^ q<br>premise => conclusion |
 ### Inference Rules
  
-| Rule | Definition                                       | Name + Explanation                                                                                                                               |
-| ---- | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| ∧_I  | p<br>q<br>------<br>p ^ q                        | **Conjunction Introduction**<br>If we know p is true and q is true, p ^ q must be true                                                           |
-| ∧_E  | p ∧ q<br>------<br>p<br><br>p ∧ q<br>------<br>q | **Simplification** (Conjunction Elimination)<br>If we know p ^ q is true, we can remove one of them since we know both p and q both must be true |
-| ∨_I  | p<br>------<br>p ∨ q                             | **Addition** (Disjunction Introduction)<br>If we know p is true, appending any premises to it with OR guarantees the whole statement to be true  |
-| ∨_E  | p ∨ q <br>¬p<br>------<br>q                      | **Disjunctive syllogism**<br>If we know p is false, p v q is true, q must be true                                                                |
-| ⇒ _E | p ⇒ q <br>p <br>-------<br>q                     | **Modus Ponens**<br>If we know p implies q and p will occur, q must be true                                                                      |
-| ⇒ _E | p ⇒ q <br>¬q <br>------<br>¬p                    | **Modus Tollens**<br>If we know p implies q, and q is false, that means p cannot be true                                                         |
-| ¬_E  | p<br>¬p<br>----<br>q<br>                         | **Contradiction**<br>Proof:<br>p is true. By ∨_I, p v q is true. However, ¬p, by ∨_E, q is left.                                                 |
-| ¬_E  |                                                  | **Double Negation**                                                                                                                              |
-| ⇔ _I |                                                  | **Transitivity of Equivalence**                                                                                                                  |
-| ⇔ _E |                                                  | **Law of Equivalence**                                                                                                                           |
-| ⇒ _I |                                                  | **Deduction Theorem**                                                                                                                            |
-| ¬_I  |                                                  | **Reductio ad absurdum**                                                                                                                         |
+| Rule | Definition                                                     | Name + Explanation                                                                                                                               |
+| ---- | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| ∧_I  | p<br>q<br>------<br>p ^ q                                      | **Conjunction Introduction**<br>If we know p is true and q is true, p ^ q must be true                                                           |
+| ∧_E  | p ∧ q<br>------<br>p<br><br>p ∧ q<br>------<br>q               | **Simplification** (Conjunction Elimination)<br>If we know p ^ q is true, we can remove one of them since we know both p and q both must be true |
+| ∨_I  | p<br>------<br>p ∨ q                                           | **Addition** (Disjunction Introduction)<br>If we know p is true, appending any premises to it with OR guarantees the whole statement to be true  |
+| ∨_E  | p ∨ q <br>¬p<br>------<br>q                                    | **Disjunctive syllogism**<br>If we know p is false, p v q is true, q must be true                                                                |
+| ⇒ _E | p ⇒ q <br>p <br>-------<br>q                                   | **Modus Ponens**<br>If we know p implies q and p will occur, q must be true                                                                      |
+| ⇒ _E | p ⇒ q <br>¬q <br>------<br>¬p                                  | **Modus Tollens**<br>If we know p implies q, and q is false, that means p cannot be true                                                         |
+| ¬_E  | p<br>¬p<br>----<br>q<br>                                       | **Contradiction**<br>Proof:<br>p is true. By ∨_I, p v q is true. However, ¬p, by ∨_E, q is left.                                                 |
+| ¬_E  | ¬¬p <br>-----<br>p                                             | **Double Negation**<br>If we know not not p is true, p is true                                                                                   |
+| ⇔ _I | p ⇔ q <br>q ⇔ r <br>--------<br>p ⇔ r                          | **Transitivity of Equivalence**<br>If p is equivalent to q and q is equivalent to r, p must be equivalent to r                                   |
+| ⇔ _E | p ⇔ q <br>--------<br>p ⇒ q<br><br>p ⇔ q <br>--------<br>q ⇒ p | **Law of Equivalence**<br>Expand $(p \iff q) \iff (p \implies q) \wedge (q \implies p)$,                                                         |
+| ⇒ _I |                                                                | **Deduction Theorem**                                                                                                                            |
+| ¬_I  |                                                                | **Reductio ad absurdum**                                                                                                                         |
