@@ -210,9 +210,8 @@ else if ¬P ^ ¬Q ^ ¬R then S4
 | ----------- | -------- | ------------------ | ---------- | ------------- |
 | p, q        | p, q     | p ^ q              | p ^ q      | p ^ q ⇒ p ^ q |
 ### Inference Rules
-1. Conjunction ∧_I
-p
-q
-___
-p ^ q
-2. 
+ 
+| Rule | Definition             | Explanation |
+| ---- | ---------------------- | ----------- |
+| ∧_I  | p<br>q<br>___<br>p ^ q |             |
+|      |                        |             |
