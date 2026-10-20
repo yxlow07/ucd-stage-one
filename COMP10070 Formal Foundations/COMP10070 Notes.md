@@ -216,9 +216,9 @@ else if ¬P ^ ¬Q ^ ¬R then S4
 | ∧_I  | p<br>q<br>------<br>p ^ q                        | **Conjunction Introduction**<br>If we know p is true and q is true, p ^ q must be true                                                           |
 | ∧_E  | p ∧ q<br>------<br>p<br><br>p ∧ q<br>------<br>p | **Simplification** (Conjunction Elimination)<br>If we know p ^ q is true, we can remove one of them since we know both p and q both must be true |
 | ∨_I  | p<br>------<br>p ∨ q                             | **Addition** (Disjunction Introduction)<br>If we know p is true, appending any premises to it with OR guarantees the whole statement to be true  |
-| ∨_E  | p ∨ q <br>¬p<br>------<br>q                      | **Disjunctive syllogism**<br>If we know p is false, p v q is true, that means q is true                                                          |
-| ⇒ _E | p ⇒ q <br>p <br>-------<br>q                     | **Modus Ponens**<br>If we know p implies q and p will occur, we guarantee q is true                                                              |
-| ⇒ _E |                                                  | **Modus Tollens**                                                                                                                                |
+| ∨_E  | p ∨ q <br>¬p<br>------<br>q                      | **Disjunctive syllogism**<br>If we know p is false, p v q is true, q must be true                                                                |
+| ⇒ _E | p ⇒ q <br>p <br>-------<br>q                     | **Modus Ponens**<br>If we know p implies q and p will occur, q must be true                                                                      |
+| ⇒ _E | p ⇒ q <br>¬q <br>------<br>¬p                    | **Modus Tollens**<br>If we know p implies q, and q is false, that means p cannot be true                                                         |
 | ¬_E  |                                                  | **Contradiction**                                                                                                                                |
 | ¬_E  |                                                  | **Double Negation**                                                                                                                              |
 | ⇔ _I |                                                  | **Transitivity of Equivalence**                                                                                                                  |
