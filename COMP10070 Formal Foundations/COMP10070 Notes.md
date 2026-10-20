@@ -213,6 +213,6 @@ else if ¬P ^ ¬Q ^ ¬R then S4
 1. Conjunction ∧_I
 p
 q
-__
+___
 p ^ q
 2. 
