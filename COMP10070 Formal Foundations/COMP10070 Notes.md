@@ -204,8 +204,11 @@ else if ¬P ^ ¬Q ^ ¬R then S4
 - Validity: If all premises are true, then conclusion must also be true
 - We only examine the line where **all premises are true**
 	- This is because the only way implication can fail is when `T => F`, where all premises need to be T, as `F => T` is vacuously true, 
-- Structure of truth table, 
+- Structure of truth table, implication of premises and conjunction should be tautology
 
 | Prime props | Premises | Premises (conjuct) | Conclusion | Implication   |
 | ----------- | -------- | ------------------ | ---------- | ------------- |
 | p, q        | p, q     | p ^ q              | p ^ q      | p ^ q ⇒ p ^ q |
+### Inference Rules
+1. Conjunction ∧_I
+2. 
