@@ -11,14 +11,12 @@
             "id": "4a0abe2806a748a3",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "Events Tracking.md",
-                "mode": "source",
-                "source": false
+                "file": "MATH10200 Matrix Algebra/Lectures/W7 Inverse, Adjoint, Minors, Cofactors and Determinants.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Events Tracking"
+              "icon": "lucide-file-text",
+              "title": "W7 Inverse, Adjoint, Minors, Cofactors and Determinants"
             }
           }
         ]
@@ -192,11 +190,13 @@
   },
   "active": "4a0abe2806a748a3",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/Practical/Practical 6/main.c",
+    "MATH10200 Matrix Algebra/Lectures/W6 Inverse and Determinants.pdf",
+    "Events Tracking.md",
     "desktop.ini",
     "img/Pasted image 20261019140451.png",
     "TODO List.md",
     "Workout.md",
-    "COMP10110 Computer Programming I/Practical/Practical 6/main.c",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "COMP10330 Critical Thinking/Practicals/~WRL3870.tmp",
     "COMP10330 Critical Thinking/Practicals/~WRD3792.tmp",
@@ -206,9 +206,7 @@
     "COMP10040 Computer Architecture/Lectures/W2 Climate Crisis.pdf",
     "COMP10040 Computer Architecture/Lectures/W1 Evolution_of_Computing_Part_1.pdf",
     "MATH10200 Matrix Algebra/Lectures/W7 Inverse, Adjoint, Minors, Cofactors and Determinants.pdf",
-    "COMP10330 Critical Thinking/Practicals/~WRL1901.tmp",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
-    "Events Tracking.md",
     "COMP10300 Functional Programming/COMP10300 Notes.md",
     "COMP10110 Computer Programming I/ASCII Character Codes.png",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 9 Solution.md",
