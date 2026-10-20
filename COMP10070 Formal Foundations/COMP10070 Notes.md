@@ -219,7 +219,7 @@ else if ¬P ^ ¬Q ^ ¬R then S4
 | ∨_E  | p ∨ q <br>¬p<br>------<br>q                      | **Disjunctive syllogism**<br>If we know p is false, p v q is true, q must be true                                                                |
 | ⇒ _E | p ⇒ q <br>p <br>-------<br>q                     | **Modus Ponens**<br>If we know p implies q and p will occur, q must be true                                                                      |
 | ⇒ _E | p ⇒ q <br>¬q <br>------<br>¬p                    | **Modus Tollens**<br>If we know p implies q, and q is false, that means p cannot be true                                                         |
-| ¬_E  |                                                  | **Contradiction**                                                                                                                                |
+| ¬_E  | p<br>¬p<br>----<br>q<br>                         | **Contradiction**<br>Proof:<br>p is true. By ∨_I, p v q is true. However, ¬p, by ∨_E, q is left.                                                 |
 | ¬_E  |                                                  | **Double Negation**                                                                                                                              |
 | ⇔ _I |                                                  | **Transitivity of Equivalence**                                                                                                                  |
 | ⇔ _E |                                                  | **Law of Equivalence**                                                                                                                           |
