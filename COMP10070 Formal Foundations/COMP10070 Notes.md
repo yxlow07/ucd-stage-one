@@ -52,8 +52,8 @@ Marks Distribution
 ### Arguments**
 > **Argument**
 > Relationship between statements, ordered in a way so that some sentences (*premises*) serve as basis to accept another statement (*conclusion*)
-- Deductive argument: Justified conclusion relying on basis of the premises
-- Inductive argument: Generalization of particular instances of knowledge, on basis of strong but inconclusive evidence??
+- **Deductive argument**: Justified conclusion relying on basis of the premises
+- **Inductive argument**: Generalization of particular instances of knowledge, on basis of strong but inconclusive evidence??
 - All arguments can be either *valid* or *invalid*
 - Two forms: *Actual form* (sentence) and *Abstract form* (symbols)
 
@@ -164,3 +164,64 @@ Marks Distribution
 
 > **Rule of Transitivity**
 > If p ≡ q and q ≡ r then p ≡ r
+
+
+### Proofs and Arguments
+#### Proofs
+`if..else` statements can be rewritten to logical statements
+```
+if P then S1
+else if Q then S2
+else if R then S3
+else S4
+```
+can be rewritten as
+```
+if P then S1
+else if ¬P ^ Q then S2
+else if ¬P ^ ¬Q ^ R then S3
+else if ¬P ^ ¬Q ^ ¬R then S4
+```
+'* we call the conditions v weaker than ^
+'* i.e. `¬P ^ ¬Q ^ ¬R` is stronger than `¬(P ^ Q ^ R)` because after DM1st Law, `¬P v ¬Q v ¬R` where OR is weaker than AND
+
+#### Arguments
+- Deduction: Justified conclusion relying only on basis of premises
+- Induction: Generalization of particular knowledges, based on strong but inconclusive evidence
+- Premise ${}\to{}$ Conclusion
+
+### Deductive Proofs
+> Establish validity of an argument by using simpler arguments (*inference rules*) that are valid
+
+- **Inference rules**: Primitive valid argument form, which enables elimination (E) or introduction (I) of logical connective
+- Most inference rules are logical implications, ⇛
+- Logical laws are logical equivalences ⇔, which is different from inference rules
+
+#### Structure of Inference Rules
+- Each rule has 2 parts, separated by horizontal line
+	- Top: List of formulæ that must already appear in the proof in order that inference rules can be applied, each variable can stand for arbitrarily complex proposition
+	- Bottom: Formula that can be deduced application of inference rule
+- Validity: If all premises are true, then conclusion must also be true
+- We only examine the line where **all premises are true**
+	- This is because the only way implication can fail is when `T => F`, where all premises need to be T, as `F => T` is vacuously true, 
+- Structure of truth table, implication of premises and conjunction should be tautology
+
+| Prime props | Premises | Premises (conjuct) | Conclusion | Implication                            |
+| ----------- | -------- | ------------------ | ---------- | -------------------------------------- |
+| p, q        | p, q     | p ^ q              | p ^ q      | p ^ q ⇒ p ^ q<br>premise => conclusion |
+### Inference Rules
+ 
+| Rule | Definition                                                                                                       | Name + Explanation                                                                                                                                                                |
+| ---- | ---------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ∧_I  | p<br>q<br>------<br>p ^ q                                                                                        | **Conjunction Introduction**<br>If we know p is true and q is true, p ^ q must be true                                                                                            |
+| ∧_E  | p ∧ q<br>------<br>p<br><br>p ∧ q<br>------<br>q                                                                 | **Simplification** (Conjunction Elimination)<br>If we know p ^ q is true, we can remove one of them since we know both p and q both must be true                                  |
+| ∨_I  | p<br>------<br>p ∨ q                                                                                             | **Addition** (Disjunction Introduction)<br>If we know p is true, appending any premises to it with OR guarantees the whole statement to be true                                   |
+| ∨_E  | p ∨ q <br>¬p<br>------<br>q                                                                                      | **Disjunctive syllogism**<br>If we know p is false, p v q is true, q must be true                                                                                                 |
+| ⇒ _E | p ⇒ q <br>p <br>-------<br>q                                                                                     | **Modus Ponens**<br>If we know p implies q and p will occur, q must be true                                                                                                       |
+| ⇒ _E | p ⇒ q <br>¬q <br>------<br>¬p                                                                                    | **Modus Tollens**<br>If we know p implies q, and q is false, that means p cannot be true                                                                                          |
+| ¬_E  | p<br>¬p<br>----<br>q<br>                                                                                         | **Contradiction**<br>Proof:<br>p is true. By ∨_I, p v q is true. However, ¬p, by ∨_E, q is left.                                                                                  |
+| ¬_E  | ¬¬p <br>-----<br>p                                                                                               | **Double Negation**<br>If we know not not p is true, p is true                                                                                                                    |
+| ⇔ _I | p ⇔ q <br>q ⇔ r <br>--------<br>p ⇔ r                                                                            | **Transitivity of Equivalence**<br>If p is equivalent to q and q is equivalent to r, p must be equivalent to r                                                                    |
+| ⇔ _E | p ⇔ q <br>--------<br>p ⇒ q<br><br>p ⇔ q <br>--------<br>q ⇒ p                                                   | **Law of Equivalence**<br>Expand $(p \iff q) \iff (p \implies q) \wedge (q \implies p)$, using ∧_E to eliminate either side.                                                      |
+| ⇒ _I | p, q, . . . , r , s ⊢ t <br>----------------<br>p, q, . . . , r ⊢ s ⇒ t                                          | **Deduction Theorem**<br>$A\vdash B$ means from A we can derive B.<br><br>From a lot of premises, we assume *s*, and we prove *t* is true, so we can conclude that $s \implies t$ |
+| ¬_I  | p, q, . . . , r , s ⊢ t <br>p, q, . . . , r , s ⊢ ¬t <br>-------------------------------<br>p, q, . . . , r ⊢ ¬s | **Reductio ad absurdum**<br>By using assumption *s*, we prove *t* is true and false, contradiction! Therefore we conclude *s* must be false!                                      |

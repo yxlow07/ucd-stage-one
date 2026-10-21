@@ -26,4 +26,7 @@ const events = [
 # Mountaineering (MouSoc)
 # Music Society (MusSoc)
 # Nutrition Society (NutSoc)
+
 # Politics Society (PolSoc)
+
+# Global Events (UCDGlob)

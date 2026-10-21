@@ -80,8 +80,8 @@ SLEs can be
 
 ## Additional Note
 $$
-\begin{array}\\
-\text{Problem: Find values of a where the SLEs has a solution} \\
+\begin{array}{l}
+\text{Problem: Find values of a where the SLE has a solution} \\
 \begin{pmatrix}
 a & 1 & 1 \\
 2 & a-1 & 1
@@ -99,14 +99,14 @@ a & 1 & 1 \\
 2 & a-1 & 1 \\
 a & 1 & 1
 \end{pmatrix}
-\xrightarrow{\begin{array}\\R_{2}-\frac{a}{2}R_{1}\\{\frac{1}{2}R_{1}}\end{array}}
+\xrightarrow{\begin{array}{c}\\R_{2}-\frac{a}{2}R_{1}\\{\frac{1}{2}R_{1}}\end{array}}
 \begin{pmatrix}
 1 & \frac{a-1}{2} & \frac{1}{2} \\
 0 & \frac{{2-a^2+a}}{2} & \frac{{2-a}}{2}
 \end{pmatrix}
 $$
 $$
-\begin{array}\\
+\begin{array}{c}
 \dots \xrightarrow{2R_{2}}
 \begin{pmatrix}
 1 & \frac{{a-1}}{2} & \frac{1}{2} \\
@@ -128,7 +128,7 @@ To solve the problem, model each question as a graph (vertex and edges), then mo
 
 ![[Pasted image 20260927014642.png]]
 $$
-\begin{array}\\
+\begin{array}{l}
 \text{We want to find combination so it is } 10Ph + 9K + 10N \\
 Ph: 10 = 2x+y+z \\
 K: 9 = 3x+3y \\
@@ -141,7 +141,7 @@ N: 10 = 5x+4y+z \\
 3 & 3 & 0 & 9 \\
 5 & 4 & 1 & 10
 \end{array}
-\right) \xrightarrow{ \begin{array}\\
+\right) \xrightarrow{ \begin{array}{c}\\
 R_{1} \leftrightarrow R_{2} \\
 R_{1} \to \frac{1}{3} R_{1}
 \end{array} } \left(
@@ -150,7 +150,7 @@ R_{1} \to \frac{1}{3} R_{1}
 2 & 1 & 1 & 10 \\
 5 & 4 & 1 & 10
 \end{array}
-\right) \xrightarrow{ \begin{array} \\
+\right) \xrightarrow{ \begin{array}{c} \\
 R_{2} - 2R_{1} \\
 R_{3} - 5R_{1}
 \end{array} } \left(
@@ -167,7 +167,7 @@ R_{3} - 5R_{1}
 $$
 
 $$
-\begin{array} \\
+\begin{array}{c} \\
 \text{By making N to 19, the augmented matrix now looks like:} \\
 \left(
 \begin{array}{ccc|c}
@@ -187,4 +187,6 @@ $$
 \text{Now the matrix is consistent as }R_{1}, R_{2} \text{ represent same plane, so infinite solutions}
 \end{array}
 $$
-![[Pasted image 20260930214718.png]]
+
+## homogeneous solution (Assignment 5)
+figure out -> general solutions etc.

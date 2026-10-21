@@ -487,4 +487,76 @@ $$
   - **System level**: Vehicle-level safety mechanisms (speed limits, steering limits, lane enforcement, automatic emergency braking)
   - **Societal level**: Urban infrastructure (pedestrianised zones, protective bollards, speed bumps)
 
+# L11 Emotion and Technology
+### The Concept of Emotion
+> **Emotion** (Ortony, 2022): Mental state that is **intentional** (about something), **valenced** (+ / -), and **conscious** (felt).
+> Usually with: Physiological response & Behavioural expression.
+- **Product experience**: E.g. Apple unboxing (anticipation, delight)
 
+#### Emotion Classification
+- **Basic emotions**: Inside Out (Anger, Fear, Disgust, Sadness, Joy), Ekman 6 emotions
+	- *No consensus*: Theorists propose vastly different sets (Ortony, 2022)
+- **Circumplex Model of Affect (Russell, 1980)**:
+	- 2 dimensions: **Valence** (Unpleasant $\leftrightarrow$ Pleasant) $\times$ **Arousal** (Mild $\leftrightarrow$ Intense)
+
+### Emotional Responses to Technology Use
+- Tech interactions carry an emotional dimension $\to$ affects satisfaction, adoption, wellbeing
+
+#### Time Horizons
+- **Immediate**: In-the-moment (e.g. frustration losing a game)
+- **Cumulative**: Repeated use (e.g. irritation from crashing app)
+- **Long-term**: Persistent bond (e.g. attachment to device)
+
+#### Positive Responses
+- **Enjoyment & Engagement**: Games, VR
+	- **Flow** (Csikszentmihalyi): Optimal balance between skill and challenge
+	- Clear goals, immediate feedback, control, loss of time sense
+- **Pride & Accomplishment**: Duolingo badges, Apple Watch rings
+- **Attachment & Trust**: Siri, Alexa, ChatGPT, companion robots
+
+#### Negative Responses
+- **Technostress**: Strain from constant connectivity & overload
+- **FOMO & Anxiety**: Compulsive checking
+- **Loneliness & Comparison**: Curated social media
+- **Frustration & Helplessness**: System failure, opaque UI
+
+### Impact on Technology Users
+- **Valence $\ne$ Wellbeing**: Immediate positive feeling doesn't mean long-term wellness
+- **Positive emotion, negative impact**:
+	- Notifications: Joy/pride $\to$ addiction, anxiety
+	- Gamification: Reward pleasure $\to$ excessive engagement
+	- Shopping apps: Excitement $\to$ impulse buying, overspending
+- **Negative emotion, positive impact (Adaptive)**:
+	- Frustration $\to$ prompts learning & problem-solving
+	- Stress $\to$ increases motivation & perseverance
+	- Failure feedback $\to$ skill improvement
+
+### Persuasive Design
+> **Persuasive Design**: Influencing user behaviour/attitudes via psychological triggers.
+> 
+> **Fogg's Model**: $\text{Behaviour} = \text{Motivation} \times \text{Ability} \times \text{Trigger}$
+
+Techniques:
+- **Infinite scrolls**: Continuous content, prolonged engagement
+- **Variable rewards**: Unpredictable feedback (likes, alerts) $\to$ habit loop
+- **Flow induction**: Deep immersion, distorts time
+- **Emotional contagion**: Amplifying extreme emotions (e.g. Facebook angry emoji algorithm)
+- **Personalised streams**: "For You" feeds exploiting habits
+- **Frequent UI changes**: Shuffling layout to force attention
+
+### Affective Computing
+> **Affective Computing** (Picard, 1995): Systems detecting, interpreting, and responding to human emotions.
+
+- **Research cycle (Chen et al., 2019)**:
+$$
+\text{Theory} \to \text{Signal Collection} \to \text{Sentiment Analysis} \to \text{Multimodal Fusion} \to \text{Generation/Expression}
+$$
+- **Signals**: Text, speech, facial expressions, gestures, physiological data
+- **Examples**: Sentiment analysis (Hootsuite), companion robots (detecting upset $\to$ playing $\to$ happy)
+
+#### 5 Roles of Tech in Emotion
+- **Triggering**: Evoking emotions (delight, urgency)
+- **Regulating**: Managing emotions (calm tech, mindfulness)
+- **Detecting**: Sensing signals (sensors, cameras)
+- **Interpreting**: Classifying emotion via ML
+- **Responding to**: Adapting system behaviour to user mood

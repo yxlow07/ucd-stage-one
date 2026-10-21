@@ -39,3 +39,30 @@ Useful functions
     )
 )
 ```
+
+### What are Functions?
+
+### Defining Functions
+
+### Conds and Booleans
+
+### Recursion
+
+### Lists
+- Quotes
+- Constructing lists using recursion
+
+### Simple recursion in Lists
+
+### Comparing lists, passing lists as arguments
+
+### Recursion example
+
+### Car cdr cons
+
+### Helper functions and recursion
+
+### Double recursion
+
+
+
