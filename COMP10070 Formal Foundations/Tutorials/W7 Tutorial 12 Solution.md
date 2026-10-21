@@ -66,8 +66,47 @@ Since there is no row where all premises are true, argument is valid.
 First Row, T ^ T => T so it is valid.
 	Modus Tollens
 
-|     |     |
-| --- | --- |
-|     |     |
-
+| p   | q   | p => q | ¬q  | ¬p  |
+| --- | --- | ------ | --- | --- |
+| T   | T   | T      | F   | F   |
+| T   | F   | F      | T   | F   |
+| F   | T   | T      | F   | T   |
+| F   | F   | T      | T   | T   |
+Final row, T ^ T => T, so it is valid
 5. Implication in truth tables
+Simplification
+
+| p   | q   | p ^ q | p   | p ∧ q ⇒ p |
+| --- | --- | ----- | --- | --------- |
+| T   | T   | T     | T   | T         |
+| T   | F   | F     | T   | T         |
+| F   | T   | F     | F   | T         |
+| F   | F   | F     | F   | T         |
+Tautology obtained.
+	Contradiction
+
+| p   | q   | p   | ¬p  | q   | (p ⇒ q) ∧ p | (p ⇒ q) ∧ p ⇒ q |
+| --- | --- | --- | --- | --- | ----------- | --------------- |
+| T   | T   | T   | F   | T   | F           | T               |
+| T   | F   | T   | F   | F   | F           | T               |
+| F   | T   | F   | T   | T   | F           | T               |
+| F   | F   | F   | T   | F   | F           | T               |
+Tautology obtained
+	Modus Ponens
+
+| p   | q   | p => q | p   | q   | (p ⇒ q) ∧ p | (p ⇒ q) ∧ p ⇒ q |
+| --- | --- | ------ | --- | --- | ----------- | --------------- |
+| T   | T   | T      | T   | T   | T           | T               |
+| T   | F   | F      | T   | F   | F           | T               |
+| F   | T   | T      | F   | T   | F           | T               |
+| F   | F   | T      | F   | F   | F           | T               |
+Tautology obtained.
+	Modus Tollens
+
+| p   | q   | p => q | ¬q  | ¬p  | (p ⇒ q) ∧ ¬q | (p ⇒ q) ∧ ¬q ⇒ ¬p |
+| --- | --- | ------ | --- | --- | ------------ | ----------------- |
+| T   | T   | T      | F   | F   | F            | T                 |
+| T   | F   | F      | T   | F   | F            | T                 |
+| F   | T   | T      | F   | T   | F            | T                 |
+| F   | F   | T      | T   | T   | T            | T                 |
+Tautology obtained.
