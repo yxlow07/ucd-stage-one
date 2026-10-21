@@ -4,55 +4,22 @@
     "type": "split",
     "children": [
       {
-        "id": "35e1bfb71ea03144",
+        "id": "ca8144c07f32bfb6",
         "type": "tabs",
         "children": [
           {
-            "id": "4407aa555b2d2ec6",
+            "id": "9b6407f569c6983d",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "vscode-editor",
               "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md",
-                "mode": "source",
-                "source": false
+                "file": "COMP10110 Computer Programming I/Practical/Practical 5/main.c"
               },
               "icon": "lucide-file",
-              "title": "W4 Tutorial 5 Solution"
+              "title": "main"
             }
           }
         ]
-      },
-      {
-        "id": "2d059d502ff8cf88",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "90b4d2a3f5dc4184",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W4 Tutorial 5"
-            }
-          },
-          {
-            "id": "d0f1af05118bec96",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Lectures/W3 L5 Propositional Logic and Truth Tables.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W3 L5 Propositional Logic and Truth Tables"
-            }
-          }
-        ],
-        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -214,12 +181,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4407aa555b2d2ec6",
+  "active": "9b6407f569c6983d",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/Lectures/W3 L5 Propositional Logic and Truth Tables.pdf",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md",
-    "COMP10070 Formal Foundations/Lectures/W3 L6 Transformational Proofs.pdf",
+    "COMP10070 Formal Foundations/Lectures/W3 L5 Propositional Logic and Truth Tables.pdf",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5.pdf",
+    "COMP10070 Formal Foundations/Lectures/W3 L6 Transformational Proofs.pdf",
     "COMP10040 Computer Architecture/W1 Introduction The Evolution of Computing Part 1.pptx",
     "COMP10040 Computer Architecture/W2 Introduction The Evolution of Computing Part 2.pptx",
     "COMP10040 Computer Architecture/W1 Introduction The Evolution of Computing Part 1.ppt",
