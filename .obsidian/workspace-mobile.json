@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "ca8144c07f32bfb6",
+        "id": "22ee8d6f446ba2ab",
         "type": "tabs",
         "children": [
           {
-            "id": "9b6407f569c6983d",
+            "id": "0629aee3208c1103",
             "type": "leaf",
             "state": {
-              "type": "vscode-editor",
-              "state": {
-                "file": "COMP10110 Computer Programming I/Practical/Practical 5/main.c"
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "main"
+              "title": "New tab"
             }
           }
         ]
@@ -181,8 +179,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9b6407f569c6983d",
+  "active": "0629aee3208c1103",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/Practical/Practical 5/main.c",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md",
     "COMP10070 Formal Foundations/Lectures/W3 L5 Propositional Logic and Truth Tables.pdf",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5.pdf",
