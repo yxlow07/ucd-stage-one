@@ -4,5 +4,11 @@
 	c: You are a crustacean
 	b: You have bones
 	w: You would wriggle along the ground
+	
 	If you are not a crustacean then you have bones or you would wriggle along the ground.
-	¬c => b ^ ¬w
+	**¬c => b ^ ¬w**
+	If you are not a crustacean and you do not have bones then you would wriggle along the ground.
+	**¬c ^ ¬b => w**
+	
+	Proof **¬c => b ^ ¬w** <=> **¬c ^ ¬b => w**
+	
