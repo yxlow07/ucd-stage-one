@@ -24,4 +24,15 @@
 	4. p ∨ r Law of Commutativity of ∨ 
 	5. ¬¬p ∨ r Law of Negation 
 	6. ¬p ⇒ r Law of Implication
-3. 
+3. Derive the following
+	1. a ⇒ b Premise 
+	2. c ⇒ d Premise 
+	3. b ∨ d ⇒ e Premise 
+	4. ¬e Premise 
+	5. ¬(b ∨ d) 
+	6. ¬b ∧ ¬d . . . 
+	7. ¬b . . . 
+	8. ¬a . . . 
+	9. ¬d . . . 
+	10. ¬c . . . 
+	11. ¬a ∧ ¬c . . .
