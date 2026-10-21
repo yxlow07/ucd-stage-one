@@ -12,4 +12,5 @@
 	
 	Proof **¬c => b v ¬w** <=> **¬c ^ ¬b => w**
 	¬c => b v ¬w 
-	
+	¬¬c v b v ¬w
+	c v b v ¬w
