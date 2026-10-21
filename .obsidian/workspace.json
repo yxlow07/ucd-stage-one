@@ -33,7 +33,8 @@
               "title": "W7 Tutorial 12"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "e90503e71ff0ddae",
@@ -238,9 +239,9 @@
   },
   "active": "9cb3fb33d1fb00cf",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/COMP10070 Notes.md",
-    "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 12 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 12.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 12 Solution.md",
+    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Lectures/W6 L9 Deductive Proofs in Propositional Logic.pdf",
     "COMP10070 Formal Foundations/Lectures/W6 L8 Inference Rules for Deductive Proofs.pdf",
     "MATH10200 Matrix Algebra/Lectures/W7 Inverse, Adjoint, Minors, Cofactors and Determinants.pdf",
