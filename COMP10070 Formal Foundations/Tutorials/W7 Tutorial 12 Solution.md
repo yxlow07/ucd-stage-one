@@ -29,10 +29,45 @@
 	2. c ⇒ d Premise 
 	3. b ∨ d ⇒ e Premise 
 	4. ¬e Premise 
-	5. ¬(b ∨ d) 
-	6. ¬b ∧ ¬d . . . 
-	7. ¬b . . . 
-	8. ¬a . . . 
-	9. ¬d . . . 
-	10. ¬c . . . 
-	11. ¬a ∧ ¬c . . .
+	5. ¬(b ∨ d) Modus Tollens
+	6. ¬b ∧ ¬d De Morgan's 2nd Law
+	7. ¬b Simplification
+	8. ¬a Modus Tollens
+	9. ¬d Simplification
+	10. ¬c Modus Tollens
+	11. ¬a ∧ ¬c Conjunction Introduction
+4. Truth tables
+	Simplification
+
+| p   | q   | p ^ q | p   |
+| --- | --- | ----- | --- |
+| T   | T   | T     | T   |
+| T   | F   | F     | T   |
+| F   | T   | F     | F   |
+| F   | F   | F     | F   |
+First row, T => T so it is valid.
+	Contradiction
+
+| p   | q   | p   | ¬p  | q   |
+| --- | --- | --- | --- | --- |
+| T   | T   | T   | F   | T   |
+| T   | F   | T   | F   | F   |
+| F   | T   | F   | T   | T   |
+| F   | F   | F   | T   | F   |
+Since there is no row where all premises are true, argument is valid.
+	Modus Ponens
+
+| p   | q   | p => q | p   | q   |
+| --- | --- | ------ | --- | --- |
+| T   | T   | T      | T   | T   |
+| T   | F   | F      | T   | F   |
+| F   | T   | T      | F   | T   |
+| F   | F   | T      | F   | F   |
+First Row, T ^ T => T so it is valid.
+	Modus Tollens
+
+|     |     |
+| --- | --- |
+|     |     |
+
+5. Implication in truth tables
