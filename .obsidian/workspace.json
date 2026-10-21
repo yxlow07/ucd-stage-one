@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "COMP10070 Notes"
             }
+          },
+          {
+            "id": "bf9ed09ea5fcd2df",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 12.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W7 Tutorial 12"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "e90503e71ff0ddae",
@@ -38,8 +51,23 @@
               "icon": "lucide-file-text",
               "title": "W6 L9 Deductive Proofs in Propositional Logic"
             }
+          },
+          {
+            "id": "9cb3fb33d1fb00cf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 12 Solution.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "W7 Tutorial 12 Solution"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -209,8 +237,11 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "eee6fac2d9002343",
+  "active": "9cb3fb33d1fb00cf",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 12.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 12 Solution.md",
+    "COMP10070 Formal Foundations/Lectures/W6 L9 Deductive Proofs in Propositional Logic.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Lectures/W6 L8 Inference Rules for Deductive Proofs.pdf",
     "MATH10200 Matrix Algebra/Lectures/W7 Inverse, Adjoint, Minors, Cofactors and Determinants.pdf",
@@ -225,8 +256,6 @@
     "COMP10330 Critical Thinking/Practicals/~WRL3870.tmp",
     "COMP10330 Critical Thinking/Practicals/~WRD3792.tmp",
     "COMP10330 Critical Thinking/Practicals/~WRD2989.tmp",
-    "COMP10040 Computer Architecture/Lectures/W4 Instruction Execution.pdf",
-    "COMP10040 Computer Architecture/Lectures/W3 Data and Memory.pdf",
     "COMP10300 Functional Programming/COMP10300 Notes.md",
     "COMP10110 Computer Programming I/ASCII Character Codes.png",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 9 Solution.md",
