@@ -11,10 +11,12 @@
             "id": "44e9687660d8c271",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "pdf",
+              "state": {
+                "file": "COMP10110 Computer Programming I/Papers/Midterm Exam 2025-2026 SAMPLE.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Midterm Exam 2025-2026 SAMPLE"
             }
           }
         ]
@@ -186,8 +188,10 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "fe99b494f8e2b07d",
+  "active": "44e9687660d8c271",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/Lectures/W4 L6 For loops, while loops.pdf",
+    "COMP10110 Computer Programming I/Lectures/W6 L11 Arrays adv, Conv stoi, lexicography, rw char_str, strings.pdf",
     "COMP10040 Computer Architecture/Exams/Comp10040 Exam 2025 Paper Final.pdf",
     "COMP10040 Computer Architecture/Exams",
     "COMP10040 Computer Architecture/New folder",
@@ -201,9 +205,7 @@
     "COMP10070 Formal Foundations/Lectures/W6 L8 Inference Rules for Deductive Proofs.pdf",
     "MATH10200 Matrix Algebra/Lectures/W7 Inverse, Adjoint, Minors, Cofactors and Determinants.pdf",
     "COMP10110 Computer Programming I/Practical/Practical 6/main.c",
-    "MATH10200 Matrix Algebra/Lectures/W6 Inverse and Determinants.pdf",
     "Events Tracking.md",
-    "desktop.ini",
     "TODO List.md",
     "Workout.md",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
