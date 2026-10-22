@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "eda096edcd97a497",
+        "id": "8d9486c1b7d08f8b",
         "type": "tabs",
         "children": [
           {
-            "id": "13c126fb30ae496a",
+            "id": "44e9687660d8c271",
             "type": "leaf",
             "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10110 Computer Programming I/Lectures/W6 L11 Arrays adv, Conv stoi, lexicography, rw char_str, strings.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W6 L11 Arrays adv, Conv stoi, lexicography, rw char_str, strings"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -190,6 +188,9 @@
   },
   "active": "fe99b494f8e2b07d",
   "lastOpenFiles": [
+    "COMP10040 Computer Architecture/Exams/Comp10040 Exam 2025 Paper Final.pdf",
+    "COMP10040 Computer Architecture/Exams",
+    "COMP10040 Computer Architecture/New folder",
     "COMP10040 Computer Architecture/Lectures/Original Slides/04_Data Representation_Negative Numbers.ppt",
     "img/Pasted image 20261019140451.png",
     "img/Pasted image 20261012003525.png",
@@ -206,9 +207,6 @@
     "TODO List.md",
     "Workout.md",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
-    "COMP10330 Critical Thinking/Practicals/~WRL3870.tmp",
-    "COMP10330 Critical Thinking/Practicals/~WRD3792.tmp",
-    "COMP10330 Critical Thinking/Practicals/~WRD2989.tmp",
     "COMP10300 Functional Programming/COMP10300 Notes.md",
     "COMP10110 Computer Programming I/ASCII Character Codes.png",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 9 Solution.md",
