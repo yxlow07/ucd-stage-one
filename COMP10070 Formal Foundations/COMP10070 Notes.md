@@ -80,7 +80,6 @@ Marks Distribution
 | ⇒      | Implication  | p ⇒ q is *false* if and only if p is *true* and q is *false*                                |
 | ⇔      | Equivalance  | p ⇔ q is *true* if and only if p and q have the *same truth value.*                         |
 '* Formalization means writing the argument in abstract form and using propositional connectives
-
 ### Language
 > Language is a set (finite or infinite) of sentences, each finite in length and constructed out of a finite set of elements
 

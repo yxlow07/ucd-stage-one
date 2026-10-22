@@ -11,12 +11,14 @@
             "id": "44e9687660d8c271",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "COMP10110 Computer Programming I/Papers/Midterm Exam 2025-2026 SAMPLE.pdf"
+                "file": "COMP10070 Formal Foundations/COMP10070 Notes.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "Midterm Exam 2025-2026 SAMPLE"
+              "icon": "lucide-file",
+              "title": "COMP10070 Notes"
             }
           }
         ]
@@ -190,6 +192,8 @@
   },
   "active": "44e9687660d8c271",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/COMP10110 Notes.md",
+    "COMP10110 Computer Programming I/Papers/Midterm Exam 2025-2026 SAMPLE.pdf",
     "COMP10110 Computer Programming I/Lectures/W4 L6 For loops, while loops.pdf",
     "COMP10110 Computer Programming I/Lectures/W6 L11 Arrays adv, Conv stoi, lexicography, rw char_str, strings.pdf",
     "COMP10040 Computer Architecture/Exams/Comp10040 Exam 2025 Paper Final.pdf",
@@ -203,8 +207,6 @@
     "COMP10070 Formal Foundations/Lectures/W6 L9 Deductive Proofs in Propositional Logic.pdf",
     "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 12 Solution.md",
     "COMP10070 Formal Foundations/Lectures/W6 L8 Inference Rules for Deductive Proofs.pdf",
-    "MATH10200 Matrix Algebra/Lectures/W7 Inverse, Adjoint, Minors, Cofactors and Determinants.pdf",
-    "COMP10110 Computer Programming I/Practical/Practical 6/main.c",
     "Events Tracking.md",
     "TODO List.md",
     "Workout.md",
