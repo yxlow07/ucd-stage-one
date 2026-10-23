@@ -1,3 +1,4 @@
+**Low Yu Xuan 26115598 (23 Oct 2026)**
 Premises: 
 a ⇒ ¬b 
 (b ∨ c) ∨ d 
@@ -28,5 +29,5 @@ a ⇒ c
 2. b ⇒ c Premise 
 3. a Assumption
 4. b Modus Ponens
-5. 
-6. a ⇒ c 
+5. c Modus Ponens
+6. a ⇒ c Deduction Theorem
