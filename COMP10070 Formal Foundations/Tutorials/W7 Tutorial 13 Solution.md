@@ -26,7 +26,7 @@ a ⇒ c
 
 1. a ⇒ b Premise 
 2. b ⇒ c Premise 
-3. 
-4. b 
-5. . . . . . . 
+3. a Assumption
+4. b Modus Ponens
+5. 
 6. a ⇒ c 
