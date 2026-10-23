@@ -3,7 +3,7 @@
 3. ¬c ∨ d ⇒ a Premise
 4. ¬c Premise
 5. 
-6. a 
+6. a Modus Ponens
 7. . . . . . .
 8. ¬b ∧ ¬c . . .
 9. . . . . . .
