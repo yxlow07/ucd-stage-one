@@ -53,6 +53,11 @@ Important: Fill out the form below to confirm your attendance.
 # Investors & Entrepreneurs Society (IESoc)
 # Malaysian Society (MalSoc)
 # Mountaineering (MouSoc)
+General Meeting
+
+
+The UCDMC General Meeting will happen on November 3rd @ 6 pm, in the upstairs of the Clubhouse. The General Meeting is an opportunity for you to propose real change in the club and find out a bit more about what we on the committee are doing behind the scenes! There will be a pub quiz, free finger food (even for the vegans/gluten-free people too!), and pints! Below are the forms to propose motions and amendments, along with the club’s constitution. 
+
 # Music Society (MusSoc)
 # Nutrition Society (NutSoc)
 
