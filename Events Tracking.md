@@ -30,3 +30,18 @@ const events = [
 # Politics Society (PolSoc)
 
 # Global Events (UCDGlob)
+The Reunion Journey – Animation
+Wednesday 11 November, 3:00–4:30pm
+A family adventure about a young panda, Tuanzai, on a quest to rescue his sister and reunite his family. Billed as China's first fully AI-produced animated film. (PG)
+
+PRACTICAL DETAILS
+Venue: The Stella Cinema, 207–209 Rathmines Road Lower, Dublin 6, D06 W403
+Admission: Free, but registration is required for each screening, and places are very limited. Please register separately for each film you would like to attend via our website. 
+
+Arrival: Please arrive 10–15 minutes before the screening starts.
+Parking: Paid parking is available at the Swan Shopping Centre, Rathmines.
+Photography: Photos and video will be taken on the day for promotional purposes.
+
+Please feel free to share this invitation with friends and colleagues who may be interested.
+
+UCD Irish Institute for Chinese Studies
