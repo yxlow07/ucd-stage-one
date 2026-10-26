@@ -29,6 +29,23 @@ const events = [
 
 # Politics Society (PolSoc)
 
+# Food Society (FooSoc)
+First, our movie night on Wednesday, 28th, 5-7 p.m., room TBC - so keep an eye out on our Instagram 👀
+
+
+
+AND…
+
+
+
+Secondly, we’re very excited because Greenacre has invited us to collaborate on
+
+FÉASTA NA SAMHAIN!
+
+This event is all about eating hyper-local, so come by and taste what’s growing right here in UCD at Greenacre on Thursday, 29th, 2 p.m.
+
+Seasonal dishes made with produce from our campus gardens. This is a great chance to share food, celebrate the harvest, and eat a little closer to home!
+
 # Global Events (UCDGlob)
 The Reunion Journey – Animation
 Wednesday 11 November, 3:00–4:30pm
