@@ -13,6 +13,22 @@ const events = [
 ]
 ```
 # Internet Society (NetSoc)
+NETSoc, with support from the School of Computer Science, invites you to the
+
+HALLOWEEN PARTY 2026! 🎃 👻 🧛
+
+Join a spooky celebration featuring food, treats, games, and a Best Costume Contest. Come dressed to impress and get ready for a frightfully fun time! 
+See attached poster for more details
+
+Date: Friday, 30th October 2026
+Location: Innovation Academy (O'Brien's Science Building)
+Time: 17:00 to 21:00
+
+Accept if you dare by filling out this form: https://forms.gle/QVkWjvakvEhm7yVh9
+Form closes on Wednesday, 28th October 2026 at 5pm.
+
+Wishing you a hauntingly good time.👻 👻 👻
+NetSoc and the School of Computer Science 
 
 # Badminton (BadSoc)
 # Engineering Society (EngSoc)
