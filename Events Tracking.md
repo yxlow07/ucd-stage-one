@@ -13,22 +13,35 @@ const events = [
 ]
 ```
 # Internet Society (NetSoc)
-NETSoc, with support from the School of Computer Science, invites you to the
+Greenacre Halloween
+Greenacre Autumn Festival Graphic
 
-HALLOWEEN PARTY 2026! 🎃 👻 🧛
+Where: UCD Greenacre Sustainability Hub (Google Maps)
+When: 13:00 - 20:00, Thursday 29th October
 
-Join a spooky celebration featuring food, treats, games, and a Best Costume Contest. Come dressed to impress and get ready for a frightfully fun time! 
-See attached poster for more details
+The Greenacre Halloween Celebration is back for the second year in a row! It’s an entire afternoon and evening of fun all around: come do crafts (including, of course, pumpkin carving), listen to stories and readings, play games, and have some delicious autumnal food. I’ve heard there’s going to be fresh apple cider…
 
-Date: Friday, 30th October 2026
-Location: Innovation Academy (O'Brien's Science Building)
-Time: 17:00 to 21:00
+I saw the pictures from last year, and it genuinely looked so magical and fun and I was really sad I decided not to go. Don’t be like me. Go!
 
-Accept if you dare by filling out this form: https://forms.gle/QVkWjvakvEhm7yVh9
-Form closes on Wednesday, 28th October 2026 at 5pm.
+Bytes & Bites
+Bytes & Bites Graphic
 
-Wishing you a hauntingly good time.👻 👻 👻
-NetSoc and the School of Computer Science 
+Where: Innovation Academy - Shackleton, O’Brien Centre for Science
+When: 17:00 - 19:00, Thursday 29th October
+
+If you’d rather be indoors, or if you have an assignment that you really, really need to finish, then you’re still in luck. We’re running Bytes & Bites as usual too!
+
+CS Halloween Party
+CS Halloween Party Graphic
+
+Where: Innovation Academy, O’Brien Centre for Science
+When: 17:00 - 21:00, Friday 30th October
+
+We’re so back, and by “we”, I mean the School of CS Halloween party. Critics are already calling it the Best Society Halloween Party1. And for good reason: we have video games, board games, a table quiz, and a costume contest where you—yes, YOU—can win €50 for having one of the best costumes in the room! We’ll have snacks and food and drinks, of course.
+
+I’ve actually been convinced to dress up this year, and I have a very cool costume in the works, so you’d better start brainstorming now if you want a shot at that €50…
+
+Important: Fill out the form below to confirm your attendance.
 
 # Badminton (BadSoc)
 # Engineering Society (EngSoc)
