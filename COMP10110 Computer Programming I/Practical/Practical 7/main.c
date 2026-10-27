@@ -20,7 +20,6 @@ int main(void)
 	
 	
 	/** Write your code here **/
-    
 	
 
 	/* display output */
