@@ -190,4 +190,12 @@ $$
 
 ## homogeneous solution (Assignment 5)***
 figure out -> general solutions etc.
+# W4 Matrix Algebra
 
+# W5 Transpose and Graph Theory
+
+# W6 Inverse and Determinants
+
+# W7 Inverse, Adjoint, Minors, Cofactors and Det
+
+# W8 Dets, Triangular Matrix, Summary
