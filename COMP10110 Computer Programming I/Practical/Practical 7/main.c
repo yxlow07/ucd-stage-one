@@ -118,9 +118,7 @@ int main4(void)
     char temp = str[0];
     int len = strlen(str);
 
-    ff(i,1,len-1) {
-        str[i-1] = str[i];
-    }
+    ff(i,1,len-1) str[i-1] = str[i];
 
     str[len-1] = temp;
     

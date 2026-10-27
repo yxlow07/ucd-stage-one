@@ -11,12 +11,12 @@
             "id": "0485dd948e487c93",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "vscode-editor",
               "state": {
-                "file": "COMP10110 Computer Programming I/ASCII Character Codes.png"
+                "file": "COMP10110 Computer Programming I/Practical/Practical 7/main.c"
               },
-              "icon": "lucide-image",
-              "title": "ASCII Character Codes"
+              "icon": "lucide-file",
+              "title": "main"
             }
           }
         ]
@@ -81,7 +81,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 389.5
+    "width": 389.5,
+    "collapsed": true
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -190,6 +191,8 @@
   },
   "active": "0485dd948e487c93",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/Practical/Practical 6/main.c",
+    "COMP10110 Computer Programming I/ASCII Character Codes.png",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "MATH10200 Matrix Algebra/Lectures/W8 Determinants, Triangular Matrix and Summary of Determinants.pdf",
@@ -212,7 +215,6 @@
     "Workout.md",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "COMP10300 Functional Programming/COMP10300 Notes.md",
-    "COMP10110 Computer Programming I/ASCII Character Codes.png",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 9 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 10 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/img/Pasted image 20261017205104.png",
