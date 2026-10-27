@@ -1,7 +1,6 @@
 #include <stdio.h>
 #include <string.h>
 #include <stdbool.h>
-#define ff(i,a,b) for (int i = a; i <= b; i++)
 #define MAX_LEN 10
 
 int main(void)
@@ -20,10 +19,11 @@ int main(void)
 	
 	
 	/** Write your code here **/
+    for (int i = 0; i < MAX_LEN && i <)
 	
 
 	/* display output */
-	printf("The strings are now %s%s and %s\n", str1, str2, str2);
+	printf("The strings are now %s and %s\n", str1, str2);
 
 	return 0;
 }
