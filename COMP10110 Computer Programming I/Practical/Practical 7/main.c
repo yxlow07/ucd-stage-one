@@ -19,7 +19,13 @@ int main(void)
 	
 	
 	/** Write your code here **/
-    for (int i = 0; i < MAX_LEN && i <)
+    int n1 = strlen(str1), n2 = strlen(str2);
+
+    for (int i = 0; i < MAX_LEN && i < n1+n2; i++) {
+        if (i >= n1) {
+            str1[i] = 
+        }
+    }
 	
 
 	/* display output */
