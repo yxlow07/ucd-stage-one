@@ -560,3 +560,79 @@ $$
 - **Detecting**: Sensing signals (sensors, cameras)
 - **Interpreting**: Classifying emotion via ML
 - **Responding to**: Adapting system behaviour to user mood
+
+# L12 Disability and Technology: From Exclusion to Universal Design
+### Understanding Disability
+> **Disability**: Not merely an individual medical impairment, but the outcome of the **interaction** between a person's health condition and **inaccessible environmental/attitudinal barriers** (WHO, UN CRPD).
+- **Scale**: ~1.3 billion people (1 in 6 worldwide) live with a significant disability (WHO).
+
+#### Paradigm Shift
+$$
+\text{Medical Model (Deficit to "fix")} \xrightarrow{\text{shift to}} \text{Social Model (Dismantle societal/environmental barriers)}
+$$
+- **UN CRPD**: People are disabled by societal barriers, not their impairments $\to$ focus shifts from "fixing" individuals to removing barriers.
+- **Core Motto**: *"Nothing about us without us"* $\to$ direct involvement of disabled people in design and decisions.
+
+#### Disability Categories
+- **Auditory**: Deaf, hard of hearing
+- **Visual**: Blindness, low vision, colour blindness
+- **Motor**: Limb difference, tremors, Parkinson’s, arthritis
+- **Cognitive & Neurological**: Dyslexia, neurodiversity, learning difficulties
+- **Mental**: Depression, dementia
+- **Variable**: Dynamic, fluctuating conditions with shifting daily needs
+
+#### The Persona Spectrum (Microsoft Inclusive Design)
+$$
+\text{Permanent} \xrightarrow{\text{solves for}} \text{Temporary} \xrightarrow{\text{solves for}} \text{Situational}
+$$
+> *"Solve for one, extend for many"* — Designing for permanent disability creates solutions that benefit everyone across contexts.
+
+| Domain | Permanent | Temporary | Situational |
+| :--- | :--- | :--- | :--- |
+| **Touch** | One arm | Arm injury (cast) | New parent holding a baby |
+| **See** | Blind | Cataract | Distracted driver / screen glare |
+| **Hear** | Deaf | Ear infection | Bartender in noisy room |
+| **Speak** | Non-verbal | Laryngitis | Heavy accent / quiet space |
+
+### When Technology Excludes
+- **Default bias**: Tech often assumes an "average, healthy, able-bodied, neurotypical" user.
+- **Impact**: Limits digital participation, autonomy, and equality of opportunity.
+
+#### Common Accessibility Barriers
+- **Visual**:
+  - Color cues alone: Using color alone to communicate state/errors without icons or text.
+  - Low contrast: Inadequate text-to-background contrast (e.g. Slack theme redesign issues).
+  - Missing/poor alt text: Screen readers read raw file names (e.g. `image12.png`).
+- **Auditory**: Lack of captions, subtitles, or transcripts for audio/video.
+- **Motor**: Requiring precise, rapid, or continuous movements; poor keyboard-only navigation.
+- **Cognitive**: Overly complex navigation, sensory overload, and **time-limited tasks** (e.g. 30s authenticator timeouts).
+- **Assistive Tech Incompatibility**: Broken screen reader support, lack of keyboard focus traps/indicators.
+
+### The Cost of Inaccessibility
+- **Social**: Digital exclusion from education, employment, and public services.
+- **Economic**: Lost market share; post-launch remediation costs significantly more than building accessibly from the start.
+- **Legal**: Non-compliance with standards/laws (WCAG 2.2, EU Web Accessibility Directive / EN 301 549, ADA, Equality Act 2010).
+- **Ethical**: Reinforcing and amplifying structural inequalities.
+
+### Universal Design
+> **Universal Design**: Designing systems and environments usable by all people, to the greatest extent possible, without adaptation or specialised design. Recognises diversity as the baseline, not an exception.
+> *(Disability Act 2005: Usable in the most independent and natural manner possible across the widest range of situations).*
+
+#### The 7 Principles of Universal Design
+1. **Equitable Use**: Useful and marketable to diverse abilities (avoids segregating/stigmatizing).
+2. **Flexibility in Use**: Accommodates varied preferences and abilities (e.g. choice of pace, left/right hand).
+3. **Simple and Intuitive**: Easy to understand regardless of user experience, language, or cognitive load.
+4. **Perceptible Information**: Redundant multi-sensory presentation (visual, audio, tactile) regardless of ambient conditions.
+5. **Tolerance for Error**: Minimises hazards and accidental actions; easy undo.
+6. **Low Physical Effort**: Comfortable use with minimal fatigue.
+7. **Size and Space for Approach and Use**: Appropriate size/clearance for reach and use regardless of body size, posture, or mobility.
+
+### Corporate Practices & Strategic Value
+- **Compliance-driven vs. Genuine Usability**:
+  - EU Web Accessibility Directive & EN 301 549 drive compliance.
+  - **Reality gap**: 70–80% of EU public sector sites fail basic accessibility tests; commercial platforms similarly lag.
+  - **Risk of superficial compliance**: "Checkbox" compliance meets legal minimums without delivering usable experiences.
+- **Strategic Value**:
+  - **Better UX for all**: Solutions for situational/temporary constraints benefit everyone.
+  - **Market & innovation**: Expands customer base and protects brand reputation.
+  - **Ethical imperative**: Ensuring equitable access as a fundamental human right.
