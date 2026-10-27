@@ -8,17 +8,13 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b77a7e4fae92eda5",
+            "id": "c1b04abf24031b99",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Events Tracking.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Events Tracking"
+              "title": "New tab"
             }
           }
         ]
@@ -83,7 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 389.5
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -190,8 +186,10 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "b77a7e4fae92eda5",
+  "active": "fe99b494f8e2b07d",
   "lastOpenFiles": [
+    "MATH10200 Matrix Algebra/Lectures/W8 Determinants, Triangular Matrix and Summary of Determinants.pdf",
+    "Events Tracking.md",
     "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 13.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 13 Solution.md",
@@ -208,7 +206,6 @@
     "img/Pasted image 20261019140451.png",
     "img/Pasted image 20261012003525.png",
     "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 12.pdf",
-    "Events Tracking.md",
     "TODO List.md",
     "Workout.md",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
