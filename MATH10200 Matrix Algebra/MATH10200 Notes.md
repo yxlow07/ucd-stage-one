@@ -199,3 +199,16 @@ figure out -> general solutions etc.
 # W7 Inverse, Adjoint, Minors, Cofactors and Det
 
 # W8 Dets, Triangular Matrix, Summary
+$$
+\begin{array}{l} \\
+\text{Prove: } \\
+\text{If B is the } n \times n \text{ matrix obtained from A by replacing } A_{i} \text{ of A by } \lambda A_{i} \\
+\text{then } \det(B) = \lambda \det(A) \\
+ \\
+\text{Solution: } \\
+\text{Let A = } \\
+\begin{pmatrix}
+
+\end{pmatrix}
+\end{array}
+$$
