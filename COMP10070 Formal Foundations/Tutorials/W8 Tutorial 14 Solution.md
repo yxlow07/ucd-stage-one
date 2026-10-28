@@ -16,7 +16,7 @@
 2. q ∨ s ⇒ s Premise 
 3. p Assumption
 4. q ∧ r Modus Ponens
-5. 
-6. 
+5. q Simplification (4)
+6. q ∨ s Addition to
 7.  
 8. p ⇒ s From Lines 3 and 7, Deduction theorem (⇒ I)
