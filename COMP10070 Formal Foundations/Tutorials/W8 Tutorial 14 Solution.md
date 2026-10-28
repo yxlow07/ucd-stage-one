@@ -22,3 +22,19 @@
 8. p ⇒ s From Lines 3 and 7, Deduction theorem (⇒_I)
 
 ### Problem 3: Indirect Proof to Show Validity
+1. p ⇒ q Premise 
+2. r ⇒ s Premise 
+3. q ∨ s ⇒ t Premise 
+4. ¬t Premise 
+5. p Assumption 
+6. 
+7. 
+8. 
+9. ¬p From Lines 5, 4 and 8, Reductio ad absurdum (¬ I) (Contradiction of Line 8 with Line 4) 
+10. r Assumption 
+11. 
+12. 
+13. 
+14. 
+15. ¬r From Lines 10, 4 and 14, Reductio ad absurdum (¬ I) (Contradiction of Line 14 with Line 4) 
+16. ¬p ∧ ¬r From Lines 9 and 15, Inference Rule of Conjunction (∧ I)
