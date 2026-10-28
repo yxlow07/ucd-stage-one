@@ -15,7 +15,7 @@
 1. p ⇒ (q ∧ r) Premise 
 2. q ∨ s ⇒ s Premise 
 3. p Assumption
-4. q ∧ r Modus Ponens (1)
+4. q ∧ r Modus Ponens (1, 3)
 5. q Simplification (4)
 6. q ∨ s Addition (5)
 7.  s Modus Ponens (6, 2)
@@ -27,8 +27,8 @@
 3. q ∨ s ⇒ t Premise 
 4. ¬t Premise 
 5. p Assumption 
-6. 
-7. 
+6. q Modus Ponens (1, 5)
+7. q 
 8. 
 9. ¬p From Lines 5, 4 and 8, Reductio ad absurdum (¬ I) (Contradiction of Line 8 with Line 4) 
 10. r Assumption 
