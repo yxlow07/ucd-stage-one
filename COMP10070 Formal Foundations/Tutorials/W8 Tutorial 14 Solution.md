@@ -18,5 +18,7 @@
 4. q ∧ r Modus Ponens (1)
 5. q Simplification (4)
 6. q ∨ s Addition (5)
-7.  
-8. p ⇒ s From Lines 3 and 7, Deduction theorem (⇒ I)
+7.  s Modus Ponens (6, 2)
+8. p ⇒ s From Lines 3 and 7, Deduction theorem (⇒_I)
+
+### Problem 3: Indirect Proof to Show Validity
