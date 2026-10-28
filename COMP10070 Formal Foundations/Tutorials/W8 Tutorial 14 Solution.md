@@ -28,8 +28,8 @@
 4. ¬t Premise 
 5. p Assumption 
 6. q Modus Ponens (1, 5)
-7. q 
-8. 
+7. q ∨ s Addition (6)
+8. t Modus Ponens (7, 3)
 9. ¬p From Lines 5, 4 and 8, Reductio ad absurdum (¬ I) (Contradiction of Line 8 with Line 4) 
 10. r Assumption 
 11. 
