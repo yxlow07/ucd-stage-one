@@ -9,4 +9,6 @@
 8.  ¬¬d ∨ (c ⇒ e) Logical Law of Negation from 7
 9. ¬d ⇒ (c ⇒ e) Law of Implication from 8
 10. c ⇒ e Modus Ponens from 9
-11. b ⇒ e 
+11. b ⇒ e Hypothetical Syllogism from 10
+
+### Problem 2: Conditional Proof to Show Validity
