@@ -3,10 +3,10 @@
 2. d ∨ ¬c ∨ e Premise 
 3. a ⇒ d Premise 
 4. ¬d Premise 
-5. ¬a Modus Tollens from 3
-6. b ⇒ c Modus Ponens from 1
-7. . . . . . . 
-8. . . . From Line 7, Logical Law of Negation 
-9. ¬d ⇒ (c ⇒ e) . . . 
-10. . . . . . . 
-11. b ⇒ e . . . 
+5. ¬a Modus Tollens from 3, 4
+6. b ⇒ c Modus Ponens from 1, 5
+7. d ∨ (c ⇒ e) Law of Implication from 2
+8.  ¬¬d ∨ (c ⇒ e) Logical Law of Negation from 7
+9. ¬d ⇒ (c ⇒ e) Law of Implication from 8
+10. c ⇒ e Modus Ponens from 9
+11. b ⇒ e 
