@@ -81,7 +81,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -251,11 +251,11 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "e3e4a841464fc916",
+  "active": "012b82f8c12b6a38",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 14 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 14.pdf",
-    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10110 Computer Programming I/img/Pasted image 20261028162414.png",
     "COMP10110 Computer Programming I/img",
