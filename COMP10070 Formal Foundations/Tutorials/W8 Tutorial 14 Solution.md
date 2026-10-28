@@ -35,6 +35,6 @@
 11. s Modus Ponens (2, 10)
 12. q ∨ s Addition (11)
 13. t Modus Ponens (3, 12)
-14. 
+14. ¬t ^ t Contradiction
 15. ¬r From Lines 10, 4 and 14, Reductio ad absurdum (¬_I) (Contradiction of Line 14 with Line 4) 
 16. ¬p ∧ ¬r From Lines 9 and 15, Inference Rule of Conjunction (∧_I)
