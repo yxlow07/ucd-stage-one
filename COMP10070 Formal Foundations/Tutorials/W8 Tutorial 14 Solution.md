@@ -32,9 +32,9 @@
 8. t Modus Ponens (7, 3)
 9. ¬p From Lines 5, 4 and 8, Reductio ad absurdum (¬ I) (Contradiction of Line 8 with Line 4) 
 10. r Assumption 
-11. 
-12. 
-13. 
+11. s Modus Ponens (2, 10)
+12. q ∨ s Addition (11)
+13. t Modus Poen
 14. 
 15. ¬r From Lines 10, 4 and 14, Reductio ad absurdum (¬ I) (Contradiction of Line 14 with Line 4) 
 16. ¬p ∧ ¬r From Lines 9 and 15, Inference Rule of Conjunction (∧ I)
