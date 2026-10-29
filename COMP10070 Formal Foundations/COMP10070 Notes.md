@@ -225,4 +225,3 @@ else if ¬P ^ ¬Q ^ ¬R then S4
 | ⇒ _I | p, q, . . . , r , s ⊢ t <br>----------------<br>p, q, . . . , r ⊢ s ⇒ t                                          | **Deduction Theorem**<br>$A\vdash B$ means from A we can derive B.<br><br>From a lot of premises, we assume *s*, and we prove *t* is true, so we can conclude that $s \implies t$ |
 | ¬_I  | p, q, . . . , r , s ⊢ t <br>p, q, . . . , r , s ⊢ ¬t <br>-------------------------------<br>p, q, . . . , r ⊢ ¬s | **Reductio ad absurdum**<br>By using assumption *s*, we prove *t* is true and false, contradiction! Therefore we conclude *s* must be false!                                      |
 | ⇒_E  | p ⇒ q <br>q ⇒ r <br>-------<br>p ⇒ r                                                                             | **Hypothetical Syllogism**<br>If we know a implies b and b implies c, logically, a must imply c, proven by (p ⇒ q) ∧ (q ⇒ r) ≡ p ⇒ r                                              |
-+nj
