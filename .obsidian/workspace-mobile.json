@@ -11,10 +11,12 @@
             "id": "0629aee3208c1103",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "pdf",
+              "state": {
+                "file": "MATH10200 Matrix Algebra/Lectures/W7 Inverse, Adjoint, Minors, Cofactors and Determinants.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W7 Inverse, Adjoint, Minors, Cofactors and Determinants"
             }
           }
         ]
@@ -181,6 +183,7 @@
   },
   "active": "0629aee3208c1103",
   "lastOpenFiles": [
+    "MATH10200 Matrix Algebra/Lectures/W6 Inverse and Determinants.pdf",
     "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 13.pdf",
     "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 13 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 12.pdf",
@@ -195,7 +198,6 @@
     "COMP10040 Computer Architecture/W2 Introduction The Evolution of Computing Part 2.pptx",
     "COMP10040 Computer Architecture/W1 Introduction The Evolution of Computing Part 1.ppt",
     "COMP10040 Computer Architecture/W2 Climate Crisis.pptx",
-    "COMP10040 Computer Architecture/W2 Introduction The Evolution of Computing Part 2.ppt",
     "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
     "MATH10200 Matrix Algebra/Notes.md",
     "Untitled.canvas"
