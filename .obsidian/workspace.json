@@ -20,17 +20,15 @@
             }
           },
           {
-            "id": "012b82f8c12b6a38",
+            "id": "9bfa2858c7859190",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 14 Solution.md",
-                "mode": "source",
-                "source": false
+                "file": "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf"
               },
-              "icon": "lucide-file",
-              "title": "W8 Tutorial 14 Solution"
+              "icon": "lucide-file-text",
+              "title": "W7 L10 Predicate Logic"
             }
           }
         ],
@@ -55,18 +53,6 @@
             }
           },
           {
-            "id": "e3e4a841464fc916",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 14.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W8 Tutorial 14"
-            }
-          },
-          {
             "id": "82c819e5925085c7",
             "type": "leaf",
             "state": {
@@ -81,7 +67,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -143,8 +129,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 389.5,
-    "collapsed": true
+    "width": 389.5
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -251,15 +236,15 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "012b82f8c12b6a38",
+  "active": "9bfa2858c7859190",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/COMP10070 Notes.md",
-    "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 14.pdf",
+    "COMP10110 Computer Programming I/Lectures/W1 L2 Introduction to C.pdf",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 14 Solution.md",
+    "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 14.pdf",
+    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10110 Computer Programming I/img/Pasted image 20261028162414.png",
     "COMP10110 Computer Programming I/img",
-    "COMP10110 Computer Programming I/Lectures/W1 L2 Introduction to C.pdf",
     "COMP10110 Computer Programming I/Lectures/W1 L1 Introduction to Comp Programming.pdf",
     "COMP10110 Computer Programming I/Exams/Midterm Exam 2025-2026 SAMPLE.pdf",
     "COMP10110 Computer Programming I/Practical/Practical 7/main.c",
