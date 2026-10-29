@@ -25,10 +25,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf"
+                "file": "COMP10070 Formal Foundations/Lectures/W6 L9 Deductive Proofs in Propositional Logic.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W7 L10 Predicate Logic"
+              "title": "W6 L9 Deductive Proofs in Propositional Logic"
             }
           }
         ],
@@ -129,7 +129,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 389.5
+    "width": 389.5,
+    "collapsed": true
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -236,8 +237,10 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "9bfa2858c7859190",
+  "active": "82c819e5925085c7",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/Lectures/W6 L9 Deductive Proofs in Propositional Logic.pdf",
+    "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
     "COMP10110 Computer Programming I/Lectures/W1 L2 Introduction to C.pdf",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 14 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 14.pdf",
@@ -253,7 +256,6 @@
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "MATH10200 Matrix Algebra/Lectures/W8 Determinants, Triangular Matrix and Summary of Determinants.pdf",
     "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf",
-    "COMP10040 Computer Architecture/Practicals/Challenge Sheet 2.docx",
     "Events Tracking.md",
     "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 13 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 12 Solution.md",
