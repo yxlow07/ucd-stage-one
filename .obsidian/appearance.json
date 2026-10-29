@@ -1,10 +1,11 @@
 {
-  "textFontFamily": "",
+  "textFontFamily": "Cambria Math,Cambria",
   "interfaceFontFamily": "",
   "baseFontSize": 17,
   "baseFontSizeAction": true,
   "enabledCssSnippets": [
     "bolder_bold",
     "heading_colors"
-  ]
+  ],
+  "monospaceFontFamily": "Fira Code,Cambria Math"
 }
