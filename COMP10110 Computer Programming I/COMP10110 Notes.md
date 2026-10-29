@@ -58,12 +58,22 @@ Operating system
 - Allocates and utilizes the resources efficiently
 - Ex: Windows 11, macOS, Linux
 
-### C Programming
+### C Program
 Every C program **must** contain a function called **main**. Execution of the program starts at **main**. 
 ```c
-#include <stdio.h>
+#include <stdio.h> // Preprocessor command to declare i/o functions
 
 int main(void) {
-	
+	return 0;
 }
 ```
+
+Machine Code -> Assembly Language -> High Level Languages
+Machine code and assembly are written **close to computer hardware**, making it hard to **determine its program's purpose** by examining the code. 
+Using high level languages make programming **cost effective**
+
+### Conversion of High Level Language -> Machine Code
+1. Preprocessor: Modify `C` source code by modifying pre-processing commands (#functions)
+2. Compiler: Converts modified C source program into assembly
+3. Assembler: Converts assembly into machine language *object module*
+4. Linker: Links different obj modules (`*.obj`) into an `.exe` file
