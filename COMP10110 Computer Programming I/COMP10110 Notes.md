@@ -76,4 +76,21 @@ Using high level languages make programming **cost effective**
 1. Preprocessor: Modify `C` source code by modifying pre-processing commands (#functions)
 2. Compiler: Converts modified C source program into assembly
 3. Assembler: Converts assembly into machine language *object module*
-4. Linker: Links different obj modules (`*.obj`) into an `.exe` file
+4. Linker: Links different obj modules (`*.obj|*.o`) into an `.exe` file
+
+Command to compile C: `gcc *.c -o *.exe` 
+```bash
+# Pre-processor -> Creates another .c file
+gcc -E program.c > program_m.c
+
+# Compiler -> Creates a .s file (Assembly)
+gcc -S program_m.c
+
+# Assembler -> Creates a .o file
+gcc -c program_m.s
+
+# Linker
+gcc program.o -o program.exe
+```
+###### Visualization
+![[Pasted image 20261029151606.png]]

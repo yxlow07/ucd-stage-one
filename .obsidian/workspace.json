@@ -141,8 +141,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 389.5,
-    "collapsed": true
+    "width": 389.5
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -249,10 +248,11 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "c4faffebd2e08e4b",
+  "active": "3e2028af4cef3082",
   "lastOpenFiles": [
-    "COMP10110 Computer Programming I/Lectures/W1 L2 Introduction to C.pdf",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
+    "COMP10110 Computer Programming I/img/Pasted image 20261029151606.png",
+    "COMP10110 Computer Programming I/Lectures/W1 L2 Introduction to C.pdf",
     "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Definitions.md",
@@ -291,7 +291,6 @@
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261009094105.png",
     "COMP10070 Formal Foundations/Assessments/Assessment 1 Solution.md",
     "COMP10070 Formal Foundations/Assessments/img/Pasted image 20261008113449.png",
-    "COMP10070 Formal Foundations/Logical Laws.jpg",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md",
     "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
     "COMP10040 Computer Architecture/COMP10040 Notes.md",
