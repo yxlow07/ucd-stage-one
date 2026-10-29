@@ -1,0 +1,41 @@
+**Logic**
+Logic provides a way to deduce knowledge in each discipline from a relatively small number of explicitly stated facts or hypotheses
+
+**Ambiguous Sentence**
+Sentence with more than one meaning, can be removed by examining context/querying the author
+
+**Imprecise/Vague Sentence**
+Sentence with one meaning but distinction between true and false is not clear (qualitative)
+
+**Argument**
+Relationship between statements, ordered in a way so that some sentences (*premises*) serve as basis to accept another statement (*conclusion*)
+
+**Proposition**
+Underlying meaning of a declarative sentence, which is either true or false
+
+**Prime propositions**
+Most basic type of propositions, basic building blocks which are used to construct complex expressions
+
+**Compound propositions**
+Complex expressions constructed using prime propositions
+
+**Formula**
+Sentence (in this case, in propositional logic) written using the alphabet of the language (*symbols/identifiers*, *punctuation* and *propositional connectives*)
+
+**Well-formed Formula**
+ Formula that uses only the alphabet of the language and *obeys the grammatical rules* given in the syntax of the language
+ 
+ **Tautology/Valid Proposition**
+ Compound proposition which is true under all possible assignments of truth values to its prime propositions
+
+ **Contradiction/Inconsistent Proposition**
+ Compound proposition which is false under all possible assignments of truth values to its prime propositions
+
+ **Contingent Proposition**
+ Compound proposition which is neither a tautology nor a contradiction
+ 
+**Inference rules**
+Primitive valid argument form, which enables elimination (E) or introduction (I) of logical connective
+
+**Predicates**
+Attributes or relationships of an object

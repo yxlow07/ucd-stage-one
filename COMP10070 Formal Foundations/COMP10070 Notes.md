@@ -20,20 +20,13 @@ Marks Distribution
 - Proof by mathematical induction 
 - Finite-state theory 
 
-> **Logic**
-> Logic provides a way to deduce knowledge in each discipline from a relatively small number of explicitly stated facts or hypotheses
-
+### Definitions
+Link
 ### Problems with Natural Languages*
 - Natural language is **expressive** and **flexible** but **ambiguous** and **imprecise**
 - There is **more than 1** natural language, but 1 precise one is better
 - ***Language of logic????***
 - Syntactic/Semantic/Pragmatic Issues: Two negatives make a positive (not really), two positive make a positive...
-### Ambiguity and Precision
-> **Ambiguous Sentence**
-> Sentence with more than one meaning, can be removed by examining context/querying the author
-
-> **Imprecise/Vague Sentence**
-> Sentence with one meaning but distinction between true and false is not clear (qualitative)
 ### Logic
 - Concentrate on the correctness of the argument form, irrespective of the discipline under study
 - Avoid being involved in the logic of subject matter
@@ -209,7 +202,7 @@ else if ¬P ^ ¬Q ^ ¬R then S4
 | ----------- | -------- | ------------------ | ---------- | -------------------------------------- |
 | p, q        | p, q     | p ^ q              | p ^ q      | p ^ q ⇒ p ^ q<br>premise => conclusion |
 ### Inference Rules
- 
+
 | Rule | Definition                                                                                                       | Name + Explanation                                                                                                                                                                |
 | ---- | ---------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | ∧_I  | p<br>q<br>------<br>p ^ q                                                                                        | **Conjunction Introduction**<br>If we know p is true and q is true, p ^ q must be true                                                                                            |
@@ -228,3 +221,10 @@ else if ¬P ^ ¬Q ^ ¬R then S4
 Deductive proofs mean using just the normal laws
 Conditional proofs mean using assumptions (Deduction Theorem)
 Indirect proofs mean using assumptions (Reductio ad absurdum)
+
+### Predicates
+> Nissanke (1999:81 ff): We can talk about objects in terms of their attributes or properties and their relationships with each other.
+
+> **Predicates**
+> Attributes or relationships of an object
+
