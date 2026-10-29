@@ -95,5 +95,30 @@ gcc program.o -o program.exe
 ![[Pasted image 20261029151606.png]]
 
 ### C Programming
-#### Variables
-Within a compound statement, variable declarations **take priority**
+#### ** Variables
+Within a compound statement, variable declarations **occur before** any other type of statement (C89 and below)
+#### Data Types
+1. `int`: integer variable (4 bytes)
+2. `float`: single precision floating point number (4 bytes)
+3. `double`: double precision floating point number (8 bytes)
+4. `char`: character (1 byte)
+#### Operators
+Binary operators: Operators that take 2 arguments (`+, -, %, ^, &, ...`)
+Unary operators: Operators that take 1 argument (`++, --, !, ...`)
+Precedence
+```
+1. Compute unary operations
+2. Compute binary operations (*, /, %)
+3. Compute binary (+, -)
+```
+#### Format Specifiers
+
+| Specifier | Output                     | Example      |
+| --------- | -------------------------- | ------------ |
+| `%d, %i`  | Signed decimal int         | 8923         |
+| `%f`      | Decimal float              | 89.23        |
+| `%e`      | Scientific notation float  | 8.923e2      |
+| `%lf`     | Decimal double             | 89.23        |
+| `%le`     | Scientific notation double | 8.923e2      |
+| `%c`      | Character                  | a            |
+| `%s`      | String                     | Hello World! |
