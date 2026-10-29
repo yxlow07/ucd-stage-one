@@ -122,3 +122,4 @@ Precedence
 | `%le`     | Scientific notation double | 8.923e2      |
 | `%c`      | Character                  | a            |
 | `%s`      | String                     | Hello World! |
+#### printf
