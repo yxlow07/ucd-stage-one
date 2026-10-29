@@ -34,9 +34,6 @@ mebibyte (MiB): ${}2^{10*2}=2^{20}=1,048,576{}$ bytes
 gibibyte (GiB): ${}2^{10*3}=2^{30}=1,073,741,824{}$ bytes
 
 ### Computer Hardware
-###### Visualization
-![[Pasted image 20261028162414.png]]
-###### Description
 1. Hard Disk
 	Long term memory - holds code for OS and everything else
 2. Random Access Memory (RAM) / System Memory
@@ -51,6 +48,8 @@ gibibyte (GiB): ${}2^{10*3}=2^{30}=1,073,741,824{}$ bytes
 	Arithmetic/Logic Unit (ALU): Circuits that perform operations of _instruction set_
 	Register File: Registers that hold operands for all ALU operations
 	Speed is measured in Hertz ${}\to{}$ clock cycles per second (1-2 basic operation per cycle)
+###### Visualization
+![[Pasted image 20261028162414.png]]
 
 ### System Software
 Operating system
@@ -94,3 +93,7 @@ gcc program.o -o program.exe
 ```
 ###### Visualization
 ![[Pasted image 20261029151606.png]]
+
+### C Programming
+#### Variables
+Within a compound statement, variable declarations **take priority**
