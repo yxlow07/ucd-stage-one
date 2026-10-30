@@ -10,5 +10,7 @@
 1. e ⇒ h .. Premise
 2. r ⇒ f .. Premise
 3. h v f ⇒ l .. Premise
-4. ¬l ⇒ ¬h ∧ ¬f .. Proof
-5. 
+4. ¬l .. Premise
+5. ¬h ∧ ¬f .. Proof?
+6. ¬(h v f) .. Modus Tollens (3, 4)
+7. ¬h ∧ ¬f .. De Morgan's 2nd Law (6)
