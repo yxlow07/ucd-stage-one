@@ -1,4 +1,4 @@
-### Validity of Argument
+### 1. Validity of Argument
 **Prime Propositions**
 1. e: You eat carefully
 2. h: You have a healthy digestive system
@@ -15,15 +15,14 @@
 6. ¬(h v f) .. Modus Tollens (3, 4)
 7. ¬h ∧ ¬f .. De Morgan's 2nd Law (6)
 
-### What is a predicate?
+### 2. What is a predicate?
 A predicate is the attributes or relationships between each other of objects.
+### 3. What is a unary predicate?
 
-### What is a unary predicate?
-
-### What is a binary predicate? 
-### What is an n-ary predicate? 
-### When does a predicate become a proposition? 
-### Write the following in colloquial English
+### 4. What is a binary predicate? 
+### 5. What is an n-ary predicate? 
+### 6. When does a predicate become a proposition? 
+### 7. Write the following in colloquial English
 (a) adult(John) 
 (b) tall (John) 
 (c) adult(John) ∧ tall (John) 
