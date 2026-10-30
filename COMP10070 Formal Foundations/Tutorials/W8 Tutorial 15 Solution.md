@@ -24,3 +24,14 @@ A predicate is the attributes or relationships between each other of objects.
 ### What is an n-ary predicate? 
 ### When does a predicate become a proposition? 
 ### Write the following in colloquial English
+(a) adult(John) 
+(b) tall (John) 
+(c) adult(John) ∧ tall (John) 
+(d) adult(x) ∧ tall (x) 
+(e) child (x) ∧ clever (x) 
+(f) (child (x) ∧ clever (x)) ⇒ short(x) 
+(g) adult(John) ∧ short(John) ∧ ¬clever (John) 
+(h) x < y 
+(i) x < 5 
+(j) 7 < 5
+### 8. Of the formulæ in the previous question, which are predicates and which are propositions?
