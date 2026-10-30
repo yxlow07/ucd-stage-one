@@ -20,18 +20,6 @@
             }
           },
           {
-            "id": "9bfa2858c7859190",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W7 L10 Predicate Logic"
-            }
-          },
-          {
             "id": "4e1a7ef97c7a54cb",
             "type": "leaf",
             "state": {
@@ -60,7 +48,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       },
       {
         "id": "4b158dfd896c6e12",
@@ -95,6 +83,18 @@
             }
           },
           {
+            "id": "9bfa2858c7859190",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W7 L10 Predicate Logic"
+            }
+          },
+          {
             "id": "f67c2e5fc81b6d20",
             "type": "leaf",
             "state": {
@@ -107,7 +107,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -282,9 +282,9 @@
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 15 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 15.pdf",
+    "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
     "COMP10070 Formal Foundations/Definitions.md",
-    "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10110 Computer Programming I/Lectures/W2 L3 Basic Programmes and IO.pdf",
     "COMP10070 Formal Foundations/Lectures/W2 L3 Propositional Logic as a Language.pdf",
     "COMP10110 Computer Programming I/Lectures/W1 L2 Introduction to C.pdf",

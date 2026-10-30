@@ -14,3 +14,6 @@
 5. ¬h ∧ ¬f .. Proof?
 6. ¬(h v f) .. Modus Tollens (3, 4)
 7. ¬h ∧ ¬f .. De Morgan's 2nd Law (6)
+
+### What is a predicate?
+A predicate is the attributes 
