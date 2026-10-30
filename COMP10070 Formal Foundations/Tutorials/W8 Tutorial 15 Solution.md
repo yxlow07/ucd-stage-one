@@ -16,4 +16,11 @@
 7. ¬h ∧ ¬f .. De Morgan's 2nd Law (6)
 
 ### What is a predicate?
-A predicate is the attributes 
+A predicate is the attributes or relationships between each other of objects.
+
+### What is a unary predicate?
+
+### What is a binary predicate? 
+### What is an n-ary predicate? 
+### When does a predicate become a proposition? 
+### Write the following in colloquial English
