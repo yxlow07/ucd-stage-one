@@ -154,6 +154,9 @@ all `char` must be declared with `''` instead of `""`
 
 #### Constants
 `char * const NAME = "John"`
+either created using `const` keyword or using `define` pre-processing directive
+`#define MAX_LEN 100`
+`define` keyword tells the pre-processor to do text replacement for each occurrence of the macro
 #### Identifiers
 Can be mixture of letters, digits and underscores
 Cannot start with digit
