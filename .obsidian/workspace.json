@@ -107,7 +107,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -277,10 +277,11 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "ac51ffe407d73173",
+  "active": "f67c2e5fc81b6d20",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 15 Solution.md",
+    "COMP10110 Computer Programming I/Practical/Practical 7/desktop.ini",
+    "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 15.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
@@ -293,7 +294,6 @@
     "COMP10110 Computer Programming I/Practical/Practical 6/desktop.ini",
     "COMP10110 Computer Programming I/Practical/Practical 3/desktop.ini",
     "COMP10040 Computer Architecture/desktop.ini",
-    "desktop.ini",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 14 Solution.md",
     "COMP10110 Computer Programming I/img/Pasted image 20261028162414.png",
     "COMP10110 Computer Programming I/ASCII Character Codes.png",

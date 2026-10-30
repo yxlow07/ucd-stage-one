@@ -22,8 +22,9 @@ Unary predicate is a predicate involving 1 object and expressing a relationship 
 ### 4. What is a binary predicate? 
 Binary predicate is a predicate involving 2 objects and expressing a relationship among them.
 ### 5. What is an n-ary predicate? 
-N-ary predicate is a predicate involving n objects expressing 
+N-ary predicate is a predicate involving n objects and expressing a relationship among them
 ### 6. When does a predicate become a proposition? 
+
 ### 7. Write the following in colloquial English
 (a) adult(John) 
 (b) tall (John) 
