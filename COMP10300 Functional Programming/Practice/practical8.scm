@@ -1,3 +1,4 @@
+#lang racket
 (define Library (list 'library  'book 'chair ))
 (define Dungeon (list 'dungeon 'skeleton Library))
 (define Cellar  (list 'cellar 'treasure 'rats  Dungeon ))
@@ -13,11 +14,20 @@
 
 (define path
   (lambda(target tree)
-    (cond  ( (null? tree)                              '()                         )  
+    (cond  ( (null? tree)                              '()                         )
+           ( (not (list? tree)) '())
            ( (equal? (car tree) target )                 (list target)             )
            ( (not (list? (car tree)))                  (path target (cdr tree))    )
            ( (null? (path target (car tree)))            (path target (cdr tree))  )
            (  #t              (cons (name (car tree))  (path target (car tree)))   )                                       
+)))
+
+(define getNames
+    (lambda (l)
+    (cond 
+        ((null? l) '())
+        ((list? (car l)) (getNames (cdr l)))
+        (else (cons (car l) (getNames (cdr l))))  
 )))
 
 (define objects
@@ -26,11 +36,11 @@
         ; If this is not the room, don't do anything
         ( (null? tree) '())
         ; If this is the room, then we return everything in the list
-        ( (equal? (car tree) room) (list (car tree)))
-        ; If this is not the room, search for a way to reach the room using that room
+        ( (equal? (car tree) room) (list (getNames (cdr tree))))
+        ; This is not the room, so move on.
         ( (null? (path room (car tree))) (objects room (cdr tree)))
-        ; Else if the path is not null, recursively enter the room
-        ( else (cons (name (car tree)) (objects room (car tree))) )
+        ; Else path exists, recursively enter the room
+        ( else (objects room (car tree)) )
 )))
 
 ; Test	Result
