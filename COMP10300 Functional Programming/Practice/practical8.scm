@@ -36,7 +36,7 @@
         ; If this is not the room, don't do anything
         ( (null? tree) '())
         ; If this is the room, then we return everything in the list
-        ( (equal? (car tree) room) (list (getNames (cdr tree))))
+        ( (equal? (car tree) room) (getNames (cdr tree)))
         ; This is not the room, so move on.
         ( (null? (path room (car tree))) (objects room (cdr tree)))
         ; Else path exists, recursively enter the room
