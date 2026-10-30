@@ -28,12 +28,12 @@ Binary predicate is a predicate involving 2 objects and expressing a relationshi
 ### 5. What is an n-ary predicate? 
 N-ary predicate is a predicate involving n objects and expressing a relationship among them
 ### 6. When does a predicate become a proposition? 
-
+When the predicate refers to a specific object, it turns into a proposition as it has become a declarative sentence.
 ### 7. Write the following in colloquial English
-(a) adult(John) 
-(b) tall (John) 
-(c) adult(John) ∧ tall (John) 
-(d) adult(x) ∧ tall (x) 
+(a) adult(John) .. John is an adult
+(b) tall (John) .. John is tall
+(c) adult(John) ∧ tall (John) .. John is an adult and he is tall
+(d) adult(x) ∧ tall (x) .. X is a tall adult
 (e) child (x) ∧ clever (x) 
 (f) (child (x) ∧ clever (x)) ⇒ short(x) 
 (g) adult(John) ∧ short(John) ∧ ¬clever (John) 
