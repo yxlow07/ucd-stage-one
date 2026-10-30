@@ -18,7 +18,7 @@
 9. ¬e .. Modus Tollens (8, 1)
 10. ¬f .. Simplification (7)
 11. ¬r .. Modus Tollens (10, 2)
-12. ¬
+12. ¬e ∧ ¬r .. Conjunction Introduction (9, 11)
 ### 2. What is a predicate?
 A predicate is the attributes or relationships between each other of objects.
 ### 3. What is a unary predicate?

@@ -107,7 +107,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -277,11 +277,11 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "ac51ffe407d73173",
+  "active": "f67c2e5fc81b6d20",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 15 Solution.md",
+    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 15.pdf",
     "COMP10110 Computer Programming I/Practical/Practical 7/desktop.ini",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
