@@ -18,9 +18,11 @@
 ### 2. What is a predicate?
 A predicate is the attributes or relationships between each other of objects.
 ### 3. What is a unary predicate?
-
+Unary predicate is a predicate involving 1 object and expressing a relationship on it.
 ### 4. What is a binary predicate? 
+Binary predicate is a predicate involving 2 objects and expressing a relationship among them.
 ### 5. What is an n-ary predicate? 
+N-ary predicate is a predicate involving n objects expressing 
 ### 6. When does a predicate become a proposition? 
 ### 7. Write the following in colloquial English
 (a) adult(John) 
