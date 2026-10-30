@@ -14,8 +14,11 @@
 5. ¬e ∧ ¬r .. Proof?
 6. ¬(h v f) .. Modus Tollens (3, 4)
 7. ¬h ∧ ¬f .. De Morgan's 2nd Law (6)
-8. 
-
+8. ¬h .. Simplification (7)
+9. ¬e .. Modus Tollens (8, 1)
+10. ¬f .. Simplification (7)
+11. ¬r .. Modus Tollens (10, 2)
+12. ¬
 ### 2. What is a predicate?
 A predicate is the attributes or relationships between each other of objects.
 ### 3. What is a unary predicate?
