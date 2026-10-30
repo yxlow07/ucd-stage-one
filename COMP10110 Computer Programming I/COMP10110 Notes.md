@@ -123,3 +123,11 @@ Precedence
 | `%c`      | Character                  | a            |
 | `%s`      | String                     | Hello World! |
 #### printf
+Precision and width can both be specified
+`printf("%10.2lf", value);`
+- Minimum of 10 characters
+- 2 digits after the decimal point
+#### scanf
+Passes the value by reference to a pointer `&variable`
+Skips whitespaces and converts the value into appropriate type
+
