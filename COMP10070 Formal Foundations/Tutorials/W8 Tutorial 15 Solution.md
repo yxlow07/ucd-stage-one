@@ -11,9 +11,10 @@
 2. r ⇒ f .. Premise
 3. h v f ⇒ l .. Premise
 4. ¬l .. Premise
-5. ¬h ∧ ¬f .. Proof?
+5. ¬e ∧ ¬r .. Proof?
 6. ¬(h v f) .. Modus Tollens (3, 4)
 7. ¬h ∧ ¬f .. De Morgan's 2nd Law (6)
+8. 
 
 ### 2. What is a predicate?
 A predicate is the attributes or relationships between each other of objects.
