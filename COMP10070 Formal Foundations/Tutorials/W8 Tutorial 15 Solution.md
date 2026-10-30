@@ -41,3 +41,5 @@ When the predicate refers to a specific object, it turns into a proposition as i
 (i) x < 5 .. x is less than 5
 (j) 7 < 5 .. 7 is less than 5
 ### 8. Of the formulæ in the previous question, which are predicates and which are propositions?
+Predicates: d, e, f, h, i
+Propositions: a, b, c, g, j
