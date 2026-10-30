@@ -32,12 +32,12 @@ When the predicate refers to a specific object, it turns into a proposition as i
 ### 7. Write the following in colloquial English
 (a) adult(John) .. John is an adult
 (b) tall (John) .. John is tall
-(c) adult(John) ∧ tall (John) .. John is an adult and he is tall
+(c) adult(John) ∧ tall (John) .. John is a tall adult
 (d) adult(x) ∧ tall (x) .. X is a tall adult
-(e) child (x) ∧ clever (x) 
-(f) (child (x) ∧ clever (x)) ⇒ short(x) 
-(g) adult(John) ∧ short(John) ∧ ¬clever (John) 
-(h) x < y 
-(i) x < 5 
-(j) 7 < 5
+(e) child (x) ∧ clever (x) .. X is a clever child
+(f) (child (x) ∧ clever (x)) ⇒ short(x) .. X is a clever child so X is short
+(g) adult(John) ∧ short(John) ∧ ¬clever (John) .. John is a short and not clever adult.
+(h) x < y .. x is less than y
+(i) x < 5 .. x is less than 5
+(j) 7 < 5 .. 7 is less than 5
 ### 8. Of the formulæ in the previous question, which are predicates and which are propositions?
