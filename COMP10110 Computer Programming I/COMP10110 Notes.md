@@ -1,4 +1,4 @@
-Module Coordinator: Michael O'Mahony
+![[ASCII Character Codes.png]]![[ASCII Character Codes.png]]Module Coordinator: Michael O'Mahony
 ### Assessments
 - Weekly practicals: 10%
 - Exam (MCQ): 30% Closed book (4th November 2026)
@@ -22,6 +22,7 @@ Module Coordinator: Michael O'Mahony
 > **Functions:** Subprograms that do produce an output
 > **Bit:** Fundamental unit of data in computer
 > **Byte:** A set of 8 bits ${}2^8=256{}$ possible values
+> **Library**: A set of compiled object files that can be linked with other codes to create exe
 
 ___
 ### Binary Numbers
@@ -131,3 +132,29 @@ Precision and width can both be specified
 Passes the value by reference to a pointer `&variable`
 Skips whitespaces and converts the value into appropriate type
 
+#### Type Promotion
+If the output variable does not match the input variables of an expression, the inputs gets promoted before calculation, in the case below, d is promoted
+```c
+double x = 15.0;
+int d = 4;
+double r = x / d;
+```
+#### Math
+```c
+#include <math.h>
+double x = 4.0;
+sqrt(x), pow(x, 3), sin(x), asin(x), exp(x), log(x), log10(x), M_PI
+```
+#### Char
+${}2^8=256{}$ possible ASCII representations, and they come in order
+`wchar_t` is used for other languages
+all `char` must be declared with `''` instead of `""`
+###### Visualization
+![[ASCII Character Codes.png]]
+
+#### Constants
+`char * const NAME = "John"`
+#### Identifiers
+Can be mixture of letters, digits and underscores
+Cannot start with digit
+Cannot be reserved keyword
