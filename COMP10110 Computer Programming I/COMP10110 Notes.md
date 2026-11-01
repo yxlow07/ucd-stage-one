@@ -1,4 +1,4 @@
-![[ASCII Character Codes.png]]![[ASCII Character Codes.png]]Module Coordinator: Michael O'Mahony
+Module Coordinator: Michael O'Mahony
 ### Assessments
 - Weekly practicals: 10%
 - Exam (MCQ): 30% Closed book (4th November 2026)
