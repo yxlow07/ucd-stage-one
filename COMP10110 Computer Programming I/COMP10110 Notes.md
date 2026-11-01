@@ -172,5 +172,9 @@ else predicate;
 Care must be taken for **floating point operations**: `0.3-0.1 != 0.3-(0.3-0.1-0.1)`, use an `eps` to check, usually `1e-10` 
 In `C`, any `0` evaluates to `false` and `non-zero value` evaluates to `true`
 #### Loops
+```c
+while (cond) {} // 
+
+```
 ### Common Stupid Mistakes in Exam
 1. Adding semicolon after if statement `if (mark >= pass);` that means everything in the body will be executed
