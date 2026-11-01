@@ -13,10 +13,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "COMP10110 Computer Programming I/Lectures/W4 L6 For loops, while loops.pdf"
+                "file": "COMP10110 Computer Programming I/Lectures/W4 L7 Nested loops, assignment shorthands, loop design, post_pre_increment.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W4 L6 For loops, while loops"
+              "title": "W4 L7 Nested loops, assignment shorthands, loop design, post_pre_increment"
             }
           },
           {
@@ -158,7 +158,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "COMP10110 Computer Programming I/Lectures/W4 L6 For loops, while loops.pdf",
+                "file": "COMP10110 Computer Programming I/COMP10110 Notes.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -250,10 +250,11 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "3e2028af4cef3082",
+  "active": "c4faffebd2e08e4b",
   "lastOpenFiles": [
-    "COMP10110 Computer Programming I/COMP10110 Notes.md",
+    "COMP10110 Computer Programming I/Lectures/W4 L7 Nested loops, assignment shorthands, loop design, post_pre_increment.pdf",
     "COMP10110 Computer Programming I/Lectures/W4 L6 For loops, while loops.pdf",
+    "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10110 Computer Programming I/Lectures/W3 L5 Conditions, floats, operations.pdf",
     "COMP10330 Critical Thinking/img/desktop.ini",
     "MATH10200 Matrix Algebra/Lectures/desktop.ini",

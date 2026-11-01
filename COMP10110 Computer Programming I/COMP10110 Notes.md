@@ -175,6 +175,8 @@ In `C`, any `0` evaluates to `false` and `non-zero value` evaluates to `true`
 ```c
 while (cond) {} // Unbounded loop (undetermined num of iter)
 for (init; cond; upd) {}
+do {} while(cond) // Executes at least 1 times
 ```
+
 ### Common Stupid Mistakes in Exam
 1. Adding semicolon after if statement `if (mark >= pass);` that means everything in the body will be executed
