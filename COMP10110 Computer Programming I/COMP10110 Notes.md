@@ -161,3 +161,8 @@ either created using `const` keyword or using `define` pre-processing directive
 Can be mixture of letters, digits and underscores
 Cannot start with digit
 Cannot be reserved keyword
+#### Conditionals
+
+
+### Common Stupid Mistakes in Exam
+1. Adding semicolon after if statement `if (mark >= pass);` that means everything in the body will be executed
