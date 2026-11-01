@@ -162,7 +162,12 @@ Can be mixture of letters, digits and underscores
 Cannot start with digit
 Cannot be reserved keyword
 #### Conditionals
-
-
+Evaluated sequentially, will only evaluate next one if first one equates to `true` in compound statement
+```c
+if (condition) predicate;
+else if (condition) predicate;
+else predicate;
+```
+Care must be taken for **floating point operations**: `0.3-0.1 != 0.3-(0.3-0.1-0.1)`, use an `eps` to check, usually `1e-10` 
 ### Common Stupid Mistakes in Exam
 1. Adding semicolon after if statement `if (mark >= pass);` that means everything in the body will be executed
