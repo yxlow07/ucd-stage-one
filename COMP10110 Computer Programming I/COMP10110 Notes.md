@@ -162,7 +162,7 @@ Can be mixture of letters, digits and underscores
 Cannot start with digit
 Cannot be reserved keyword
 #### Conditionals
-Evaluated sequentially, will only evaluate next one if first one equates to `true` in compound statement
+Evaluated sequentially, will only evaluate if cannot determine the outcome (`lazy evaluation` or `short-circuiting`)
 ```c
 if (condition) predicate;
 else if (condition) predicate;
