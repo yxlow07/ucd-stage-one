@@ -177,6 +177,11 @@ while (cond) {} // Unbounded loop (undetermined num of iter)
 for (init; cond; upd) {}
 do {} while(cond) // Executes at least 1 times
 ```
-
+post increment and pre increment are different too*
+```c
+int y, stars = 2;
+y = stars++; // y = 2, stars = 3
+y = ++stars; // y = 4, stars = 4
+```
 ### Common Stupid Mistakes in Exam
 1. Adding semicolon after if statement `if (mark >= pass);` that means everything in the body will be executed
