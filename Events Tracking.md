@@ -18,6 +18,9 @@ const events = [
 # Engineering Society (EngSoc)
 
 # Film & Video Society (FilSoc)
+Tuesday 3rd: ‘Eternal Sunshine of the Spotless Mind’, 5pm, UCD Cinema
+Wednesday 4th: Kino Cafe, 12pm-1:30pm, Harmony Studio, Student Centre 
+Thursday 5th: ‘Little Fish’, 5pm, UCD Cinema
 
 # Games Society (GamSoc)
 
@@ -33,7 +36,30 @@ const events = [
 
 # Global Events (UCDGlob)
 # BSc Comp Sci (BCS)
-School of Computer Science - GAME NIGHT - 2026
-Computer Science Stage 1 Class Reps and the Stage 1 Coordinator are hosting
-GAME NIGHT. All students in Stages 1, 2 and 3 are invited!
-Tuesday, 10th November from 5 to 8.30 pm!
+​Dear Students,
+
+  
+
+As you prepare for your first exams and assessment period in UCD, I would like to invite you to a **Pre-Exam Information Session.**  
+This session is designed to help you feel more confident and prepared as you approach your exams.
+
+  
+Whether you have questions about your exams or would simply like to learn more about the resources available to support you, this session will provide a useful opportunity to gain guidance and reassurance.
+
+  
+We encourage all Stage 1 students to attend and take advantage of this opportunity to prepare for the assessment period with greater confidence.  
+  
+**Date: Tuesday, 10th November 2026  
+Time: 11:00 am – 12:00 pm  
+Location:C006 HEA in the  Health Sciences Centre**  
+
+I​ look forward to seeing you there and supporting you as you navigate your first assessment period.
+
+Best wishes,
+
+  
+
+Dr. Claudette Pretorious
+
+Deputy Computer Science BSc Programme Director
+
