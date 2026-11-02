@@ -192,11 +192,23 @@ for (int i = 0; i < n/2; i++) tmp = a[i], a[i] = a[n-i-1], a[n-i-1] = tmp;
 // Declaration of an array
 int size = 5;
 int x[size];
-x = {1, 2, 3, 4} // [1,2,3,4,0]
-x = {0} // {0,0,0,0,0}
+x = {1, 2, 3, 4}; // [1,2,3,4,0]
+x = {0}; // {0,0,0,0,0}
+
+// You can leave out the size declaration too
+int y = {1, 2, 3};
 ```
 If initializer is less than the array size, the rest of the elements are initialized as `0`
+In `C90`, arrays must be specified with a `const int` at the top of the file
+#### Sequence Processing and Iteration
+3 basic tasks to do to sequences
+1. Reduction: Process the entire array to produce a value, ex. 
 ### Common Stupid Mistakes in Exam
 1. Adding semicolon after if statement `if (mark >= pass);` that means everything in the body will be executed
 2. Lazy evaluation in for loop conditions `for (i = 0; a[i] != -1 && i < N; ...)`
-3. 
+3. Initializer doesn't work after array is declared. Ex. 
+```c
+int x[5];
+x = {1, 2, 3, 4, 5}; // Throw an error
+```
+4. Out of bounds error in array accessing
