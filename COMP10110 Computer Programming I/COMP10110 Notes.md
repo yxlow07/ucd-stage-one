@@ -215,3 +215,8 @@ x = {1, 2, 3, 4, 5}; // Throw an error
 ```
 4. Out of bounds error in array accessing
 5. Edge cases
+	1. The size of the array is 0
+	2. Inability to guarantee `a[0]` to fulfill filter conditions (e.g. `a[i] % 3 == 0`)
+	3. Lazy evaluation of conditions, when variables are not initialized, `bool = false`
+	4. Undefined behaviour: Values are accessed before they are initialized
+	5. Value is not in array at all
