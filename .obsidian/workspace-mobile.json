@@ -13,10 +13,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "MATH10200 Matrix Algebra/Lectures/W7 Inverse, Adjoint, Minors, Cofactors and Determinants.pdf"
+                "file": "MATH10200 Matrix Algebra/Lectures/W8 Determinants, Triangular Matrix and Summary of Determinants.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W7 Inverse, Adjoint, Minors, Cofactors and Determinants"
+              "title": "W8 Determinants, Triangular Matrix and Summary of Determinants"
             }
           }
         ]
@@ -183,21 +183,24 @@
   },
   "active": "0629aee3208c1103",
   "lastOpenFiles": [
-    "MATH10200 Matrix Algebra/Lectures/W6 Inverse and Determinants.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 13.pdf",
+    "COMP10040 Computer Architecture/Lectures/Optimized Slides/W1 Evolution_of_Computing_Part_2_Study_Edition.pptx",
+    "COMP10040 Computer Architecture/Lectures/Optimized Slides/W1 Evolution_of_Computing_Part_1_Study_Edition.pptx",
+    "COMP10040 Computer Architecture/Lectures/Original Slides/06_6800_Example_Programs.pptx",
+    "COMP10040 Computer Architecture/Lectures/Original Slides/05_Boolean_Algebra_Logic_Gates.ppt",
+    "COMP10040 Computer Architecture/Lectures/Optimized Slides/W7_6800_Example_Programs.pptx",
+    "COMP10040 Computer Architecture/Lectures/Optimized Slides/W6_Boolean_Algebra_Logic_Gates.pptx",
+    "COMP10040 Computer Architecture/Lectures/Optimized Slides/W5_Data Representation_Negative Numbers.pptx",
+    "COMP10330 Critical Thinking/Practicals/Practical 7.docx",
+    "COMP10300 Functional Programming/Practice/practical8.scm",
+    "COMP10110 Computer Programming I/img/Pasted image 20261029151606.png",
+    "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 15.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 15 Solution.md",
+    "COMP10040 Computer Architecture/Lectures/W7_6800_Example_Programs.pdf",
+    "COMP10070 Formal Foundations/Definitions.md",
     "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 13 Solution.md",
-    "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 12.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 12 Solution.md",
-    "COMP10110 Computer Programming I/Practical/Practical 5/main.c",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md",
-    "COMP10070 Formal Foundations/Lectures/W3 L5 Propositional Logic and Truth Tables.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5.pdf",
-    "COMP10070 Formal Foundations/Lectures/W3 L6 Transformational Proofs.pdf",
-    "COMP10040 Computer Architecture/W1 Introduction The Evolution of Computing Part 1.pptx",
-    "COMP10040 Computer Architecture/W2 Introduction The Evolution of Computing Part 2.pptx",
-    "COMP10040 Computer Architecture/W1 Introduction The Evolution of Computing Part 1.ppt",
-    "COMP10040 Computer Architecture/W2 Climate Crisis.pptx",
     "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
     "MATH10200 Matrix Algebra/Notes.md",
     "Untitled.canvas"
