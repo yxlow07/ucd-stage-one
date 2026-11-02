@@ -32,3 +32,8 @@ const events = [
 # Food Society (FooSoc)
 
 # Global Events (UCDGlob)
+# BSc Comp Sci (BCS)
+School of Computer Science - GAME NIGHT - 2026
+Computer Science Stage 1 Class Reps and the Stage 1 Coordinator are hosting
+GAME NIGHT. All students in Stages 1, 2 and 3 are invited!
+Tuesday, 10th November from 5 to 8.30 pm!
