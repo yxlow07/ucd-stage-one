@@ -202,7 +202,9 @@ If initializer is less than the array size, the rest of the elements are initial
 In `C90`, arrays must be specified with a `const int` at the top of the file
 #### Sequence Processing and Iteration
 3 basic tasks to do to sequences
-1. Reduction: Process the entire array to produce a value, ex. 
+1. Reduction: Process the entire array to produce a value, ex. Find `avg`, `max`, `min`
+2. Mapping: Apply mapping to every element, ex. Apply `pow(a,2)`, `sqrt`
+3. Filtering: Remove elements not fulfilling a condition, ex. Find `even`
 ### Common Stupid Mistakes in Exam
 1. Adding semicolon after if statement `if (mark >= pass);` that means everything in the body will be executed
 2. Lazy evaluation in for loop conditions `for (i = 0; a[i] != -1 && i < N; ...)`
