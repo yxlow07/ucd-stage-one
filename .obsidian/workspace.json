@@ -32,8 +32,19 @@
               "icon": "lucide-file",
               "title": "Definitions"
             }
+          },
+          {
+            "id": "aee746f32c35b976",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       },
       {
         "id": "4b158dfd896c6e12",
@@ -250,11 +261,11 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "c4faffebd2e08e4b",
+  "active": "aee746f32c35b976",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10110 Computer Programming I/Lectures/W4 L7 Nested loops, assignment shorthands, loop design, post_pre_increment.pdf",
     "COMP10110 Computer Programming I/Lectures/W4 L6 For loops, while loops.pdf",
-    "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10110 Computer Programming I/Lectures/W3 L5 Conditions, floats, operations.pdf",
     "COMP10330 Critical Thinking/img/desktop.ini",
     "MATH10200 Matrix Algebra/Lectures/desktop.ini",
@@ -265,7 +276,6 @@
     "COMP10300 Functional Programming/Practice/practical8.scm",
     "COMP10110 Computer Programming I/Lectures/W2 L4 Math, Scanf, Constants and Naming Conventions.pdf",
     "COMP10040 Computer Architecture/Exams/desktop.ini",
-    "COMP10110 Computer Programming I/Practical/Practical 5/desktop.ini",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10110 Computer Programming I/img/Pasted image 20261029151606.png",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 14 Solution.md",
