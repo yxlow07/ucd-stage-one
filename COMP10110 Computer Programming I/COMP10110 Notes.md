@@ -190,9 +190,12 @@ for (int i = 0; i < n/2; i++) tmp = a[i], a[i] = a[n-i-1], a[n-i-1] = tmp;
 #### Arrays
 ```c
 // Declaration of an array
-double x[size];
+int size = 5;
+int x[size];
+x = {1, 2, 3, 4} // [1,2,3,4,0]
+x = {0} // {0,0,0,0,0}
 ```
-If initializer is less than 
+If initializer is less than the array size, the rest of the elements are initialized as `0`
 ### Common Stupid Mistakes in Exam
 1. Adding semicolon after if statement `if (mark >= pass);` that means everything in the body will be executed
 2. Lazy evaluation in for loop conditions `for (i = 0; a[i] != -1 && i < N; ...)`
