@@ -183,6 +183,16 @@ int y, stars = 2;
 y = stars++; // y = 2, stars = 3
 y = ++stars; // y = 4, stars = 4
 ```
+#### In-place reversal of array
+```c
+for (int i = 0; i < n/2; i++) tmp = a[i], a[i] = a[n-i-1], a[n-i-1] = tmp;
+```
+#### Arrays
+```c
+// Declaration of an array
+double x[size];
+```
+If initializer is less than 
 ### Common Stupid Mistakes in Exam
 1. Adding semicolon after if statement `if (mark >= pass);` that means everything in the body will be executed
 2. Lazy evaluation in for loop conditions `for (i = 0; a[i] != -1 && i < N; ...)`
