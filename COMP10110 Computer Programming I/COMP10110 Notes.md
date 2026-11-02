@@ -220,3 +220,4 @@ x = {1, 2, 3, 4, 5}; // Throw an error
 	3. Lazy evaluation of conditions, when variables are not initialized, `bool = false`
 	4. Undefined behaviour: Values are accessed before they are initialized
 	5. Value is not in array at all
+	6. Exceeding bounds of the array (negative numbers or > size)
