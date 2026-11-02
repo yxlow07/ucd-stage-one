@@ -214,3 +214,4 @@ int x[5];
 x = {1, 2, 3, 4, 5}; // Throw an error
 ```
 4. Out of bounds error in array accessing
+5. Edge cases
