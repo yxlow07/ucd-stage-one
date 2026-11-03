@@ -1,3 +1,4 @@
+#### Converting string to integer
 ```c
 #include <stdio.h>
 #include <math.h>
@@ -20,3 +21,4 @@ int main()
     return 0;
 }
 ```
+#### Lexicographically Ordering 2 Strings
