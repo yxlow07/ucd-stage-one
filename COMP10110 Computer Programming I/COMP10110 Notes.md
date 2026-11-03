@@ -276,6 +276,7 @@ Functions
 ```c
 #include <string.h>
 
+int len = strlen(str);
 ```
 
 Practice problem:
