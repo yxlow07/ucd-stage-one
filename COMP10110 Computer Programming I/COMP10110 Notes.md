@@ -279,8 +279,11 @@ char str1[MAX_LEN] = "hello", str2[MAX_LEN] = "world!"
 int len = strlen(str1);
 strcpy(str1, str2); // Copies str2 -> str1 **Ensure size 1 >= size 2
 strncpy(str1, str2, n); // Copies first n char of str2 into str1
+strcat(str1, str2); // Concatenates str2 into str1 from \0 
+strncat(str1, str2); // Concatenates the first n char of str2 into str1
 
 ```
+**Cross border writing can occur in strings, if 2 vars are allocated contiguous memory
 
 Practice problem:
 1. Convert all alphabetic characters in a string to uppercase or lowercase. 
