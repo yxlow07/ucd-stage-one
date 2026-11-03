@@ -272,6 +272,15 @@ do {
 char msg[20]; msg[] = "hello"; 
 ```
 
+Practice problem:
+1. Convert all alphabetic characters in a string to uppercase or lowercase. 
+2. Remove all characters of a particular type from a string – e.g. remove all whitespace (' ', '\t', '\n') characters. 
+3. Count the number of occurrences of a particular character in a string – e.g. how many times does the character 'a' occur? 
+4. Count the number of occurrences of each alphabetic character in a string. 
+5. Count the number of occurrences of each digit (i.e. '0', '1', ..., '9') in a string. 
+6. Concatenate two strings together. 
+7. Insert a string at a particular position in another string.
+
 ### Common Stupid Mistakes in Exam
 1. Adding semicolon after if statement `if (mark >= pass);` that means everything in the body will be executed
 2. Lazy evaluation in for loop conditions `for (i = 0; a[i] != -1 && i < N; ...)`
