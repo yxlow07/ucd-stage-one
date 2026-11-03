@@ -281,7 +281,8 @@ strcpy(str1, str2); // Copies str2 -> str1 **Ensure size 1 >= size 2
 strncpy(str1, str2, n); // Copies first n char of str2 into str1
 strcat(str1, str2); // Concatenates str2 into str1 from \0 
 strncat(str1, str2); // Concatenates the first n char of str2 into str1
-
+int cmp = strcmp(str1, str2); // Returns <0 if str1 is lexicographically less than str2, 0 if equal, >0 if not
+int cmp = strncmp(str1, str2, n); // Only compares first n characters
 ```
 **Cross border writing can occur in strings, if 2 vars are allocated contiguous memory
 
