@@ -206,7 +206,11 @@ In `C90`, arrays must be specified with a `const int` at the top of the file
 2. Mapping: Apply mapping to every element, ex. Apply `pow(a,2)`, `sqrt`
 3. Filtering: Remove elements not fulfilling a condition, ex. Find `even`
 #### Input and Output from Files
+`fscanf`
+- x
 
+`fprintf`
+- 
 ### Common Stupid Mistakes in Exam
 1. Adding semicolon after if statement `if (mark >= pass);` that means everything in the body will be executed
 2. Lazy evaluation in for loop conditions `for (i = 0; a[i] != -1 && i < N; ...)`
