@@ -272,6 +272,12 @@ do {
 char msg[20]; msg[] = "hello"; 
 ```
 
+Functions
+```c
+#include <string.h>
+
+```
+
 Practice problem:
 1. Convert all alphabetic characters in a string to uppercase or lowercase. 
 2. Remove all characters of a particular type from a string – e.g. remove all whitespace (' ', '\t', '\n') characters. 
