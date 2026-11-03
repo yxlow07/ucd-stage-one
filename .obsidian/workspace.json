@@ -14,10 +14,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "COMP10110 Computer Programming I/Lectures/W6 L11 Arrays adv, Conv stoi, lexicography, rw char_str, strings.pdf"
+                "file": "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W6 L11 Arrays adv, Conv stoi, lexicography, rw char_str, strings"
+              "title": "W7 L12 String library and asserts"
             }
           },
           {
@@ -95,8 +95,7 @@
               "title": "Example Programs"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -267,10 +266,12 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "19d7bcd21ac87259",
+  "active": "3e2028af4cef3082",
   "lastOpenFiles": [
-    "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10110 Computer Programming I/Lectures/W6 L11 Arrays adv, Conv stoi, lexicography, rw char_str, strings.pdf",
+    "COMP10110 Computer Programming I/COMP10110 Notes.md",
+    "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf",
+    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10110 Computer Programming I/Example Programs.md",
     "COMP10110 Computer Programming I/Lectures/W6 L10 File IO, Dowhile, Switch case.pdf",
     "COMP10110 Computer Programming I/img/desktop.ini",
@@ -284,8 +285,6 @@
     "COMP10040 Computer Architecture/Lectures/Optimized Slides/~$W7_6800_Example_Programs.pptx",
     "COMP10040 Computer Architecture/Lectures/Optimized Slides/ppt551A.tmp",
     "COMP10040 Computer Architecture/Lectures/Optimized Slides/W7_6800_Example_Programs.pptx",
-    "COMP10040 Computer Architecture/Lectures/Optimized Slides/06_6800_Example_Programs.pptx",
-    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 15 Solution.md",
     "COMP10110 Computer Programming I/img/Pasted image 20261029151606.png",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 14 Solution.md",

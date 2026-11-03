@@ -24,5 +24,47 @@ int main()
 ```
 #### Lexicographically Ordering 2 Strings
 ```c
+#include <stdio.h>
+#define MAX_LEN 100
 
+int main()
+{
+    char a[MAX_LEN], b[MAX_LEN];
+    scanf("%s %s", a, b);
+    
+    // Convert both strings to lowercase
+    int ptr = 0;
+    while (a[ptr] != '\0') {
+        if (a[ptr] <= 'Z' && a[ptr] >= 'A') {
+            a[ptr] += 'a' - 'A';
+        }
+        ptr++;
+    }
+    ptr = 0;
+    while (b[ptr] != '\0') {
+        if (b[ptr] <= 'Z' && b[ptr] >= 'A') {
+            b[ptr] += 'a' - 'A';
+        }
+        ptr++;
+    }
+    
+    ptr = 0;
+    char ch1 = a[ptr], ch2 = b[ptr];
+    
+    // Loop to find the first character that's not the same
+    while (ch1 != '\0' && ch2 != '\0' && ch1 == ch2) {
+        ptr++;
+        ch1 = a[ptr], ch2 = b[ptr];
+    }
+    
+    if (ch1 < ch2) {
+        printf("%s %s", a, b);
+    } else if (ch2 < ch1) {
+        printf("%s %s", b, a);
+    } else {
+        printf("%s == %s", a, b);
+    }
+    
+    return 0;
+}
 ```
