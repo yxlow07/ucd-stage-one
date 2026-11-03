@@ -187,10 +187,14 @@ $$
 \text{Now the matrix is consistent as }R_{1}, R_{2} \text{ represent same plane, so infinite solutions}
 \end{array}
 $$
-
 ## homogeneous solution (Assignment 5)***
 figure out -> general solutions etc.
 # W4 Matrix Algebra
+> Vector Space
+> Set of elements that can be added together and scaled
+
+$\mathbb{R}^2$ is defined as either a column matrix or a row matrix.
+$\mathbb{R}^n:=\set{(x_{1},x_{2},\dots,x_{n}):x_{i}\in\mathbb{R}}$ 
 
 # W5 Transpose and Graph Theory
 

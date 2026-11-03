@@ -11,6 +11,24 @@
             "id": "0629aee3208c1103",
             "type": "leaf",
             "state": {
+              "type": "pdf",
+              "state": {
+                "file": "MATH10200 Matrix Algebra/Lectures/W4 Matrix Algebra.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W4 Matrix Algebra"
+            }
+          }
+        ]
+      },
+      {
+        "id": "05df4aa82b8b46cb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "92050777f49212f8",
+            "type": "leaf",
+            "state": {
               "type": "markdown",
               "state": {
                 "file": "MATH10200 Matrix Algebra/MATH10200 Notes.md",
@@ -183,8 +201,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0629aee3208c1103",
+  "active": "92050777f49212f8",
   "lastOpenFiles": [
+    "MATH10200 Matrix Algebra/Lectures/W4 Matrix Algebra.pdf",
+    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "Events Tracking.md",
     "MATH10200 Matrix Algebra/Lectures/W8 Determinants, Triangular Matrix and Summary of Determinants.pdf",
     "COMP10040 Computer Architecture/Lectures/Optimized Slides/W1 Evolution_of_Computing_Part_2_Study_Edition.pptx",
@@ -195,7 +215,6 @@
     "COMP10040 Computer Architecture/Lectures/Optimized Slides/W6_Boolean_Algebra_Logic_Gates.pptx",
     "COMP10040 Computer Architecture/Lectures/Optimized Slides/W5_Data Representation_Negative Numbers.pptx",
     "COMP10330 Critical Thinking/Practicals/Practical 7.docx",
-    "COMP10300 Functional Programming/Practice/practical8.scm",
     "COMP10110 Computer Programming I/img/Pasted image 20261029151606.png",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 15 Solution.md",
     "COMP10070 Formal Foundations/Definitions.md",
