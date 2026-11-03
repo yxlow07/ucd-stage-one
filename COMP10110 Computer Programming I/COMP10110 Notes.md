@@ -275,8 +275,9 @@ char msg[20]; msg[] = "hello";
 Functions
 ```c
 #include <string.h>
-
+char str1[MAX_LEN] = "hello", str2[MAX_LEN] = "world!"
 int len = strlen(str);
+strcpy(str1, str2); // Copies str2 -> str1
 ```
 
 Practice problem:
