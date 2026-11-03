@@ -251,6 +251,27 @@ switch (ch) {
 }
 ```
 Note: Execution will continue on to the default if `break` is not introduced
+#### Strings
+`char v1[5] = {'a', 'e', 'i', 'o', 'u'};`
+`char v2[6] = {'a', 'e', 'i', 'o', 'u', '\0'};`
+In the above case, `v1` is an `array` while `v2` is a `string` because it is terminated with **null character** `\0`
+
+Initialization:
+```c
+char str[] = "Hello World!"; // Most common
+char str2[20] = "Hello World!"; // The rest are filled with \0
+char str3[4] = {'H', 'i', '!', '\0'} // Valid!
+char str4[10]; scanf("%9s", str4); // Read from console
+char str5[10], ch; int len = 0;
+do {
+	ch = getchar();
+	str5[len++] = ch;
+} while (!(ch == ' ' || ch == '\t' || ch == '\n') && len < 10-1)
+
+// Invalid!
+char msg[20]; msg[] = "hello"; 
+```
+
 ### Common Stupid Mistakes in Exam
 1. Adding semicolon after if statement `if (mark >= pass);` that means everything in the body will be executed
 2. Lazy evaluation in for loop conditions `for (i = 0; a[i] != -1 && i < N; ...)`
@@ -268,3 +289,7 @@ x = {1, 2, 3, 4, 5}; // Throw an error
 	5. Value is not in array at all
 	6. Exceeding bounds of the array (negative numbers or > size)
 6. Not having `break` after switch statement cases
+7. Array of char which are not `null-terminated` used as strings
+8. `""` and `''` different, `""` (empty string) makes sense while `''` does not
+9. `scanf("%s", msg)` is perfectly valid since we are passing an `array` instead of `variable`
+10. 

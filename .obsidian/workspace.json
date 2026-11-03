@@ -6,6 +6,7 @@
       {
         "id": "8381bd149a59fc0a",
         "type": "tabs",
+        "dimension": 52.824519230769226,
         "children": [
           {
             "id": "3e2028af4cef3082",
@@ -38,6 +39,7 @@
       {
         "id": "4b158dfd896c6e12",
         "type": "tabs",
+        "dimension": 47.175480769230774,
         "children": [
           {
             "id": "c4faffebd2e08e4b",
@@ -250,8 +252,9 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "3e2028af4cef3082",
+  "active": "c4faffebd2e08e4b",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/Lectures/W6 L11 Arrays adv, Conv stoi, lexicography, rw char_str, strings.pdf",
     "COMP10110 Computer Programming I/Lectures/W6 L10 File IO, Dowhile, Switch case.pdf",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10110 Computer Programming I/img/desktop.ini",
