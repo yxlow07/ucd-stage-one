@@ -11,14 +11,12 @@ int main()
     while (ch != '\0') {
         int digit = ch - '0';
         if (ch == '.') decimal = 1;
-        else if (digit <= 9 && digit >= 0) {
-            if (decimal > 0) decimal++;
-	        val = 10 * val + digit;
-        }
+        if (decimal > 0) decimal++;
+        if (digit <= 9 && digit >= 0) val = 10 * val + digit;
         ch = num[++idx];
     }
     if (num[0] == '-') val *= -1;
-    printf("%lf", val /= pow(10, decimal-1));
+    printf("%lf", val /= pow(10, decimal-2));
     return 0;
 }
 ```
