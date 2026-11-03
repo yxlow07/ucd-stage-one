@@ -11,12 +11,14 @@
             "id": "0629aee3208c1103",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "MATH10200 Matrix Algebra/Lectures/W8 Determinants, Triangular Matrix and Summary of Determinants.pdf"
+                "file": "MATH10200 Matrix Algebra/MATH10200 Notes.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "W8 Determinants, Triangular Matrix and Summary of Determinants"
+              "icon": "lucide-file",
+              "title": "MATH10200 Notes"
             }
           }
         ]
@@ -183,6 +185,8 @@
   },
   "active": "0629aee3208c1103",
   "lastOpenFiles": [
+    "Events Tracking.md",
+    "MATH10200 Matrix Algebra/Lectures/W8 Determinants, Triangular Matrix and Summary of Determinants.pdf",
     "COMP10040 Computer Architecture/Lectures/Optimized Slides/W1 Evolution_of_Computing_Part_2_Study_Edition.pptx",
     "COMP10040 Computer Architecture/Lectures/Optimized Slides/W1 Evolution_of_Computing_Part_1_Study_Edition.pptx",
     "COMP10040 Computer Architecture/Lectures/Original Slides/06_6800_Example_Programs.pptx",
@@ -193,9 +197,7 @@
     "COMP10330 Critical Thinking/Practicals/Practical 7.docx",
     "COMP10300 Functional Programming/Practice/practical8.scm",
     "COMP10110 Computer Programming I/img/Pasted image 20261029151606.png",
-    "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 15.pdf",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 15 Solution.md",
-    "COMP10040 Computer Architecture/Lectures/W7_6800_Example_Programs.pdf",
     "COMP10070 Formal Foundations/Definitions.md",
     "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 13 Solution.md",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
