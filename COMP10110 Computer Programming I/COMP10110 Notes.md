@@ -175,7 +175,7 @@ In `C`, any `0` evaluates to `false` and `non-zero value` evaluates to `true`
 ```c
 while (cond) {} // Unbounded loop (undetermined num of iter)
 for (init; cond; upd) {}
-do {} while(cond) // Executes at least 1 times
+do {} while(cond); // Executes at least 1 times
 ```
 post increment and pre increment are different too*
 ```c
@@ -206,11 +206,51 @@ In `C90`, arrays must be specified with a `const int` at the top of the file
 2. Mapping: Apply mapping to every element, ex. Apply `pow(a,2)`, `sqrt`
 3. Filtering: Remove elements not fulfilling a condition, ex. Find `even`
 #### Input and Output from Files
-`fscanf`
-- x
-
-`fprintf`
-- 
+`fscanf`, `fprintf`
+- Expects inputs to be a *stream*
+- Steps to use:
+	1. Declare `FILE *` pointer
+	2. Open the file with `fopen` and choose the mode
+	3. Use `fscanf` or `fprintf` to read/write
+	4. Close the file with `fclose`
+- Example:
+```c
+	#include <stdio.h>
+	int main(void) {
+		int x; double y;
+		FILE *fp = fopen("input.txt", "w"); // Modes: r, w, a
+		// If file is not found, or cannot open, will be NULL
+		if (fp == NULL) return -1;
+		// Read from file
+		// Check if read 2 value success until EOF (-1)
+		while (fscanf(fp, "%d %.2lf", &x, &y) == 2) {
+			printf("%d %.2lf\n", x, y);
+		}
+		// Write to file
+		for (int i = 0; i < x; i++) {
+			fprintf(fp, "%d\n", i+1);
+		}
+		// 
+		fclose(fp);
+		return 0;
+	}
+```
+#### Switch
+```c
+char ch;
+switch (ch) {
+	case 'a':
+	case 'e':
+	case 'i':
+	case 'o':
+	case 'u':
+		printf("Lowercase vowel");
+		break;
+	default:
+		printf("Normal char");
+}
+```
+Note: Execution will continue on to the default if `break` is not introduced
 ### Common Stupid Mistakes in Exam
 1. Adding semicolon after if statement `if (mark >= pass);` that means everything in the body will be executed
 2. Lazy evaluation in for loop conditions `for (i = 0; a[i] != -1 && i < N; ...)`
@@ -227,3 +267,4 @@ x = {1, 2, 3, 4, 5}; // Throw an error
 	4. Undefined behaviour: Values are accessed before they are initialized
 	5. Value is not in array at all
 	6. Exceeding bounds of the array (negative numbers or > size)
+6. Not having `break` after switch statement cases
