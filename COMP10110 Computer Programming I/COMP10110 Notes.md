@@ -215,25 +215,25 @@ In `C90`, arrays must be specified with a `const int` at the top of the file
 	4. Close the file with `fclose`
 - Example:
 ```c
-	#include <stdio.h>
-	int main(void) {
-		int x; double y;
-		FILE *fp = fopen("input.txt", "w"); // Modes: r, w, a
-		// If file is not found, or cannot open, will be NULL
-		if (fp == NULL) return -1;
-		// Read from file
-		// Check if read 2 value success until EOF (-1)
-		while (fscanf(fp, "%d %.2lf", &x, &y) == 2) {
-			printf("%d %.2lf\n", x, y);
-		}
-		// Write to file
-		for (int i = 0; i < x; i++) {
-			fprintf(fp, "%d\n", i+1);
-		}
-		// 
-		fclose(fp);
-		return 0;
+#include <stdio.h>
+int main(void) {
+	int x; double y;
+	FILE *fp = fopen("input.txt", "w"); // Modes: r, w, a
+	// If file is not found, or cannot open, will be NULL
+	if (fp == NULL) return -1;
+	// Read from file
+	// Check if read 2 value success until EOF (-1)
+	while (fscanf(fp, "%d %.2lf", &x, &y) == 2) {
+		printf("%d %.2lf\n", x, y);
 	}
+	// Write to file
+	for (int i = 0; i < x; i++) {
+		fprintf(fp, "%d\n", i+1);
+	}
+	// 
+	fclose(fp);
+	return 0;
+}
 ```
 #### Switch
 ```c
@@ -315,4 +315,5 @@ x = {1, 2, 3, 4, 5}; // Throw an error
 7. Array of char which are not `null-terminated` used as strings
 8. `""` and `''` different, `""` (empty string) makes sense while `''` does not
 9. `scanf("%s", msg)` is perfectly valid since we are passing an `array` instead of `variable`
-10. 
+10. Destination strings of mutable methods must have sizes greater than needed, to ensure no overflow errors, look at [[COMP10110 Notes#Strings]]
+11. `str1 == str2` will always be false, use `strcmp == 0`
