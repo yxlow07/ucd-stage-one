@@ -276,8 +276,10 @@ Functions
 ```c
 #include <string.h>
 char str1[MAX_LEN] = "hello", str2[MAX_LEN] = "world!"
-int len = strlen(str);
-strcpy(str1, str2); // Copies str2 -> str1
+int len = strlen(str1);
+strcpy(str1, str2); // Copies str2 -> str1 **Ensure size 1 >= size 2
+strncpy(str1, str2, n); // Copies first n char of str2 into str1
+
 ```
 
 Practice problem:
