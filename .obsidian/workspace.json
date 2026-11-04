@@ -45,6 +45,18 @@
               "icon": "lucide-file-text",
               "title": "W9 Tutorial 16"
             }
+          },
+          {
+            "id": "9a2370d05424d76d",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W7 L10 Predicate Logic"
+            }
           }
         ],
         "currentTab": 2
@@ -296,8 +308,9 @@
   },
   "active": "fd9f2e325d00f095",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 16 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 16.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 16 Solution.md",
+    "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf",
     "COMP10110 Computer Programming I/Lectures/W6 L11 Arrays adv, Conv stoi, lexicography, rw char_str, strings.pdf",
@@ -313,7 +326,6 @@
     "Events Tracking.md",
     "COMP10040 Computer Architecture/Lectures/W7_6800_Example_Programs.pdf",
     "COMP10040 Computer Architecture/Lectures/Optimized Slides/~$W7_6800_Example_Programs.pptx",
-    "COMP10040 Computer Architecture/Lectures/Optimized Slides/ppt551A.tmp",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 15 Solution.md",
     "COMP10110 Computer Programming I/img/Pasted image 20261029151606.png",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 14 Solution.md",
@@ -340,7 +352,6 @@
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261009094105.png",
     "COMP10070 Formal Foundations/Assessments/Assessment 1 Solution.md",
     "COMP10070 Formal Foundations/Assessments/img/Pasted image 20261008113449.png",
-    "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md",
-    "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md"
+    "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md"
   ]
 }
