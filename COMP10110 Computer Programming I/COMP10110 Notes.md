@@ -298,6 +298,7 @@ Practice problem:
 1. `fgets(var, max_char, fileptr)`
 	- Reads till the EOL, EOF, `max_char-1`
 	- Used for getting strings with whitespaces (`scanf` stops at a whitespace)
+	- Appends a `\n` at the end of the string
 2. `fputs()`: Writes a string to a file
 3. `fgetc()`: Reads a character from a file
 4. `fputc()`: Writes a character to a file
