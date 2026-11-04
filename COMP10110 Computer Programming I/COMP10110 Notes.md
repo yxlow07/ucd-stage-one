@@ -301,6 +301,9 @@ Practice problem:
 2. `fputs()`: Writes a string to a file
 3. `fgetc()`: Reads a character from a file
 4. `fputc()`: Writes a character to a file
+#### Assertions
+`#include <assert.h>`
+Usage: `assert(cond);` 
 ### Common Stupid Mistakes in Exam
 1. Adding semicolon after if statement `if (mark >= pass);` that means everything in the body will be executed
 2. Lazy evaluation in for loop conditions `for (i = 0; a[i] != -1 && i < N; ...)`

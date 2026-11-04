@@ -83,6 +83,10 @@ int main(void) {
 	
 	while (fgets(line, MAX_LEN, fin) != NULL) fputs(line, fout);
 	
+	// Alternative by character
+	char ch;
+	while (ch = fgetc(fin) != EOF) fputc(ch, fout);
+	
 	fclose(fin); fclose(fout);
 	return 0;
 }
