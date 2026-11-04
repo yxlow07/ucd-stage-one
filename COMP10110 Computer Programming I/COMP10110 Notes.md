@@ -307,7 +307,13 @@ Practice problem:
 Usage: `assert(cond);` 
 #### Type checking with `ctype.h`
 ```c
-int 
+int isalnum(char c) // 1 if c is a number or letter
+int isalpha(char c) // 1 if c is letter
+int isdigit(char c) // 1 if c is digit
+int islower(char c) // 1 if c is lowercase char
+int isupper(char c) // 1 if c is uppercase char
+int tolower(char c) // Returns lowercase c
+int toupper(char c) // Returns uppercase c
 ```
 ### Common Stupid Mistakes in Exam
 1. Adding semicolon after if statement `if (mark >= pass);` that means everything in the body will be executed

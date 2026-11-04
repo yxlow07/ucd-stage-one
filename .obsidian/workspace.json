@@ -9,18 +9,6 @@
         "dimension": 52.824519230769226,
         "children": [
           {
-            "id": "3e2028af4cef3082",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W7 L12 String library and asserts"
-            }
-          },
-          {
             "id": "4e1a7ef97c7a54cb",
             "type": "leaf",
             "state": {
@@ -74,7 +62,7 @@
               "type": "markdown",
               "state": {
                 "file": "COMP10110 Computer Programming I/COMP10110 Notes.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -88,7 +76,7 @@
               "type": "markdown",
               "state": {
                 "file": "COMP10110 Computer Programming I/Example Programs.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -122,7 +110,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -293,16 +281,16 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "19d7bcd21ac87259",
+  "active": "82c819e5925085c7",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
-    "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10110 Computer Programming I/Example Programs.md",
+    "COMP10110 Computer Programming I/COMP10110 Notes.md",
+    "COMP10070 Formal Foundations/COMP10070 Notes.md",
+    "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
     "COMP10110 Computer Programming I/Practical/Practical 2/desktop.ini",
     "MATH10200 Matrix Algebra/Assignments/desktop.ini",
     "MATH10200 Matrix Algebra/desktop.ini",
     "COMP10040 Computer Architecture/desktop.ini",
-    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf",
     "COMP10070 Formal Foundations/Definitions.md",
     "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 16.pdf",
