@@ -294,7 +294,10 @@ Practice problem:
 5. Count the number of occurrences of each digit (i.e. '0', '1', ..., '9') in a string. 
 6. Concatenate two strings together. 
 7. Insert a string at a particular position in another string.
-
+#### I/O functions for strings
+1. `fgets(var, max_char, fileptr)`
+	- Reads till the EOL, EOF, `max_char-1`
+	- Used for getting strings with 
 ### Common Stupid Mistakes in Exam
 1. Adding semicolon after if statement `if (mark >= pass);` that means everything in the body will be executed
 2. Lazy evaluation in for loop conditions `for (i = 0; a[i] != -1 && i < N; ...)`
