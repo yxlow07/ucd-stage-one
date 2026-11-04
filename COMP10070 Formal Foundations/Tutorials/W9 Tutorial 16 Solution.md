@@ -16,7 +16,7 @@ Proof:
 7. p .. Simplification
 8. p ∨ l .. Addition
 9. n .. Modus Ponens
-10. t ⇒ n .. Reductio ad absurdum
+10. t ⇒ n .. Deduction Theorem 
 
 #### What is ∀?
 ∀ Is the universal quantifier that means for all which is a symbol used to indicate whether a variable applies to all objects or to some objects.
@@ -36,7 +36,7 @@ There exists at least one tall adult.
 (e) ∀x • (child (x) ∧ clever (x)) ⇒ short(x) 
 All clever children are short.
 (f) ∃x • (child (x) ∧ clever (x)) ⇒ short(x) 
-There exists at least one clever child that is short
+There exists at least someone if they are a clever child then they are short
 (g) ∀x • adult(x) ∨ child (x) 
 Everyone is an adult or a child.
 (h) (∀x • adult(x)) ∨ (∃x • child (x))

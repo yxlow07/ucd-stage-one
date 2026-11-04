@@ -23,12 +23,14 @@
             "id": "48308927c8f5710c",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 16.pdf"
+                "file": "COMP10070 Formal Foundations/COMP10070 Notes.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "W9 Tutorial 16"
+              "icon": "lucide-file",
+              "title": "COMP10070 Notes"
             }
           },
           {
@@ -243,9 +245,11 @@
   },
   "active": "2499f0f5b77eec56",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 16.pdf",
-    "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
     "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 16 Solution.md",
+    "COMP10070 Formal Foundations/Logical Laws.jpg",
+    "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
     "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "MATH10200 Matrix Algebra/Lectures/W4 Matrix Algebra.pdf",
@@ -262,7 +266,6 @@
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 15 Solution.md",
     "COMP10070 Formal Foundations/Definitions.md",
     "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 13 Solution.md",
-    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 12 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md",
     "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
