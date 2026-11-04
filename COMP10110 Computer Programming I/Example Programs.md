@@ -68,3 +68,22 @@ int main()
     return 0;
 }
 ```
+
+#### Duplicating a file
+```c
+#include <stdio.h>
+#define MAX_LEN 100
+
+int main(void) {
+	char line[MAX_LEN];
+	FILE *fin = fopen("input.txt", "r");
+	FILE *fout = fopen("output.txt", "w");
+	
+	if (fin == NULL || fout == NULL) return -1;
+	
+	while (fgets(line, MAX_LEN, fin) != NULL) fputs(line, fout);
+	
+	fclose(fin); fclose(fout);
+	return 0;
+}
+```
