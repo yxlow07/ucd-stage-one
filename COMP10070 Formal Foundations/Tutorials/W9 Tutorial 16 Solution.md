@@ -28,13 +28,13 @@ Proof:
 (a) ∀x • adult(x) 
 Everyone is an adult.
 (b) ∃x • tall (x) 
-There exists at least one X that is tall
+There exists at least one person that is tall
 (c) ∀x • adult(x) ∧ tall (x) 
 Everyone is a tall adult.
 (d) ∃x • adult(x) ∧ tall (x)
 There exists at least one tall adult.
 (e) ∀x • (child (x) ∧ clever (x)) ⇒ short(x) 
-All clever children that is short.
+All clever children are short.
 (f) ∃x • (child (x) ∧ clever (x)) ⇒ short(x) 
 There exists at least one clever child that is short
 (g) ∀x • adult(x) ∨ child (x) 
