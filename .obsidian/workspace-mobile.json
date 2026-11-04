@@ -30,9 +30,21 @@
               "icon": "lucide-file-text",
               "title": "W9 Tutorial 16"
             }
+          },
+          {
+            "id": "f6c18c199df4b19f",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W7 L10 Predicate Logic"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       },
       {
         "id": "05df4aa82b8b46cb",
@@ -229,14 +241,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2499f0f5b77eec56",
+  "active": "f6c18c199df4b19f",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 16 Solution.md",
+    "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
     "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 16.pdf",
     "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "MATH10200 Matrix Algebra/Lectures/W4 Matrix Algebra.pdf",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
-    "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 16 Solution.md",
     "COMP10110 Computer Programming I/Example Programs.md",
     "MATH10200 Matrix Algebra/Lectures/W7 Inverse, Adjoint, Minors, Cofactors and Determinants.pdf",
     "MATH10200 Matrix Algebra/Lectures/W8 Determinants, Triangular Matrix and Summary of Determinants.pdf",
@@ -245,7 +258,6 @@
     "COMP10040 Computer Architecture/Lectures/Optimized Slides/W1 Evolution_of_Computing_Part_1_Study_Edition.pptx",
     "COMP10040 Computer Architecture/Lectures/Original Slides/06_6800_Example_Programs.pptx",
     "COMP10040 Computer Architecture/Lectures/Original Slides/05_Boolean_Algebra_Logic_Gates.ppt",
-    "COMP10040 Computer Architecture/Lectures/Optimized Slides/W7_6800_Example_Programs.pptx",
     "COMP10110 Computer Programming I/img/Pasted image 20261029151606.png",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 15 Solution.md",
     "COMP10070 Formal Foundations/Definitions.md",

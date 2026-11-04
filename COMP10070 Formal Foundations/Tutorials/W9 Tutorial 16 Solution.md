@@ -20,6 +20,7 @@ Proof:
 
 #### What is ∀?
 
+
 #### What is ∃?
 
 #### Write the following in colloquial English 
