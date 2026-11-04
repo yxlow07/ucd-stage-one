@@ -196,10 +196,12 @@ figure out -> general solutions etc.
 $\mathbb{R}^2$ is defined as either a column matrix or a row matrix.
 $\mathbb{R}^n:=\set{(x_{1},x_{2},\dots,x_{n}):x_{i}\in\mathbb{R}}$ 
 
-# W5 Transpose and Graph Theory
+Basic operations of a vector:
+- Addition
+- Scalar multiplication
 
-# W6 Inverse and Determinants
-
+Length / Modulus: $|(x,y)|:=\sqrt{ x^2 + y^2 }$ 
+Scalar product: $<x,y>:=x_{1}y_{1}+\dots+x_{n}y_{n}$ 
 # W7 Inverse, Adjoint, Minors, Cofactors and Det
 
 # W8 Dets, Triangular Matrix, Summary
