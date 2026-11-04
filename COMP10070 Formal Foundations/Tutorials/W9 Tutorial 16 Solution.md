@@ -19,16 +19,25 @@ Proof:
 10. t ⇒ n .. Reductio ad absurdum
 
 #### What is ∀?
-
+∀ Is the universal quantifier that means for all which is a symbol used to indicate whether a variable applies to all objects or to some objects.
 
 #### What is ∃?
+∃ Is an existential quantifier that means there exists.
 
 #### Write the following in colloquial English 
 (a) ∀x • adult(x) 
+Everyone is an adult.
 (b) ∃x • tall (x) 
+There exists at least one X that is tall
 (c) ∀x • adult(x) ∧ tall (x) 
-(d) ∃x • adult(x) ∧ tall (x) 
+Everyone is a tall adult.
+(d) ∃x • adult(x) ∧ tall (x)
+There exists at least one tall adult.
 (e) ∀x • (child (x) ∧ clever (x)) ⇒ short(x) 
+All clever children that is short.
 (f) ∃x • (child (x) ∧ clever (x)) ⇒ short(x) 
+There exists at least one clever child that is short
 (g) ∀x • adult(x) ∨ child (x) 
+Everyone is an adult or a child.
 (h) (∀x • adult(x)) ∨ (∃x • child (x))
+Everyone is an adult or there exists at least one child.
