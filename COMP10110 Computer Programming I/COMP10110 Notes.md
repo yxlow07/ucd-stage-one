@@ -341,3 +341,6 @@ x = {1, 2, 3, 4, 5}; // Throw an error
 13. Assignment operator returns its value, so `if (x = 0) -> false`
 14. Unary `!` and bitwise `~` is different, `!` just outputs `1` or `0`
 15. Lazy evaluation, right of `left && right` is not executed if `left == 0`
+16. By using width of printed variables, whitespace is added on the left.
+17. `#define` should not end with `;`
+18. `fopen(fp, 'w'` erases file content immediately
