@@ -337,3 +337,5 @@ x = {1, 2, 3, 4, 5}; // Throw an error
 9. `scanf("%s", msg)` is perfectly valid since we are passing an `array` instead of `variable`
 10. Destination strings of mutable methods must have sizes greater than needed, to ensure no overflow errors, look at [[COMP10110 Notes#Strings]]
 11. `str1 == str2` will always be false, use `strcmp == 0`
+12. `if (0 < x < 6)` compiles and reads from left to right
+13. Assignment operator returns its value, so `if (x = 0) -> false`

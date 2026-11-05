@@ -47,8 +47,21 @@
               "icon": "lucide-file",
               "title": "COMP10070 Notes"
             }
+          },
+          {
+            "id": "e3b62304814512ae",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "MATH10200 Matrix Algebra/Lectures/W8 Determinants, Triangular Matrix and Summary of Determinants.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W8 Determinants, Triangular Matrix and Summary of Determinants"
+            }
           }
-        ]
+        ],
+        "currentTab": 3
       },
       {
         "id": "4b158dfd896c6e12",
@@ -62,7 +75,7 @@
               "type": "markdown",
               "state": {
                 "file": "COMP10110 Computer Programming I/COMP10110 Notes.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
@@ -109,8 +122,7 @@
               "title": "W7 L10 Predicate Logic"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -281,11 +293,12 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "82c819e5925085c7",
+  "active": "c4faffebd2e08e4b",
   "lastOpenFiles": [
+    "MATH10200 Matrix Algebra/Lectures/W8 Determinants, Triangular Matrix and Summary of Determinants.pdf",
+    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10110 Computer Programming I/Example Programs.md",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
-    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
     "COMP10110 Computer Programming I/Practical/Practical 2/desktop.ini",
     "MATH10200 Matrix Algebra/Assignments/desktop.ini",
