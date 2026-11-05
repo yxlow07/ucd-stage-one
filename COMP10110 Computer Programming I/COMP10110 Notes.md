@@ -339,3 +339,5 @@ x = {1, 2, 3, 4, 5}; // Throw an error
 11. `str1 == str2` will always be false, use `strcmp == 0`
 12. `if (0 < x < 6)` compiles and reads from left to right
 13. Assignment operator returns its value, so `if (x = 0) -> false`
+14. Unary `!` and bitwise `~` is different, `!` just outputs `1` or `0`
+15. Lazy evaluation, right of `left && right` is not executed if `left == 0`
