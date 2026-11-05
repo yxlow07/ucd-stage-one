@@ -196,7 +196,7 @@ x = {1, 2, 3, 4}; // [1,2,3,4,0]
 x = {0}; // {0,0,0,0,0}
 
 // You can leave out the size declaration too
-int y = {1, 2, 3};
+int y[] = {1, 2, 3};
 ```
 If initializer is less than the array size, the rest of the elements are initialized as `0`
 In `C90`, arrays must be specified with a `const int` at the top of the file
