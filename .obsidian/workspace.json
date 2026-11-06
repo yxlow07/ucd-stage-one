@@ -4,61 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "4b158dfd896c6e12",
+        "id": "8872644b7fd6333c",
         "type": "tabs",
         "children": [
           {
-            "id": "c4faffebd2e08e4b",
+            "id": "26b043de207730d8",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "COMP10110 Computer Programming I/COMP10110 Notes.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "COMP10110 Notes"
-            }
-          },
-          {
-            "id": "19d7bcd21ac87259",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "COMP10110 Computer Programming I/Example Programs.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Example Programs"
-            }
-          },
-          {
-            "id": "82c819e5925085c7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "COMP10070 Formal Foundations/COMP10070 Notes.md",
+                "file": "Events Tracking.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "COMP10070 Notes"
-            }
-          },
-          {
-            "id": "9bfa2858c7859190",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W7 L10 Predicate Logic"
+              "title": "Events Tracking"
             }
           }
         ]
@@ -123,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 389.5,
-    "collapsed": true
+    "width": 389.5
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -232,14 +191,15 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "c4faffebd2e08e4b",
+  "active": "26b043de207730d8",
   "lastOpenFiles": [
+    "Societies/iGEM Application/desktop.ini",
+    "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
+    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10110 Computer Programming I/Example Programs.md",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10070 Formal Foundations/Definitions.md",
     "MATH10200 Matrix Algebra/Lectures/W8 Determinants, Triangular Matrix and Summary of Determinants.pdf",
-    "COMP10070 Formal Foundations/COMP10070 Notes.md",
-    "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
     "COMP10110 Computer Programming I/Practical/Practical 2/desktop.ini",
     "MATH10200 Matrix Algebra/Assignments/desktop.ini",
     "MATH10200 Matrix Algebra/desktop.ini",
