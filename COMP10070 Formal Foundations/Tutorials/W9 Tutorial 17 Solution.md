@@ -26,8 +26,12 @@ p: Your neighbours are pretending
 ∀x • ¬hard_working(x) ⇒ lazy(x)
 
 (e) The lazy students are exactly those who do not work hard. 
-∀x • student(x) ∧ lazy(x) ⇔ ¬
+∀x • student(x) ∧ lazy(x) ⇔ ¬hard_working(x)
 
 (f) Not being lazy is equivalent to being hard-working. 
+∀x • ¬lazy(x) ⇔ hard_working(x)
 
 (g) Although all students are hard-working, there are some who are lazy if they do not work hard.
+∀x • (student(x) ⇒ hard_working(x)) ∧ ∃y • student(y) ∧ (¬hard_working(y) ⇒ lazy(y))
+
+#### 

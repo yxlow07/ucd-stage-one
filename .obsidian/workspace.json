@@ -65,8 +65,7 @@
               "title": "W7 L10 Predicate Logic"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -237,12 +236,12 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "26b043de207730d8",
+  "active": "e359a78f85b5b1bc",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
-    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 17 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 17.pdf",
+    "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
+    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10110 Computer Programming I/Practical/Practical 5/desktop.ini",
     "COMP10070 Formal Foundations/Assessments/desktop.ini",
     "COMP10040 Computer Architecture/Practicals/desktop.ini",
