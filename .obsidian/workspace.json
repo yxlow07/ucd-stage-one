@@ -13,12 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Events Tracking.md",
+                "file": "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 17 Solution.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Events Tracking"
+              "title": "W9 Tutorial 17 Solution"
+            }
+          }
+        ]
+      },
+      {
+        "id": "347c738ef26dfac4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e359a78f85b5b1bc",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 17.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W9 Tutorial 17"
             }
           }
         ]
@@ -83,7 +101,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 389.5
+    "width": 389.5,
+    "collapsed": true
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -193,6 +212,9 @@
   },
   "active": "26b043de207730d8",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 17.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 17 Solution.md",
+    "Events Tracking.md",
     "Societies/iGEM Application/desktop.ini",
     "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
@@ -207,11 +229,8 @@
     "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf",
     "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 16.pdf",
     "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 16 Solution.md",
-    "COMP10040 Computer Architecture/img/desktop.ini",
-    "COMP10110 Computer Programming I/Lectures/W6 L11 Arrays adv, Conv stoi, lexicography, rw char_str, strings.pdf",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
-    "Events Tracking.md",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 15 Solution.md",
     "COMP10110 Computer Programming I/img/Pasted image 20261029151606.png",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 14 Solution.md",
@@ -237,7 +256,6 @@
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261009103258.png",
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261009094105.png",
     "COMP10070 Formal Foundations/Assessments/Assessment 1 Solution.md",
-    "COMP10070 Formal Foundations/Assessments/img/Pasted image 20261008113449.png",
-    "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md"
+    "COMP10070 Formal Foundations/Assessments/img/Pasted image 20261008113449.png"
   ]
 }
