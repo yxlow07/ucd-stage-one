@@ -10,3 +10,4 @@ p: Your neighbours are pretending
 4. ¬g .. Modes Tollens
 5. ¬g ∧ ¬s .. Conjunction Introduction
 6. ¬n .. Modes Ponens
+7. 
