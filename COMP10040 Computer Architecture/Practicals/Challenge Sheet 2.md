@@ -19,3 +19,5 @@ NEXT    INX
         BNE LOOP
 DONE    WAI
 ```
+
+2. 
