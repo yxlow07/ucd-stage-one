@@ -25,10 +25,14 @@
             "id": "ba091c5289256c15",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "COMP10040 Computer Architecture/Practicals/Challenge Sheet 2.md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Challenge Sheet 2"
             }
           }
         ],
@@ -138,7 +142,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 389.5
+    "width": 389.5,
+    "collapsed": true
   },
   "right": {
     "id": "8dd583ab131fb7b5",
