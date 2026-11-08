@@ -18,7 +18,6 @@
 
 EVENCOUNT   EQU $0049
             CLRB
-            CLRA
             CLR EVENCOUNT
             LDX #$0050
 
@@ -38,3 +37,4 @@ DONE        STAB 1,X
             ABA
             STAA 3,X
             WAI
+            
