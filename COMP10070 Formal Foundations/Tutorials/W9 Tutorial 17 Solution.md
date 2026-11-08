@@ -1,3 +1,4 @@
+**26115598 6 Nov 2026**
 #### Validity of argument
 g: Visit Giant's Causeway
 s: See one of the most impressive sights in Ireland
@@ -34,4 +35,6 @@ p: Your neighbours are pretending
 (g) Although all students are hard-working, there are some who are lazy if they do not work hard.
 ∀x • (student(x) ⇒ hard_working(x)) ∧ ∃y • student(y) ∧ (¬hard_working(y) ⇒ lazy(y))
 
-#### 
+#### Colloquial English
+a) All planets are round. Pluto is a planet. Therefore, Pluto is round.
+b) There exists some planets that are bright. All planets that are bright is small. Therefore, there exists some bright things are small. 
