@@ -20,4 +20,7 @@ NEXT    INX
 DONE    WAI
 ```
 
-2. 
+2. Write 6800 program to count odd or even numbers with 0 as the end of list
+```arm-asm
+
+```
