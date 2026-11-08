@@ -20,8 +20,19 @@
               "icon": "lucide-file",
               "title": "W9 Tutorial 17 Solution"
             }
+          },
+          {
+            "id": "ba091c5289256c15",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "347c738ef26dfac4",
@@ -127,8 +138,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 389.5,
-    "collapsed": true
+    "width": 389.5
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -236,10 +246,10 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "26b043de207730d8",
+  "active": "ba091c5289256c15",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 17.pdf",
     "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 17 Solution.md",
+    "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 17.pdf",
     "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10110 Computer Programming I/Practical/Practical 5/desktop.ini",
