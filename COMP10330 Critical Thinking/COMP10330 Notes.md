@@ -636,3 +636,70 @@ $$
   - **Better UX for all**: Solutions for situational/temporary constraints benefit everyone.
   - **Market & innovation**: Expands customer base and protects brand reputation.
   - **Ethical imperative**: Ensuring equitable access as a fundamental human right.
+
+# L13 Mental Health and Technology
+### Mental Health & Traditional Pathways
+- **Scale**: Over **1 billion people** living with MH difficulties (WHO, 2025)
+- **Examples** (HSE): Anxiety, depression, perinatal depression, psychosis, bipolar, stress, insomnia, eating disorders, panic attacks, PTSD, OCD
+- **Care Pathways**:
+  - **Public services**: Face-to-face therapy; long waiting times & clinician shortages
+  - **Private care**: Face-to-face therapy; high cost, fully booked, urban-concentrated
+  - **Student counselling**: Campus face-to-face therapy (e.g. UCD)
+  - **Charities & NGOs**: Helplines, support groups; funding instability & high demand
+    - *Jigsaw*: Youth support ($\le 25$) & parents (`jigsaw.ie`)
+    - *Pieta*: Suicide, self-harm, bereavement support (`pieta.ie`)
+    - *Samaritans*: 24/7 confidential helpline (`samaritans.org`)
+
+### Barriers to Support
+- **Resource gaps**: Shortages of trained staff, uneven geographic spread, long waiting lists
+- **Stigma**:
+$$
+\text{Public Stigma (Prejudice \& Blame)} \xrightarrow{\text{internalised}} \text{Self-Stigma (Shame \& Low Worth)} \to \text{Reduced Help-Seeking}
+$$
+  - **Public / Perceived**: Negative stereotypes (weakness, incompetence), social exclusion, discrimination in jobs/housing
+  - **Internalised (Self-stigma)**: Feeling inadequate/broken, loss of hope, social withdrawal
+- **Practical barriers**: Inflexible 9-to-5 appointments, mobility limits, language/speech barriers, face-to-face format unsuitable for some
+
+### Technology for Mental Health Support
+> **Help-seeking** (Rickwood et al., 2012): *"The attempt to obtain external assistance to deal with a mental health concern"*
+
+- **Digital Help-Seeking**: Search engines, AI tools (symptom & coping info), dedicated health pages (HSE)
+- **Peer-support**:
+  - Mutual encouragement, reduces isolation, normalises experiences
+  - Forums, social media, apps with trained/untrained listeners (e.g. **7Cups**)
+- **Digital Therapies (Human-supported)**:
+  - Standard clinical models (CBT) online; asynchronous & anonymous
+  - Psychoeducation + self-help tools (mood log, CBT cycles) + clinician feedback
+  - E.g. **SilverCloud** ('Space from Depression')
+- **AI Therapies**:
+  - Chatbots simulating therapy; adaptive exercises based on user inputs
+  - E.g. **Woebot** (CBT exercises), **7Cups' Noni** (conversational AI counsellor)
+- **Tangible Tech / Smart Objects**:
+  - Sensory & biofeedback calming tools
+  - E.g. **Purrble**: Companion whose racing heart slows to a purr when petted, calming user
+
+### Expanding Access: Benefits
+- **Overcomes geography**: Remote access, removes travel time/cost, cross-border care
+- **Scalability**: Self-guided tools lower clinician demand; manage more clients asynchronously
+- **Flexibility**: 24/7 engagement; fits irregular schedules
+- **Real-time tracking**: Reminders, **Ecological Momentary Assessment (EMA)** (real-time symptom logs)
+- **Stigma reduction**: Anonymity lowers barrier to seek help; supports intersectional spaces (e.g. minority or LGBTQ+ groups)
+
+### Limits and Risks
+> Expanding digital mental health care without addressing structural barriers risks **reinforcing mental health inequities**.
+
+- **Unsuitable delivery**:
+  - Somatic/experiential therapies (art, occupational) require physical presence
+  - Not safe/effective for severe conditions (psychosis, acute crisis)
+  - *Rule*: In-person support must always remain an option
+- **Language & Communication**:
+  - Text-heavy bias excludes low-literacy/non-native users
+  - Strips tone, body language, and empathy cues
+  - Clinicians often mistaken for bots; NLP struggles with cultural nuances of distress
+- **Digital literacy**: Requires technical competence & conceptual understanding of tools
+- **Structural inequalities**: Requires device, power, internet, and private space; excludes low-income, rural, unstably housed, or people in abusive homes
+
+### Negative Impact of Technology on Mental Health
+- **Loneliness epidemic**: Remote work, sedentariness, and digital-only interactions reduce real connection; tech designed to connect often deepens isolation
+- **Cyberbullying & abuse**: Lack of moderation, deepfakes for humiliation/coercion, extortion scams
+- **Information overload**: Hyper-connectivity $\to$ overstimulation, inability to "switch off", climate anxiety, news fatigue
