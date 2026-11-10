@@ -26,6 +26,8 @@ When: 17:00 - 19:00, Thursday 12th November
 One day I’m going to stop listing this in the emails. The day ones will still know…
 # Badminton (BadSoc)
 # Engineering Society (EngSoc)
+CIGRE INDUSTRY TALK
+On Wednesday 11th November at 11:30am-12:30pm in 204-ENG, we’re teaming up with CIGRE for an Industry Talk. They’ll be coming in to tell you all about CIGRE and where the industry is right now, so you can pick up some insider knowledge. And we haven’t held back on the food either, with plenty of nice food from the Clubhouse for everyone who comes along. Come for the talk, stay for the food and tell your friends, because a free lunch and a free career boost is hard to beat!
 
 # Film & Video Society (FilSoc)
 
