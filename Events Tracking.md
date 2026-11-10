@@ -13,6 +13,19 @@ const events = [
 ]
 ```
 # Internet Society (NetSoc)
+Bubble Sort
+Where: Innovation Academy — Shackleton
+When: 15:00 - 17:00, Wednesday 11th November
+
+We haven’t had one of these in a while, huh? Never fear, we’re back to solving coding problems this week, with the added twist that they’re holiday-themed! That’s right, you heard it here: I’m one of those sickos who starts Christmas as soon as dawn breaks on November the 1st. We’re going to be playing around with some Advent of Code puzzles in preparation for the 11th edition of this beloved holiday tradition. Come help save Christmas while sipping on boba and listening to my Christmas music playlist!
+
+Bytes and Bites
+Where: Innovation Academy
+When: 17:00 - 19:00, Thursday 12th November
+
+One day I’m going to stop listing this in the emails. The day ones will still know…
+
+
 # Badminton (BadSoc)
 # Engineering Society (EngSoc)
 
