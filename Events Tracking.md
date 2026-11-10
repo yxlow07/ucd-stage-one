@@ -24,8 +24,6 @@ Where: Innovation Academy
 When: 17:00 - 19:00, Thursday 12th November
 
 One day I’m going to stop listing this in the emails. The day ones will still know…
-
-
 # Badminton (BadSoc)
 # Engineering Society (EngSoc)
 
@@ -35,7 +33,6 @@ One day I’m going to stop listing this in the emails. The day ones will still 
 
 # Investors & Entrepreneurs Society (IESoc)
 # Malaysian Society (MalSoc)
-Deepavali 8 Nov 2026 10:30-1:30pm @ Atrium & Brava Lounge
 # Mountaineering (MouSoc)
 # Music Society (MusSoc)
 # Nutrition Society (NutSoc)
@@ -43,6 +40,10 @@ Deepavali 8 Nov 2026 10:30-1:30pm @ Atrium & Brava Lounge
 # Politics Society (PolSoc)
 
 # Food Society (FooSoc)
+ROMAN BANQUET
+What’s better than a two society collab? A threeeee society one. The Food Society, Classical Society and Italian Society are presenting you with a Roman Banquet. A little birdey told me there’s going to be a lot of delicious food and drinks (alcoholic and non-alcoholic) provided, so if I was you I would not want to miss out.
+Wednesday, November 11th, 18:00 - 20:00
+📍Newman, K217
 
 # Global Events (UCDGlob)
 # BSc Comp Sci (BCS)
