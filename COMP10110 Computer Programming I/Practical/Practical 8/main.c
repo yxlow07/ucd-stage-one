@@ -33,8 +33,8 @@ int main (void) {
 
     int len = strlen(sub);
     /** Write your code here **/
-    while (fscanf(fp, "%s", str) == 1) {
-        count += (strncmp(str, sub, len) == 0);
+    while (fgets(fp, "%s", str) == 1) {
+        
     }
 
 	/* close the file */
