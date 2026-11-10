@@ -3,45 +3,32 @@
 #include <string.h>
 #include <ctype.h>
 
-#define ff(i,a,b) for (int i = a; i <= a; i++)
-#define MAX_LEN 500
+#define ff(i,a,b) for (int i = a; i <= b; i++)
+#define MAX_LEN 100
 
 int main (void) {
-    char filename[MAX_LEN], sub[MAX_LEN];
-	int count = 0;
-	FILE *fp;
-
-	/* read the substring using scanf; the null terminator is
+    char msg[MAX_LEN];
+	int k;
+	
+	/* read the string using fgets - at most MAX_LEN - 1
+	   characters will be read; the null terminator is 
 	   added to the end of the string */
-	printf("Enter the substring:\n");
-	scanf("%s", sub);
+	printf("Enter a string:\n");
+	fgets(msg, MAX_LEN, stdin);
 
-	/* read the filename using scanf; the null terminator is
-	   added to the end of the string */
-	printf("Enter the filename:\n");
-	scanf("%s", filename);
+	/* read k */
+	printf("Enter a value for k:\n");
+	scanf("%d", &k);
 
-	/* open the file for input */
-	fp = fopen(filename, "r");
-	if (fp == NULL)
-	{
-		printf("Error opening file\n");
-		return -1;
-	}
 
-    char str[MAX_LEN];
-
-    int len = strlen(sub);
     /** Write your code here **/
-    while (fgets(fp, "%s", str) == 1) {
-        
+    ff(i,0,strlen(msg)) {
+        if (islower(msg[i])) msg[i] = 'a' + (msg[i] - 'a' + k) % 26;
+        if (isupper(msg[i])) msg[i] = 'A' + (msg[i] - 'A' + k) % 26;
     }
 
-	/* close the file */
-	fclose(fp);
-
 	/* display output */
-	printf("The substring %s occurs %d times\n", sub, count);
-
+	printf("The encrypted message is: %s", msg);
+	
 	return 0;
 }
