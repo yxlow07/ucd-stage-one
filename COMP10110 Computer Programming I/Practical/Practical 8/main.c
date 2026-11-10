@@ -20,12 +20,12 @@ int main (void) {
 	printf("Enter a value for k:\n");
 	scanf("%d", &k);
 
-    if (k < 0) k = 26-k;
-
 
     /** Write your code here **/
     ff(i,0,strlen(msg)) {
-        if (islower(msg[i])) msg[i] = 'a' + (msg[i] - 'a' + k) % 26;
+        if (k > 0) {
+            if (islower(msg[i])) msg[i] = 'a' + (msg[i] - 'a' + k) % 26;
+        } else
         // if (isupper(msg[i])) msg[i] = 'A' + (msg[i] - 'A' + k) % 26;
     }
 
