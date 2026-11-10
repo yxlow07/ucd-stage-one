@@ -20,6 +20,18 @@
               "icon": "lucide-file",
               "title": "COMP10110 Notes"
             }
+          },
+          {
+            "id": "475a9562987c9cdb",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W7 L12 String library and asserts"
+            }
           }
         ]
       }
@@ -193,6 +205,11 @@
   },
   "active": "c8b649e2cbff0852",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf",
+    "COMP10110 Computer Programming I/COMP10110 Notes.md",
+    "COMP10110 Computer Programming I/Practical/Practical 8/main.c",
+    "COMP10110 Computer Programming I/Practical/Practical 8",
+    "COMP10110 Computer Programming I/Practical/New folder",
     "COMP10110 Computer Programming I/Lectures/W10 L13 Functions and Scopes.pdf",
     "COMP10330 Critical Thinking/Lectures/W10 L15 Data science, working with big data.pdf",
     "COMP10070 Formal Foundations/Lectures/W8 L12 More Predicate Logic.pdf",
@@ -202,15 +219,10 @@
     "MATH10200 Matrix Algebra/Lectures/W10 Cramers' Rule and SLEs.pdf",
     "Events Tracking.md",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
-    "COMP10330 Critical Thinking/Practicals/~WRL2348.tmp",
-    "COMP10330 Critical Thinking/Practicals/~WRD2238.tmp",
-    "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
-    "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 17.pdf",
     "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 17 Solution.md",
     "COMP10040 Computer Architecture/Practicals/Challenge Sheet 2.md",
     "COMP10110 Computer Programming I/Example Programs.md",
-    "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10070 Formal Foundations/Definitions.md",
     "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 16 Solution.md",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
