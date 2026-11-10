@@ -47,4 +47,11 @@ Wednesday, November 11th, 18:00 - 20:00
 
 # Global Events (UCDGlob)
 # BSc Comp Sci (BCS)
-​
+
+# UCDSU (UCDSU)
+10 Nov 2026
+Tuesday at 5pm: We have sex educator Aoife Murray coming in to the O'Neill Lounge for 2 workshops, one at 5 and the other at 6:30pm. We'll have a beer or two (not required)  and she'll teach us about how to keep sex safe but pleasurable, and a workshop specific to owners of vulvas! It's free to all, just show up and have fun. 
+
+11 Nov 2026
+Wednesday at 2pm: Every society leader and club officer has been invited to do Bystander Intervention Training. I organised this so that we can begin fostering a university culture that has zero tolerance to sexual harassment, and we think that starts with elected students ensuring the events they organise are safe spaces. The exec has also signed up to get Bystander trained, and we're hoping to introduce it to class reps and general students going forward. Ask your society / club committee members to sign up, if they haven't already.
+Wednesday at 8pm: DRAG BINGO - The esteemed Victoria Secret is joining us in the Clubhouse for some good old fashioned bingo, and then she will DJ the night away. The link to tickets are here and all money goes to the Dublin Rape Crisis Centre. And another chance to win some sexy prizes.... Tickets here: https://wotsonevents.com/events/2033 
