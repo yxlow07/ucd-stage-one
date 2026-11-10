@@ -23,10 +23,7 @@ int main (void) {
 
     /** Write your code here **/
     ff(i,0,strlen(msg)) {
-        if (k > 0) {
-            if (islower(msg[i])) msg[i] = 'a' + (msg[i] - 'a' + k) % 26;
-        } else
-        // if (isupper(msg[i])) msg[i] = 'A' + (msg[i] - 'A' + k) % 26;
+        if (islower(msg[i])) msg[i] = 'a' + (msg[i] - 'a' + k + 26) % 26;
     }
 
 	/* display output */
