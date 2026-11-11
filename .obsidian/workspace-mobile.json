@@ -8,18 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "0629aee3208c1103",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W7 L12 String library and asserts"
-            }
-          },
-          {
             "id": "f6c18c199df4b19f",
             "type": "leaf",
             "state": {
@@ -29,6 +17,16 @@
               },
               "icon": "lucide-file-text",
               "title": "W7 L10 Predicate Logic"
+            }
+          },
+          {
+            "id": "91046f368bf4d587",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -50,23 +48,8 @@
               "icon": "lucide-file",
               "title": "COMP10110 Notes"
             }
-          },
-          {
-            "id": "c675b6785ff1197a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 16 Solution.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "W9 Tutorial 16 Solution"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -228,25 +211,29 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c675b6785ff1197a",
+  "active": "f6c18c199df4b19f",
   "lastOpenFiles": [
-    "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 16 Solution.md",
+    "COMP10110 Computer Programming I/Practical/Practical 8/main.c",
+    "MATH10200 Matrix Algebra/Lectures/W9 LU Decomp, Elementary Matrices.pdf",
+    "MATH10200 Matrix Algebra/Lectures/W10 Cramers' Rule and SLEs.pdf",
+    "COMP10330 Critical Thinking/Practicals/Practical 8.docx",
+    "COMP10330 Critical Thinking/Lectures/W8 L13 Mental health and technology.pdf",
+    "COMP10330 Critical Thinking/Lectures/W10 L15 Data science, working with big data.pdf",
+    "COMP10300 Functional Programming/Practice/practical9.scm",
+    "COMP10110 Computer Programming I/Lectures/W10 L13 Functions and Scopes.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 17.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 17 Solution.md",
+    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18 Solution.md",
+    "COMP10070 Formal Foundations/Lectures/W8 L12 More Predicate Logic.pdf",
+    "COMP10040 Computer Architecture/Practicals/Challenge Sheet 2.md",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
+    "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 16 Solution.md",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
-    "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 16.pdf",
     "COMP10070 Formal Foundations/Logical Laws.jpg",
-    "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
-    "MATH10200 Matrix Algebra/Lectures/W4 Matrix Algebra.pdf",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "COMP10110 Computer Programming I/Example Programs.md",
-    "MATH10200 Matrix Algebra/Lectures/W7 Inverse, Adjoint, Minors, Cofactors and Determinants.pdf",
-    "MATH10200 Matrix Algebra/Lectures/W8 Determinants, Triangular Matrix and Summary of Determinants.pdf",
     "Events Tracking.md",
-    "COMP10040 Computer Architecture/Lectures/Optimized Slides/W1 Evolution_of_Computing_Part_2_Study_Edition.pptx",
-    "COMP10040 Computer Architecture/Lectures/Optimized Slides/W1 Evolution_of_Computing_Part_1_Study_Edition.pptx",
-    "COMP10040 Computer Architecture/Lectures/Original Slides/06_6800_Example_Programs.pptx",
-    "COMP10040 Computer Architecture/Lectures/Original Slides/05_Boolean_Algebra_Logic_Gates.ppt",
     "COMP10110 Computer Programming I/img/Pasted image 20261029151606.png",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 15 Solution.md",
     "COMP10070 Formal Foundations/Definitions.md",
