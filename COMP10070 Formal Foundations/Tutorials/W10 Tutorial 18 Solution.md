@@ -30,5 +30,6 @@ unknown
 (h) ${}7 < 5{}$
 proposition, no unknown or variables
 #### Given the following premise, proof ∃x • ¬q(x) 
-∀x • (p(x) ∨ r(x) ⇒ ¬q(x)) 
-∃x • ¬(¬p(x) ∧ ¬r(x))
+1. ∀x • (p(x) ∨ r(x) ⇒ ¬q(x)) .. Premise
+2. ∃x • ¬(¬p(x) ∧ ¬r(x)) ..Premise
+3. 
