@@ -31,8 +31,7 @@
               "title": "W10 Tutorial 18"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       },
       {
         "id": "05df4aa82b8b46cb",
@@ -214,11 +213,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "91046f368bf4d587",
+  "active": "92050777f49212f8",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18 Solution.md",
-    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18.pdf",
     "COMP10070 Formal Foundations/Lectures/W8 L12 More Predicate Logic.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18 Solution.md",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10070 Formal Foundations/Lectures/W10 L13 Proof in Predicate Logic.pdf",
     "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
