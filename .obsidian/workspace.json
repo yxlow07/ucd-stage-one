@@ -4,33 +4,51 @@
     "type": "split",
     "children": [
       {
-        "id": "db8487b350599834",
+        "id": "240f5a650c9f6811",
         "type": "tabs",
         "children": [
           {
-            "id": "c8b649e2cbff0852",
+            "id": "92d64dae4e98760a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "COMP10110 Computer Programming I/COMP10110 Notes.md",
+                "file": "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18 Solution.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "COMP10110 Notes"
+              "title": "W10 Tutorial 18 Solution"
             }
-          },
+          }
+        ]
+      },
+      {
+        "id": "abbc640c7c75688d",
+        "type": "tabs",
+        "children": [
           {
-            "id": "475a9562987c9cdb",
+            "id": "33398203b7fffba7",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf"
+                "file": "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W7 L12 String library and asserts"
+              "title": "W10 Tutorial 18"
+            }
+          },
+          {
+            "id": "0e4eed4c0ff816f8",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Lectures/W8 L12 More Predicate Logic.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W8 L12 More Predicate Logic"
             }
           }
         ]
@@ -203,8 +221,12 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "c8b649e2cbff0852",
+  "active": "33398203b7fffba7",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/Lectures/W8 L12 More Predicate Logic.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18 Solution.md",
+    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18.pdf",
+    "COMP10070 Formal Foundations/Lectures/W10 L13 Proof in Predicate Logic.pdf",
     "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10110 Computer Programming I/Practical/Practical 8/main.c",
@@ -212,10 +234,7 @@
     "COMP10110 Computer Programming I/Practical/New folder",
     "COMP10110 Computer Programming I/Lectures/W10 L13 Functions and Scopes.pdf",
     "COMP10330 Critical Thinking/Lectures/W10 L15 Data science, working with big data.pdf",
-    "COMP10070 Formal Foundations/Lectures/W8 L12 More Predicate Logic.pdf",
     "COMP10070 Formal Foundations/Lectures/W10 L14 Proof in Further Predicate Logic.pdf",
-    "COMP10070 Formal Foundations/Lectures/W10 L13 Proof in Predicate Logic.pdf",
-    "MATH10200 Matrix Algebra/Lectures/W9 LU Decomp, Elementary Matrices.pdf",
     "Events Tracking.md",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
@@ -246,7 +265,6 @@
     "COMP10040 Computer Architecture/Practicals/Challenge Sheet 1.md",
     "COMP10070 Formal Foundations/Tutorials/W5 Tutorial 8 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 6 Homework Sheet Solution.md",
-    "COMP10070 Formal Foundations/Tutorials/W5 Tutorial 7 Solution.md",
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261009103258.png",
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261009094105.png",
     "COMP10070 Formal Foundations/Assessments/img/Pasted image 20261008113449.png"
