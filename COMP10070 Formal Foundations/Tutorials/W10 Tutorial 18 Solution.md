@@ -11,15 +11,24 @@ unknown
 ∃x • ${}\sin x = \frac{1}{2}{}$
 (b) ${}sin^2(x) + cos^2(x) = 1{}$
 genuine variable
+∀x • (${}\sin^2(x) + \cos^2(x) = 1{}$)
 (c) ${}\frac{a}{b} = 4{}$
-genuine variable
+both are unknowns
+∃a • ∃b • ${}\frac{a}{b}=4{}$
 (d) ${}even(n) ∨ odd (n){}$
 genuine variable
+∀n • ${}even(n) ∨ odd (n){}$
 (e) ${}0 + 1 + 2 + 3 + 4 + · · · + n = \frac{n(n+1)}{2}{}$
 genuine variable
+∀n • ${}0 + 1 + 2 + 3 + 4 + · · · + n = \frac{n(n+1)}{2}{}$
 (f) ${}x < y{}$
-unknown
+both are unknowns
+∃x • ∃y • ${}x < y{}$
 (g) ${}x < 5{}$
 unknown
+∃x • ${}x < 5{}$
 (h) ${}7 < 5{}$
 proposition, no unknown or variables
+#### Given the following premise, proof ∃x • ¬q(x) 
+∀x • (p(x) ∨ r(x) ⇒ ¬q(x)) 
+∃x • ¬(¬p(x) ∧ ¬r(x))
