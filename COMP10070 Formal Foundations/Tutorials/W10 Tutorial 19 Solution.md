@@ -6,7 +6,7 @@ a) Every even number is the difference between two prime numbers
 `∀n • even(n) ⇒ (∃x • ∃y • prime(x) ^ prime(y) ^ n = x-y)`
 
 b) Every even number is the difference between two consecutive prime numbers
-`∀n • even(n) ⇒ (∃x • ∃y • prime(x) ^ prime(y) ^ n = x-y ^ consecutive_prime(x, y))`
+`∀n • even(n) ⇒ (∃x • ∃y • n = x-y ^ consecutive_prime(x, y))`
 
 ##### 2. Predicate logic proof
 Masters and slaves in a society are all adults. However, it is not the case that all persons in this society are adults. Prove that there are some who are not slaves.
