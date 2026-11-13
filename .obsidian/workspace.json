@@ -113,8 +113,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 389.5,
-    "collapsed": true
+    "width": 389.5
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -222,10 +221,10 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "92d64dae4e98760a",
+  "active": "33398203b7fffba7",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18.pdf",
     "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18 Solution.md",
+    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18.pdf",
     "COMP10110 Computer Programming I/Practical/Practical 7/desktop.ini",
     "COMP10070 Formal Foundations/Lectures/W8 L12 More Predicate Logic.pdf",
     "Societies/iGEM Application/desktop.ini",
