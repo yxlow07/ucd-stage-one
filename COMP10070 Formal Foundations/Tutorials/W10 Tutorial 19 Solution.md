@@ -25,4 +25,5 @@ All Pompeians were Romans. Marcus was a Pompeian and Cæsar was a ruler. All Rom
 1. ∀x • (pompeians(x) ⇒ romans(x))
 2. ∃x • (marcus(x) ∧ pompeians(x))
 3. ∃x • (caesar(x) ∧ ruler(x))
-4. ∀x • (romans(x) ⇒ )
+4. ∀x • (romans(x) ⇒ loyal(x) ruler(x) ∧ caesar(x))
+5. Proof ∃x • (marcus(x) )
