@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18 Solution.md",
+                "file": "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 19 Solution.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "W10 Tutorial 18 Solution"
+              "title": "W10 Tutorial 19 Solution"
             }
           }
         ]
@@ -33,10 +33,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18.pdf"
+                "file": "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 19.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W10 Tutorial 18"
+              "title": "W10 Tutorial 19"
             }
           },
           {
@@ -113,7 +113,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 389.5
+    "width": 389.5,
+    "collapsed": true
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -221,9 +222,11 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "33398203b7fffba7",
+  "active": "92d64dae4e98760a",
   "lastOpenFiles": [
     "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18 Solution.md",
+    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 19 Solution.md",
+    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 19.pdf",
     "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18.pdf",
     "COMP10110 Computer Programming I/Practical/Practical 7/desktop.ini",
     "COMP10070 Formal Foundations/Lectures/W8 L12 More Predicate Logic.pdf",
@@ -233,7 +236,6 @@
     "COMP10300 Functional Programming/Practice/desktop.ini",
     "MATH10200 Matrix Algebra/Assignments/desktop.ini",
     "desktop.ini",
-    "COMP10070 Formal Foundations/Lectures/W10 L13 Proof in Predicate Logic.pdf",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "Events Tracking.md",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
