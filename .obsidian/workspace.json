@@ -81,10 +81,12 @@
             "id": "b1ca2003e3a47a41",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "pdf",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Lectures/W10 L14 Proof in Further Predicate Logic.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W10 L14 Proof in Further Predicate Logic"
             }
           }
         ],
