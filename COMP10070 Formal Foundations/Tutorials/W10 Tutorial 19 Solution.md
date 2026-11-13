@@ -1,10 +1,17 @@
-##### Express in predicate logic
+##### 1. Express in predicate logic
 Predefined predicates:
 `even(x), prime(x), consecutive_primes(i,j)`
 
 a) Every even number is the difference between two prime numbers
-∃x • even(x)
-∃y • prime(y)
-
+`∀n • even(n) ⇒ (∃x • ∃y • prime(x) ^ prime(y) ^ n = x-y)`
 
 b) Every even number is the difference between two consecutive prime numbers
+`∀n • even(n) ⇒ (∃x • ∃y • prime(x) ^ prime(y) ^ n = x-y ^ consecutive_prime(x, y))`
+
+##### 2. Predicate logic proof
+Masters and slaves in a society are all adults. However, it is not the case that all persons in this society are adults. Prove that there are some who are not slaves.
+
+∀
+
+##### 3. Predicate logic proof
+All Pompeians were Romans. Marcus was a Pompeian and Cæsar was a ruler. All Romans were loyal to Cæsar. Prove that Marcus was loyal to Cæsar.
