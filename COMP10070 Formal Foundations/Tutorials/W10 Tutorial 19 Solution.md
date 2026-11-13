@@ -22,8 +22,10 @@ Masters and slaves in a society are all adults. However, it is not the case that
 9. ∃x • ¬slave(x) .. ∃_I
 ##### 3. Predicate logic proof
 All Pompeians were Romans. Marcus was a Pompeian and Cæsar was a ruler. All Romans were loyal to Cæsar. Prove that Marcus was loyal to Cæsar.
-1. ∀x • (pompeians(x) ⇒ romans(x))
-2. ∃x • (marcus(x) ∧ pompeians(x))
-3. ∃r • (caesar(r) ∧ ruler(r))
-4. ∀x • (romans(x) ⇒ loyal(r) ∧ ruler(r) ∧ caesar(r))
-5. Proof ∃x • (marcus(x) )
+1. ∀x • (pompeians(x) ⇒ romans(x)) .. Premise
+2. ∃x • (marcus(x) ∧ pompeians(x)) .. Premise
+3. ∃r • (caesar(r) ∧ ruler(r)) .. Premise
+4. ∀x • (romans(x) ⇒ loyal(r) ∧ ruler(r) ∧ caesar(r)) .. Premise'
+
+
+5. ∃x • (marcus(x) ⇒ loyal(r) ∧ ruler(r) ∧ caesar(r)) .. Final proof
