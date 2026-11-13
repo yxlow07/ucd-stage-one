@@ -13,7 +13,11 @@ Masters and slaves in a society are all adults. However, it is not the case that
 
 1. ∀x • (master(x) ∨ slave(x) ⇒ adult(x)) .. Premise
 2. ¬∀x • adult(x) .. Premise
-3. ∃x • ¬adult(x)
+3. ∃x • ¬adult(x) .. Theorem 4
+4. ¬adult(y) .. ∃_E
+5. master(y) ∨ slave(y) ⇒ adult(y) .. ∀_E
+6. ¬(master(y) ∨ slave(y)) .. Modus Tollens (4, 5)
+7. ¬master(y) ∧ ¬slave(y) .. De Morgan's 2nd Law
 
 ##### 3. Predicate logic proof
 All Pompeians were Romans. Marcus was a Pompeian and Cæsar was a ruler. All Romans were loyal to Cæsar. Prove that Marcus was loyal to Cæsar.
