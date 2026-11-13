@@ -76,9 +76,19 @@
               "icon": "lucide-file-text",
               "title": "W8 L12 More Predicate Logic"
             }
+          },
+          {
+            "id": "b1ca2003e3a47a41",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -249,7 +259,7 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "92d64dae4e98760a",
+  "active": "b1ca2003e3a47a41",
   "lastOpenFiles": [
     "COMP10070 Formal Foundations/Lectures/W8 L12 More Predicate Logic.pdf",
     "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 19 Solution.md",
