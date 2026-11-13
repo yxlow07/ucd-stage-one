@@ -24,6 +24,6 @@ Masters and slaves in a society are all adults. However, it is not the case that
 All Pompeians were Romans. Marcus was a Pompeian and Cæsar was a ruler. All Romans were loyal to Cæsar. Prove that Marcus was loyal to Cæsar.
 1. ∀x • (pompeians(x) ⇒ romans(x))
 2. ∃x • (marcus(x) ∧ pompeians(x))
-3. ∃x • (caesar(x) ∧ ruler(x))
-4. ∀x • (romans(x) ⇒ loyal(x) ruler(x) ∧ caesar(x))
+3. ∃r • (caesar(r) ∧ ruler(r))
+4. ∀x • (romans(x) ⇒ loyal(r) ∧ ruler(r) ∧ caesar(r))
 5. Proof ∃x • (marcus(x) )
