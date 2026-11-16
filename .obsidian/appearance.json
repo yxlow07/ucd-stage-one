@@ -7,5 +7,6 @@
     "bolder_bold",
     "heading_colors"
   ],
-  "monospaceFontFamily": "Fira Code,Cambria Math"
+  "monospaceFontFamily": "Fira Code,Cambria Math",
+  "showRibbon": true
 }

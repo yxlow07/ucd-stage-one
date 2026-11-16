@@ -4,64 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "22ee8d6f446ba2ab",
+        "id": "649db4e37409cda9",
         "type": "tabs",
         "children": [
           {
-            "id": "f6c18c199df4b19f",
+            "id": "e3593db89ab97075",
             "type": "leaf",
             "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Lectures/W8 L12 More Predicate Logic.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W8 L12 More Predicate Logic"
-            }
-          },
-          {
-            "id": "91046f368bf4d587",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W10 Tutorial 18"
-            }
-          },
-          {
-            "id": "567798ddd6330528",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Lectures/W10 L14 Proof in Further Predicate Logic.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W10 L14 Proof in Further Predicate Logic"
-            }
-          }
-        ],
-        "currentTab": 1
-      },
-      {
-        "id": "05df4aa82b8b46cb",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "92050777f49212f8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18 Solution.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "W10 Tutorial 18 Solution"
+              "title": "New tab"
             }
           }
         ]
@@ -226,12 +179,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "92050777f49212f8",
+  "active": "e3593db89ab97075",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18 Solution.md",
+    "COMP10110 Computer Programming I/Lectures/W10 L14 More functions and pointers.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 19.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 19 Solution.md",
     "COMP10070 Formal Foundations/Lectures/W8 L12 More Predicate Logic.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18.pdf",
     "COMP10070 Formal Foundations/Lectures/W10 L14 Proof in Further Predicate Logic.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18 Solution.md",
     "COMP10070 Formal Foundations/Lectures/W10 L13 Proof in Predicate Logic.pdf",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
@@ -239,7 +195,6 @@
     "MATH10200 Matrix Algebra/Lectures/W9 LU Decomp, Elementary Matrices.pdf",
     "MATH10200 Matrix Algebra/Lectures/W10 Cramers' Rule and SLEs.pdf",
     "COMP10330 Critical Thinking/Practicals/Practical 8.docx",
-    "COMP10330 Critical Thinking/Lectures/W8 L13 Mental health and technology.pdf",
     "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 17 Solution.md",
     "COMP10040 Computer Architecture/Practicals/Challenge Sheet 2.md",
     "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 16 Solution.md",
