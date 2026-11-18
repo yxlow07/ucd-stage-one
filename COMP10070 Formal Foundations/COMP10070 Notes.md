@@ -242,9 +242,15 @@ Techniques
 > **Quantifiers**
 > Symbols used to indicate whether a variable applies to all objects or some objects
 
-| Symbol | Name                   | Usage          |
-| ------ | ---------------------- | -------------- |
-| ∀      | Universal quantifier   | For all things |
-| ∃      | Existential quantifier | There exists   |
-
-
+| Symbol | Name                   | Usage                             |
+| ------ | ---------------------- | --------------------------------- |
+| ∀      | Universal quantifier   | For all things                    |
+| ∃      | Existential quantifier | There exists                      |
+| •      | Connector              | Connect quantifier and predicates |
+##### Predicate vs Proposition
+Predicate is the attributes or relationships of an **unknown** object
+Proposition is a **sentence** that describes a **specific object**
+E.g.
+∀x • adult(X): All people are adults ${}\to{}$ predicate
+adult(John): John is an adult ${}\to{}$ proposition
+#### Scope of Quantifiers
