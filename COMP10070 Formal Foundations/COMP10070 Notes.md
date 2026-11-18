@@ -222,9 +222,29 @@ Deductive proofs mean using just the normal laws
 Conditional proofs mean using assumptions (Deduction Theorem)
 Indirect proofs mean using assumptions (Reductio ad absurdum)
 
+Techniques
+- When using conditional proofs, assume the prior to proof the latter
+- When using indirect proof, assume the negated conclusion
+	- E.g. `Derive ~q` ${}\to{}$ `Assume ~~q = q` 
 ### Predicates
 > Nissanke (1999:81 ff): We can talk about objects in terms of their attributes or properties and their relationships with each other.
 
 > **Predicates**
 > Attributes or relationships of an object
+
+>**N-ary predicates**
+>An n-ary predicate is a predicate involving n objects expressing a relationship among them
+
+#### Turning predicates into language
+- `adult(X) ^ tall(X)`: X is a tall adult
+- `adult(X) => tall(X)`: X is tall if he is an adult
+
+> **Quantifiers**
+> Symbols used to indicate whether a variable applies to all objects or some objects
+
+| Symbol | Name                   | Usage          |
+| ------ | ---------------------- | -------------- |
+| ∀      | Universal quantifier   | For all things |
+| ∃      | Existential quantifier | There exists   |
+
 
