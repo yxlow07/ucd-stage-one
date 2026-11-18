@@ -38,8 +38,21 @@
               "icon": "lucide-file-text",
               "title": "W11 Tutorial 20"
             }
+          },
+          {
+            "id": "32a84a49fc64c9e7",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Lectures/W10 L17 Mathematical Induction.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W10 L17 Mathematical Induction"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -101,7 +114,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 339.5
+    "width": 339.5,
+    "collapsed": true
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -209,10 +223,16 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "527914524eb899a6",
+  "active": "12c9deb9f35b1bb3",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/Assessments/img/desktop.ini",
+    "Societies/iGEM Application/desktop.ini",
+    "COMP10040 Computer Architecture/img/desktop.ini",
+    "COMP10110 Computer Programming I/desktop.ini",
+    "COMP10070 Formal Foundations/Lectures/W10 L17 Mathematical Induction.pdf",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20.pdf",
+    "COMP10070 Formal Foundations/Lectures/W11 L18 Tutorial Sheet 17 Solution.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 19 Solution.md",
@@ -220,11 +240,6 @@
     "COMP10070 Formal Foundations/Lectures/W8 L12 More Predicate Logic.pdf",
     "COMP10070 Formal Foundations/Lectures/W10 L14 Proof in Further Predicate Logic.pdf",
     "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18.pdf",
-    "COMP10110 Computer Programming I/Practical/Practical 7/desktop.ini",
-    "Societies/iGEM Application/desktop.ini",
-    "MATH10200 Matrix Algebra/img/desktop.ini",
-    "COMP10330 Critical Thinking/img/desktop.ini",
-    "COMP10300 Functional Programming/Practice/desktop.ini",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "Events Tracking.md",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
@@ -253,7 +268,6 @@
     "COMP10110 Computer Programming I/Practical/Practical 5/downloaded_pdfs/INDEX.md",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 11 Solution.md",
     "COMP10040 Computer Architecture/Practicals/Challenge Sheet 1.md",
-    "COMP10070 Formal Foundations/Tutorials/W5 Tutorial 8 Solution.md",
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261009103258.png",
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261009094105.png",
     "COMP10070 Formal Foundations/Assessments/img/Pasted image 20261008113449.png"
