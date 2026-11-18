@@ -267,4 +267,7 @@ If all bears are ferocious, then some x is feared by someone
 
 #### Bound and Free Variables
 > **Bound variable**
-> Occurrence of a variable which has been introduced 
+> Occurrence of a variable which has been introduced by a quantifier in that formula and lies within the scope of the quantifier
+
+> **Free variable**
+> Occurrence of a variable which does not lie within the scope of any of the quantifiers appearing in that formula
