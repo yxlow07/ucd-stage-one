@@ -271,3 +271,8 @@ If all bears are ferocious, then some x is feared by someone
 
 > **Free variable**
 > Occurrence of a variable which does not lie within the scope of any of the quantifiers appearing in that formula
+
+#### Types of Values
+A type `R` can be introduced to bound the variable by writing `x:R` with the meaning `x` has type `R`
+E.g.
+∀x : N • ${}x > 0{}$
