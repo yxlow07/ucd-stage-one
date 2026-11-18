@@ -46,5 +46,11 @@ An n-ary predicate is a predicate involving n objects expressing a relationship 
 **Quantifiers**
 Symbols used to indicate whether a variable applies to all objects or some objects
 
- **Scope of a Quantifier**
+**Scope of a Quantifier**
 The extent over which the quantifier applies in a formula
+
+**Bound variable**
+Occurrence of a variable which has been introduced by a quantifier in that formula and lies within the scope of the quantifier
+
+**Free variable**
+Occurrence of a variable which does not lie within the scope of any of the quantifiers appearing in that formula

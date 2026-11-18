@@ -13,10 +13,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf"
+                "file": "COMP10070 Formal Foundations/Lectures/W8 L12 More Predicate Logic.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W7 L10 Predicate Logic"
+              "title": "W8 L12 More Predicate Logic"
             }
           }
         ]
@@ -226,9 +226,10 @@
   },
   "active": "0ec0ce921af0ca69",
   "lastOpenFiles": [
-    "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
-    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Definitions.md",
+    "COMP10070 Formal Foundations/COMP10070 Notes.md",
+    "COMP10070 Formal Foundations/Lectures/W8 L12 More Predicate Logic.pdf",
+    "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
     "desktop.ini",
     "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 19 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 19.pdf",
@@ -239,7 +240,6 @@
     "COMP10070 Formal Foundations/Assessments/img/desktop.ini",
     "Societies/iGEM Application/desktop.ini",
     "COMP10040 Computer Architecture/img/desktop.ini",
-    "COMP10110 Computer Programming I/desktop.ini",
     "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18 Solution.md",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "Events Tracking.md",
