@@ -276,3 +276,9 @@ If all bears are ferocious, then some x is feared by someone
 A type `R` can be introduced to bound the variable by writing `x:R` with the meaning `x` has type `R`
 E.g.
 ${}\forall x:\mathbb{N}\bullet x>0{}$ means for all natural number x, x is greater than 0
+
+### Predicate Theorems
+
+| Theorem                       | Proof |
+| ----------------------------- | ----- |
+| ${}\forall x \bullet p(x) {}$ |       |
