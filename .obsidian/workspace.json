@@ -28,18 +28,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "527914524eb899a6",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W11 Tutorial 20"
-            }
-          },
-          {
             "id": "32a84a49fc64c9e7",
             "type": "leaf",
             "state": {
@@ -51,8 +39,7 @@
               "title": "W10 L17 Mathematical Induction"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -223,15 +210,15 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "12c9deb9f35b1bb3",
+  "active": "32a84a49fc64c9e7",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20 Solution.md",
     "COMP10070 Formal Foundations/Assessments/img/desktop.ini",
     "Societies/iGEM Application/desktop.ini",
     "COMP10040 Computer Architecture/img/desktop.ini",
     "COMP10110 Computer Programming I/desktop.ini",
     "COMP10070 Formal Foundations/Lectures/W10 L17 Mathematical Induction.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20 Solution.md",
-    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20.pdf",
     "COMP10070 Formal Foundations/Lectures/W11 L18 Tutorial Sheet 17 Solution.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18 Solution.md",
@@ -239,7 +226,6 @@
     "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 19.pdf",
     "COMP10070 Formal Foundations/Lectures/W8 L12 More Predicate Logic.pdf",
     "COMP10070 Formal Foundations/Lectures/W10 L14 Proof in Further Predicate Logic.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18.pdf",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "Events Tracking.md",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
