@@ -275,4 +275,4 @@ If all bears are ferocious, then some x is feared by someone
 #### Types of Values
 A type `R` can be introduced to bound the variable by writing `x:R` with the meaning `x` has type `R`
 E.g.
-∀x : N • ${}x > 0{}$
+${}\forall x:\mathbb{N}\bullet x>0{}$ means for all natural number x, x is greater than 0
