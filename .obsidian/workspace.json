@@ -8,13 +8,35 @@
         "type": "tabs",
         "children": [
           {
+            "id": "12c9deb9f35b1bb3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20 Solution.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "W11 Tutorial 20 Solution"
+            }
+          }
+        ]
+      },
+      {
+        "id": "d751b6c425e282e9",
+        "type": "tabs",
+        "children": [
+          {
             "id": "527914524eb899a6",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "pdf",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W11 Tutorial 20"
             }
           }
         ]
@@ -79,7 +101,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 389.5
+    "width": 339.5
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -189,6 +211,8 @@
   },
   "active": "527914524eb899a6",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20 Solution.md",
+    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 19 Solution.md",
@@ -201,7 +225,6 @@
     "MATH10200 Matrix Algebra/img/desktop.ini",
     "COMP10330 Critical Thinking/img/desktop.ini",
     "COMP10300 Functional Programming/Practice/desktop.ini",
-    "MATH10200 Matrix Algebra/Assignments/desktop.ini",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "Events Tracking.md",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
