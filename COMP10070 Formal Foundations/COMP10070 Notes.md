@@ -254,3 +254,17 @@ E.g.
 ∀x • adult(X): All people are adults ${}\to{}$ predicate
 adult(John): John is an adult ${}\to{}$ proposition
 #### Scope of Quantifiers
+> **Scope of a Quantifier**
+> The extent over which the quantifier applies in a formula
+
+Assume it extends to end of line / using brackets to enforce patterns
+E.g.
+∀x • (bear(x) ^ ferocious(x) ⇒ ∃y • fears(y, x))
+All ferocious bears are feared by some y.
+
+∀x • (bear(x) ^ ferocious(x)) ⇒ ∃y • fears(y,x)
+If all bears are ferocious, then some x is feared by someone
+
+#### Bound and Free Variables
+> **Bound variable**
+> Occurrence of a variable which has been introduced 

@@ -39,3 +39,12 @@ Primitive valid argument form, which enables elimination (E) or introduction (I)
 
 **Predicates**
 Attributes or relationships of an object
+
+**N-ary predicates**
+An n-ary predicate is a predicate involving n objects expressing a relationship among them
+
+**Quantifiers**
+Symbols used to indicate whether a variable applies to all objects or some objects
+
+ **Scope of a Quantifier**
+The extent over which the quantifier applies in a formula
