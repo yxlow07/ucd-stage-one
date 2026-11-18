@@ -237,7 +237,7 @@ Techniques
 
 #### Turning predicates into language
 - `adult(X) ^ tall(X)`: X is a tall adult
-- `adult(X) => tall(X)`: X is tall if he is an adult
+- `adult(X) => tall(X)`: X is tall if he is an adult / If  X is an adult, then he is tall
 
 > **Quantifiers**
 > Symbols used to indicate whether a variable applies to all objects or some objects
