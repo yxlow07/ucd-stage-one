@@ -96,6 +96,7 @@ Link
 | F   | T   | F   | F    | T     | T             |
 | F   | F   | T   | F    | F     | T (tautology) |
 > In truth tables, all prime propositions **must be** written in **alphabetical order**
+> Even intermediatory columns need to be included, such as **true**
 
 > **Tautology/Valid Proposition**
 > Compound proposition which is true under all possible assignments of truth values to its prime propositions
@@ -279,6 +280,96 @@ ${}\forall x:\mathbb{N}\bullet x>0{}$ means for all natural number x, x is great
 
 ### Predicate Theorems
 
-| Theorem                       | Proof |
-| ----------------------------- | ----- |
-| ${}\forall x \bullet p(x) {}$ |       |
+| Theorem                                                                                                | Proof         |
+| ------------------------------------------------------------------------------------------------------ | ------------- |
+| ${}\forall x \bullet p(x) \land q(x) \equiv (\forall x \bullet p(x)) \land (\forall x \bullet q(x)){}$ | **Theorem 1** |
+| ${}\exists x \bullet p(x) \lor q(x) \equiv (\exists x \bullet p(x)) \lor (\exists x \bullet q(x)){}$   | **Theorem 2** |
+| ${}\lnot \exists x\bullet p(x) \equiv \forall x \bullet \lnot p(x){}$                                  | **Theorem 3** |
+| ${}\lnot \forall x \bullet p(x) \equiv \exists x \bullet \lnot p(x){}$                                 | **Theorem 4** |
+> **Genuine Variables**
+> Free variable, the universal quantification of which yields a true formula
+
+E.g. ${}x * x = x^2{}$ is true for **all x**
+
+> **Unknown**
+> Free variable, the existential quantification of which yields a true formula
+
+E.g. ${}x+2 = 2x{}$ is only true for **one value of x** 
+
+| Theorem             | Description            |
+| ------------------- | ---------------------- |
+| ${}\forall \_{E}{}$ | **Instantiation**      |
+| ${}\exists \_{E}{}$ | **Instantiation**      |
+| ${}\forall \_{I}{}$ | **Generalization**<br> |
+| ${}\exists \_{I}{}$ | **Specialization**     |
+##### Freeing variables
+It's always ok to free universal quantifiers, since they hold for all values of the variable
+${}\forall x \bullet young(x) {}$ we can free the variable ${}x{}$ 
+${}young(y){}$ can be a genuine variable or an unknown
+${}young(Peter){}$ is a valid conclusion
+
+However, this doesn't work for existential quantifiers
+${}\exists x \bullet young(x){}$
+${}young(y){}$ will be an unknown since it is existential quantification
+${}young(Peter){}$ is not a valid conclusion since we can't guarantee Peter is in the domain of ${}\exists{}$ 
+
+##### Strength of a Claim
+${}\forall{}$ precedes over ${}\exists{}$, and their order matters too. 
+Always eliminate ${}\exists{}$ before ${}\forall{}$
+### Tips for Predicate Proofs
+1. Do not assume property holds for a constant when eliminating existential quantification. 
+	${}\exists x\bullet p(x) \to p(a){}$ where a is a constant is **invalid**
+2. When eliminating ${}\exists{}$, do not instantiate with existing free variable
+	$$
+	\begin{array}{l@{\qquad}r}
+	\forall x \bullet p(x) & \text{Premise} \\
+	\exists x \bullet q(x) & \text{Premise} \\
+	p(y) & \forall \_{E} \\
+	q(z) & \exists \_{E}
+	\end{array}
+	$$
+	is **valid** because we free both ${}y, z{}$ as two separate variables
+3. Do not generalize based on constant or unknown
+	${}p(a) \to \forall x \bullet p(x){}$ where a is a constant is **invalid**
+	${}p(y) \to \forall x \bullet p(x){}$ where y is an unknown is **invalid**
+4. Do not generalize based on eliminating ${}\exists{}$ even if variable is genuine since it might create a **stronger claim** than what we started with. Can think of eliminating ${}\exists{}$ means tying the unknown to the variable, making it unable to generalize
+	$$
+	\begin{array}{l@{\qquad}r}
+	\forall x \bullet \exists y \bullet p(x,y) & \text{Premise}\\
+	\exists y \bullet p(x,y) & \forall \_{E} \\
+	p(x,y) & \exists \_{E} \\
+	\forall x \bullet p(x,y) & \text{Invalid Step}
+	\end{array}
+	$$ 
+5. Within scope of assumption, don't generalise on basis of the variable appearing in assumption	$$
+	\begin{array}{l@{\qquad}r}
+	p(x) & \text{Assumption} \\
+	\forall y \bullet p(y) & \text{Invalid}
+	\end{array}
+	$$
+
+	This is invalid because we are assuming **some** x that has the property p, which is **not all** x
+6. Every instantiation, whether ${}\forall{}$ or ${}\exists{}$ must always be done with a free variable (Basically just don't use the same name)
+7. Binding of new quantified variable through intro of ${}\forall{}$ or ${}\exists{}$ by an unintended quantifier (Also just use a different variable)
+
+#### Proof Technique
+1. Eliminate negation before quantifiers
+2. Eliminate quantifiers
+3. Use logical laws / inference rules
+4. Reintroduce quantifiers
+
+### Mathematical Induction
+#### First Principle of Mathematical Induction
+Let ${}p(k){}$ be the predicate and ${}p(1){}$ the conjecture corresponding to the base case
+${}\text{1. } p(1) \text{ is true}{}$
+${}\text{2. For any } k>1, p(k-1) \text{ is true implies that } p(k) \text{ is true}{}$
+Then,
+${}p(k) \text{ is true for all } k >1{}$
+
+Working:
+1. Base case, ${}n=1{}$
+2. Induction case
+	1. Induction hypothesis: Assume conjecture is true for ${}n=k-1{}$
+	2. Prove that the conjecture is true for ${}n=k{}$
+	3. The conjecture is true for ${}n=k{}$ if its true for ${}n=k-1{}$
+3. Conclusion: Therefore by the 1st Principle of Mathematical Induction, the conjecture is true for all ${}n\geq 1{}$

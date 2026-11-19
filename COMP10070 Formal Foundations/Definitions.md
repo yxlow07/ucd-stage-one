@@ -19,6 +19,9 @@ Most basic type of propositions, basic building blocks which are used to constru
 **Compound propositions**
 Complex expressions constructed using prime propositions
 
+**Language**
+A set (finite or infinite) of sentences, each finite in length and constructed out of a finite set of elements
+
 **Formula**
 Sentence (in this case, in propositional logic) written using the alphabet of the language (*symbols/identifiers*, *punctuation* and *propositional connectives*)
 
@@ -54,3 +57,9 @@ Occurrence of a variable which has been introduced by a quantifier in that formu
 
 **Free variable**
 Occurrence of a variable which does not lie within the scope of any of the quantifiers appearing in that formula
+
+**Genuine Variables**
+Free variable, the universal quantification of which yields a true formula
+
+**Unknown**
+Free variable, the existential quantification of which yields a true formula
