@@ -73,6 +73,7 @@ flowchart LR
 	0 --> |x| 2
 	2 --> |x| 2
 ```
+Transition Matrix
 $$
 \begin{array}{c|c|c|c}
  & 0 & 1 & 2 \\
@@ -80,5 +81,19 @@ $$
 x & 2 & \text{N/A} & 2\\
 y & 1 & 2 & \text{N/A}\\
 z & \text{N/A} & 1 & \text{N/A}
+\end{array}
+$$
+Formal Definition
+$$
+\begin{array}{l}
+Q = \{ 0,1,2 \} \\
+\Sigma = \{x, y, z\} \\
+q_{0} = 0 \\
+F \subseteq Q = \{ 2 \} \\
+\delta(0,y)=1 \\
+\delta(0,x)=2 \\
+\delta(1,z)=1 \\
+\delta(1,y)=2 \\
+\delta(2,x)=2
 \end{array}
 $$
