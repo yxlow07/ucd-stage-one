@@ -59,4 +59,11 @@ stateDiagram-v2
 	2 --> 3 : blue
 ```
 b) Are the following sequences accepted?
-1. red blue blue: Rejecte
+1. red blue blue: Rejected
+2. red blue green: Accepted
+3. red green blue: Accepted
+4. red blue: Accepted
+5. red: Accepted
+6. red green: Accepted
+c) Is the automaton deterministic or non-deterministic?
+
