@@ -4,39 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "5bafd557ca5513f6",
+        "id": "da004e7121cfce77",
         "type": "tabs",
         "children": [
           {
-            "id": "5f7003e24d05aab1",
+            "id": "2850f95cecba7ba8",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 22 Solution.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "W11 Tutorial 22 Solution"
-            }
-          }
-        ]
-      },
-      {
-        "id": "de0a36b004a0857d",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "081804026fbe8f66",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 22.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W11 Tutorial 22"
+              "title": "New tab"
             }
           }
         ]
@@ -101,8 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 339.5,
-    "collapsed": true
+    "width": 339.5
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -210,11 +187,11 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "5f7003e24d05aab1",
+  "active": "2850f95cecba7ba8",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 22 Solution.md",
     "COMP10110 Computer Programming I/Practical/Practical 4/desktop.ini",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 22.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 22 Solution.md",
     "COMP10300 Functional Programming/Practice/COMP10300_practical_questions_with_answers.md",
     "COMP10300 Functional Programming/Practice/COMP10300_practical_questions.md",
     "COMP10300 Functional Programming/Practice/COMP10300_practical_questions_with_answers.md.crdownload",
@@ -234,7 +211,6 @@
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 15 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 14 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 14.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 13.pdf",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 9 Solution.md",
     "Untitled.md",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",

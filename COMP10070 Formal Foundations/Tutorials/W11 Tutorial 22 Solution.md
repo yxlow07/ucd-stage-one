@@ -19,9 +19,9 @@ $$
 =2k^2 \\ \\
 
 \text{Conjecture is true for } n = k \text{ if its true for } n = k-1 \\
-\text{Therefore by the 1st Principle of Mathematical Induction, the conjecture is true for all } n\geq 1
 \end{array}
 $$
+Therefore by the 1st Principle of Mathematical Induction, the conjecture is true for all ${}n \geq 1{}$
 ##### Formal Definition of Deterministic Finite State Automaton
 The finite state automaton is a mathematical model of a system, with discrete inputs and outputs. The system can be in any one of a finite number of internal configurations or states.
 ##### Name each element
