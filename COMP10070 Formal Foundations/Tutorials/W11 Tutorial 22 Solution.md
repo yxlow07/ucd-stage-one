@@ -66,11 +66,10 @@ c) Is the automaton deterministic or non-deterministic?
 Non deterministic. At state 0, if the action is ${}red{}$, the machine can go to either state 1 or state 2. 
 ##### Create finite state automaton
 ```mermaid
-stateDiagram-v2
-	direction LR
-	0 --> 2 : x
-	2 --> 2 : x
-	0 --> 1 : y
-	1 --> 1 : z
-	1 --> 2 : y
+flowchart LR
+	0((0)) --> |y| 1((1))
+	1 --> |z| 1
+	1 --> |y| 2(((2)))
+	0 --> |x| 2
+	2 --> |x| 2
 ```
