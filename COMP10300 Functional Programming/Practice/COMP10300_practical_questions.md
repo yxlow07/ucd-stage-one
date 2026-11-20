@@ -1,5 +1,3 @@
-**COMP10300 Functional Programming 2026-27** — Programming labs 1–10, question text
-
 # Programming lab 1
 
 ## Question 1
