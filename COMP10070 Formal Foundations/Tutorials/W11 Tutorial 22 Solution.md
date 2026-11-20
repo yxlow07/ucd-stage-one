@@ -51,5 +51,9 @@ $$
 ```mermaid
 stateDiagram-v2
 	direction LR
-	0 --> q0
+	0 --> 1 : red
+	0 --> 2 : red
+	1 --> 1 : blue
+	1 --> 3 : freen
+	2 --> 2 : 
 ```
