@@ -51,5 +51,5 @@ $$
 ```mermaid
 stateDiagram-v2
 	direction LR
-	
+	0 --> q0
 ```
