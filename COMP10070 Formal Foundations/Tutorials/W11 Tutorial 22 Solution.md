@@ -74,7 +74,11 @@ flowchart LR
 	2 --> |x| 2
 ```
 $$
-\begin{array}{c|c|c|c|c}
-
+\begin{array}{c|c|c|c}
+ & 0 & 1 & 2 \\
+\hline \\
+x \\
+y \\
+z
 \end{array}
 $$
