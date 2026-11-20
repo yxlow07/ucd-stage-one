@@ -73,3 +73,8 @@ flowchart LR
 	0 --> |x| 2
 	2 --> |x| 2
 ```
+$$
+\begin{array}{c|c|c|c|c}
+
+\end{array}
+$$
