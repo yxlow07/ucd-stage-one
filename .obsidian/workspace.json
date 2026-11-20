@@ -25,12 +25,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "COMP10300 Functional Programming/Practice/COMP10300_practical_questions.md",
+                "file": "COMP10300 Functional Programming/Practice/COMP10300_practical_questions_with_answers.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "COMP10300_practical_questions"
+              "title": "COMP10300_practical_questions_with_answers"
             }
           }
         ],
@@ -238,8 +238,10 @@
   },
   "active": "4487aaef27534fc7",
   "lastOpenFiles": [
-    "COMP10300 Functional Programming/Practice/COMP10300_practical_questions.md.crdownload",
     "COMP10300 Functional Programming/Practice/COMP10300_practical_questions.md",
+    "COMP10300 Functional Programming/Practice/COMP10300_practical_questions_with_answers.md",
+    "COMP10300 Functional Programming/Practice/COMP10300_practical_questions_with_answers.md.crdownload",
+    "COMP10300 Functional Programming/Practice/COMP10300_practical_questions.md.crdownload",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 22.pdf",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20 Solution.md",
     "COMP10070 Formal Foundations/Lectures/W11 L19 Finite State Automaton.pdf",
@@ -258,8 +260,6 @@
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 14 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 14.pdf",
     "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 13.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 12.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 11.pdf",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 9 Solution.md",
     "Untitled.md",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
