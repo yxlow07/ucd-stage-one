@@ -55,5 +55,6 @@ stateDiagram-v2
 	0 --> 2 : red
 	1 --> 1 : blue
 	1 --> 3 : freen
-	2 --> 2 : 
+	2 --> 2 : green
+	2 --> 3 : blue
 ```
