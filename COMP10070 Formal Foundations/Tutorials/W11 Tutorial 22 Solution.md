@@ -76,9 +76,9 @@ flowchart LR
 $$
 \begin{array}{c|c|c|c}
  & 0 & 1 & 2 \\
-\hline \\
-x \\
-y \\
-z
+\hline
+x & 2 & \text{N/A} & 2\\
+y & 1 & 2 & \text{N/A}\\
+z & \text{N/A} & 1 & \text{N/A}
 \end{array}
 $$
