@@ -66,4 +66,4 @@ b) Are the following sequences accepted?
 5. red: Accepted
 6. red green: Accepted
 c) Is the automaton deterministic or non-deterministic?
-
+Non deterministic
