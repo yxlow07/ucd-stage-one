@@ -22,10 +22,8 @@ $$
 \text{Therefore by the 1st Principle of Mathematical Induction, the conjecture is true for all } n\geq 1
 \end{array}
 $$
-
 ##### Formal Definition of Deterministic Finite State Automaton
 The finite state automaton is a mathematical model of a system, with discrete inputs and outputs. The system can be in any one of a finite number of internal configurations or states.
-
 ##### Name each element
 ${}DFSA = <Q, \Sigma, \delta,q_{0}, F>{}$
 1. ${}Q{}$: Finite nonempty set of states, ${}\{ 0,1,2,3,4,5,6,7 \}{}$
@@ -46,7 +44,6 @@ $$
 $$
 4. ${}q_{0}{}$: The initial state, where ${}q_{0} \in Q{}$, ${}\{ 0 \}{}$
 5. ${}F{}$: The set of final states, where ${}F \subseteq Q{}$, ${}\{ 5 \}{}$
-
 ##### Draw finite state automaton
 ```mermaid
 stateDiagram-v2
@@ -66,4 +63,14 @@ b) Are the following sequences accepted?
 5. red: Accepted
 6. red green: Accepted
 c) Is the automaton deterministic or non-deterministic?
-Non deterministic
+Non deterministic. At state 0, if the action is ${}red{}$, the machine can go to either state 1 or state 2. 
+##### Create finite state automaton
+```mermaid
+stateDiagram-v2
+	direction LR
+	0 --> 2 : x
+	2 --> 2 : x
+	0 --> 1 : y
+	1 --> 1 : z
+	1 --> 2 : y
+```
