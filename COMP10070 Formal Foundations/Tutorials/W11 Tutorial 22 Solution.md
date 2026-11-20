@@ -28,8 +28,21 @@ The finite state automaton is a mathematical model of a system, with discrete in
 
 ##### Name each element
 ${}DFSA = <Q, \Sigma, \delta,q_{0}, F>{}$
-1. ${}Q{}$: Finite nonempty set of states
-2. ${}\Sigma{}$: A finite input alphabet
+1. ${}Q{}$: Finite nonempty set of states, ${}\{ 0,1,2,3,4,5,6,7 \}{}$
+2. ${}\Sigma{}$: A finite input alphabet, ${}\{ f,l,i,e,s,t,r,s,p \}{}$
 3. ${}\delta{}$: Mapping from ${}Q \times \Sigma{}$ into ${}Q{}$
-4. ${}q_{0}{}$: The initial state, where ${}q_{0} \in Q{}$
-5. ${}F{}$: The set of final states, where ${}F \subseteq Q{}$
+$$
+\begin{array}{l}
+\delta(0,f)=1 \\
+\delta(0,t)=6 \\
+\delta(0,s)=7 \\
+\delta(1,l)=2 \\
+\delta(2,i)=3 \\
+\delta(3,e)=4 \\
+\delta(4,s)=5 \\
+\delta(6,r)=2  \\
+\delta(7,p)=2
+\end{array}
+$$
+4. ${}q_{0}{}$: The initial state, where ${}q_{0} \in Q{}$, ${}\{ 0 \}{}$
+5. ${}F{}$: The set of final states, where ${}F \subseteq Q{}$, ${}\{ 5 \}{}$

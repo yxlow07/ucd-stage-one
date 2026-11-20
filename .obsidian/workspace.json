@@ -45,7 +45,8 @@
               "title": "W11 Tutorial 20 Solution"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "db894a027d2cabb3",
@@ -236,16 +237,16 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "febb4130385b4b03",
+  "active": "91ee9450a6152d82",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 22.pdf",
+    "COMP10070 Formal Foundations/Lectures/W11 L19 Finite State Automaton.pdf",
+    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 22 Solution.md",
     "COMP10040 Computer Architecture/Lectures/Original Slides/desktop.ini",
-    "COMP10070 Formal Foundations/Lectures/W11 L19 Finite State Automaton.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 22.pdf",
     "COMP10040 Computer Architecture/Practicals/img/desktop.ini",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10040 Computer Architecture/desktop.ini",
-    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20 Solution.md",
     "COMP10070 Formal Foundations/Definitions.md",
     "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 19 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18 Solution.md",
