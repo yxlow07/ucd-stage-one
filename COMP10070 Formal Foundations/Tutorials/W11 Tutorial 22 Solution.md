@@ -46,3 +46,10 @@ $$
 $$
 4. ${}q_{0}{}$: The initial state, where ${}q_{0} \in Q{}$, ${}\{ 0 \}{}$
 5. ${}F{}$: The set of final states, where ${}F \subseteq Q{}$, ${}\{ 5 \}{}$
+
+##### Draw finite state automaton
+```mermaid
+stateDiagram-v2
+	direction LR
+	
+```
