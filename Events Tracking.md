@@ -106,3 +106,7 @@ Audience	Employees(Staff/Faculty), Students
 Category	Research
 More Details	This training session will cover: benefits of publishing research data, how publishing can make your data FAIR, when to publish and when not to publish your data, examples of where to publish data, resources for publishing data
 Link	hub.ucd.ie…
+
+# UCD SU Events (UCDSU)
+Baileys Hot Chocolate Morning and Pizza (Wednesday 25th November 1pm-3pm in the Red Room)
+It’s the Eve of Christmas (Day), and how better to start your day than with a Baileys hot chocolate at 1 in the afternoon? However, if you’re not all “it’s always 5pm somewhere,” there will be non-alcoholic options too!
