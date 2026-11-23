@@ -15,6 +15,8 @@ const events = [
 # Internet Society (NetSoc)
 # Badminton (BadSoc)
 # Engineering Society (EngSoc)
+FESTIVE COFFEE MORNING
+Join us for our Festive Coffee Morning tomorrow, Monday 23rd November at 10:30-11:50am! There’ll be plenty of festive treats to keep you going, plus coffee to get you through whatever deadline is hanging over you this week. It’s the perfect chance to get into the Christmas spirit before exams take over.
 
 # Film & Video Society (FilSoc)
 
