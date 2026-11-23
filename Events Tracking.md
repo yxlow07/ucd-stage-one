@@ -44,5 +44,42 @@ Come for the snacks, stay because you actually need to pass your exams
 📍L0.16, O’Connor Centre for Learning
 
 # Global Events (UCDGlob)
+Hi everyone! 👋
+
+
+We’re bringing our TAP Ambassadors together for a relaxed Training & Social session and we’d love you to join us!
+
+
+📅 Thursday, 26th November
+
+⏰ 12pm–1pm
+
+📍 Location: Room L2.17, O’Connor Centre for Learning, Belfield Campus
+
+🍕 Food and refreshments provided!
+
+
+
+
+Register to attend here
+
+
+Whether you’ve only recently become a TAP Ambassador or you’ve been using the platform for a year or more, this is a great opportunity for us all to get together, connect, share experiences and learn from one another.
+
+Here's what you can look forward to:
+
+💡 Tips & Training: Build on the materials and resources you've already received and pick up some additional tips to help you make the most of TAP
+
+🙋 Ask Away! Have questions about TAP? Not sure about something? Want to find out more? We'll be there to help!
+
+🤝 Meet Other Ambassadors: Get to know fellow students, hear how they're using TAP and share ideas, experiences and best practices
+
+🍴 Food, Refreshments & Chat: Take a break, grab something to eat and enjoy a relaxed opportunity to connect with other ambassadors.
+
+We appreciate that not everyone may be able to make it, but we'd really love to see as many of you there as possible. Whether you're looking to learn something new, ask questions or simply connect with other ambassadors, this is a great opportunity to get together, share experiences and make the most of being part of the TAP Ambassador community.
+
+We hope you can make it and look forward to seeing you there!
+
+UCD Global
 # BSc Comp Sci (BCS)
 ​
