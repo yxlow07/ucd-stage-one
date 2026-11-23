@@ -93,3 +93,16 @@ Contact Email	ucdophthalmology@gmail.com
 Audience	All Welcome (including general public), Students
 Category	Student Societies
 More Details	Join UCD Ophthalmology Society for a delicious charity bake sale in support of Vision Ireland! We’ll be selling a variety of homemade treats, cakes, brownies, cookies and more, with all proceeds going towards supporting Vision Ireland and their incredible work helping people who are blind or vision impaired.,Come along, grab a sweet treat, support a fantastic cause and help us make a difference! Every purchase, big or small, contributes to raising awareness and supporting individuals living with vision impairment.
+
+How to Publish your Research Data
+When	Wednesday, 25 November 2026, 11am – 12:15pm
+Where	Library Link 3 James Joyce Building
+Description	Join this session to be introduced to various aspects of research data sharing and publishing
+UCD Building	James Joyce Library Building
+Room	Library Link 3
+Contact Name	Jade Smith
+Contact Email	jade.smith@ucd.ie
+Audience	Employees(Staff/Faculty), Students
+Category	Research
+More Details	This training session will cover: benefits of publishing research data, how publishing can make your data FAIR, when to publish and when not to publish your data, examples of where to publish data, resources for publishing data
+Link	hub.ucd.ie…
