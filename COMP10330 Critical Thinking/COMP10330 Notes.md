@@ -704,123 +704,49 @@ $$
 - **Cyberbullying & abuse**: Lack of moderation, deepfakes for humiliation/coercion, extortion scams
 - **Information overload**: Hyper-connectivity $\to$ overstimulation, inability to "switch off", climate anxiety, news fatigue
 
-# L14 Complex Systems Failure and Liability
+# L17 Complex Systems Failure and Liability
 ### Accidents, Safety, and Blame
-#### Swiss Cheese Model of Accident Causation (James Reason, 1990)
-- Successive layers of defences (cheese slices), each with holes (weaknesses)
-- **Active failures**: Unsafe acts (e.g. human error)
-- **Latent conditions**: Unsafe conditions located higher up in the system (e.g. short staffing, time pressure, poor equipment, unclear policies)
-	- Can remain **dormant** for a while until **triggered** by an active failure
-> **Accident**: When a hazard aligns with the weaknesses (holes) in all the defences
+#### Swiss Cheese Model (Reason, 1990)
+- Layers of defences, each with holes:
+	- **Active failures**: Unsafe acts (human error)
+	- **Latent conditions**: Unsafe conditions higher up in system (short staffing, time pressure, poor equipment, unclear policies); dormant until triggered by active failure
+> **Accident**: Hazard aligns with holes in all defences $\to$ ask **why the system allowed it**, not **who** did it
 
-- Shifts focus from **who** made the mistake $\to$ **why the system allowed it to happen**
+> *"Change the people without changing the system and the problems will continue."* — Don Norman, 1988
 
-#### Safety and Blame
-> *"The problem is seldom the fault of an individual; it is the fault of the system. **Change the people without changing the system and the problems will continue.**"* — Don Norman, 1988
+#### Blame Culture vs Just Safety Culture
+- **Blame culture** (aviation, healthcare, IT ops): Accidents = personal failures $\to$ punishment
+	- Focus on *who* not *what*; underreporting of incidents & near misses; cycle of fear, secrecy, repeated errors
+- **Just safety culture**: Errors (active failures) mostly caused by systemic issues (latent conditions)
+	- Focus on learning & prevention; open reporting & data sharing; shared responsibility
+	- Asks: Adequate training? Clear procedures? Precise, unambiguous interface feedback?
+	- BUT negligence / reckless behaviour still requires accountability
+- **E.g. Wrong medication**: Nurse picks wrong IV vial $\to$ cardiac arrest $\to$ jailed 5 years for negligence
+	- Investigation: Two different drugs' vials looked alike (shape, size, colour, print) $\to$ hospital reviewed labelling & storage
 
-#### Blame Culture: Fear, Punishment, Concealment
-- Common in **high-stakes industries** (aviation, healthcare, IT operations)
-- Accidents treated as **personal failures**; focus on assigning blame & **punishment**
-- Consequences:
-	- Focus on *who* failed, not *what* failed
-	- **Underreporting** of incidents and near misses
-	- Reinforces cycle of **fear, secrecy, repeated errors**
-
-### Just Safety Culture: Learning from Error
-- Moves away from blame and punishment
-- Recognises most **errors** (active failures) are caused by **systemic issues** (latent conditions)
-- Focus on **learning** from errors and **prevention**
-- BUT **negligence** or reckless behaviour still requires **accountability**
-- **Open reporting** of incidents & near misses encouraged
-- Broad **data sharing** identifies systemic issues $\to$ guides preventive/corrective action:
-	- *Was the training adequate?*
-	- *Were procedures sufficiently clear?*
-	- *Was the interface's feedback precise and unambiguous?*
-- Promotes **shared responsibility** for safety across all levels ("patching the holes in the cheese")
-
-#### Example: Wrong Medication Administration
-- **Blame culture view**: Nurse selects wrong IV vial from dispensing system $\to$ patient cardiac arrest $\to$ nurse blamed, charged with medical negligence, sentenced to **5 years in prison**
-- **Just culture view**: Investigation showed the two vials of entirely different drugs **looked alike** (shape, size, colour, print)
-	- Human error involved, but **label design** & **medication storage system** played a critical role
-	- $\to$ Hospital reviewed its medication labelling & storage practices
-- Question: Who should be held **accountable** for the patient's death?
-
-### Introduction to Liability
+### Liability
 > **Liability**: Legal responsibility for one's acts or omissions
-> - **Civil liability**: Compensation (payment of damages or specific duties)
-> - **Criminal liability**: Punishment (prison sentence)
+> - **Civil**: Compensation (damages, duties); **Criminal**: Punishment (prison)
 
-#### The Problem of Liability
-- Who is **responsible** if something goes wrong? Organisations (companies/agencies), operators & managers, providers, users?
-- Who is liable to **compensate** damage to persons & goods? Organisations, operators & managers, providers?
-- Should anybody be **sanctioned**?
+- Who is responsible / pays / gets sanctioned? Organisations, operators & managers, providers, users?
+- **Organisational**: Boeing 737 MAX: 2018 crash (189 deaths) $\to$ fix started, still flying; 2019 crash (156 deaths) $\to$ grounded, Boeing found guilty of **corporate negligence**
+- **Shared**: Liability distributed across multiple actors (e.g. Grenfell Tower fire, UK 2017)
+- **Socio-technical**: $\text{Institutions (rules, procedures)} \leftrightarrow \text{Technology} \leftrightarrow \text{People (managers, operators, users)}$
+	- Question shifts from *"who committed the error?"* to *"where does responsibility lie?"*
+- **Technological**: Liability needs clear cause-effect, but tech makes causation **diffuse** (code errors, data bias, operator misuse); AI acts without direct human intent
+	- **E.g. Uber self-driving (US, 2018)**: Killed pedestrian; driver distracted + Uber disabled emergency braking + system misclassified pedestrian $\to$ driver got 3 years' probation, **Uber not held accountable**
 
-#### Organisational Liability: Boeing 737 MAX
-- **2018**: First crash, **189 deaths** $\to$ Boeing starts developing a fix, but 737 MAX **still flying**
-- **2019**: Second crash, **156 deaths** $\to$ all 737 MAX **grounded**; Boeing found responsible for **corporate negligence**
+### Liability and Automation
+- Five levels of automation (Burggräf et al., 2018): see L8
+- **Implications**: Tasks delegated to tech; **hybrid agency** (human-machine co-agency); humans as supervisors; complexity & opacity
+> *"The human monitor has been given an impossible task."* — Bainbridge, *Ironies of Automation*, 1983 (if computer decides because human judgement is inadequate, whose decision is accepted?)
 
-#### Shared Liability: Grenfell Tower Fire (UK, 2017)
-- Legal systems increasingly recognise **shared liability**: liability **distributed across multiple actors**
+- **E.g. Self-driving cars**: Accidents from human error (supervising, toggling autonomy wrongly), system failure, connectivity failure $\to$ liability overlaps: driver, owner, manufacturer, infrastructure provider
 
-#### Liability within Socio-technical Systems
-$$
-\text{Institutions (rules, tasks, procedures)} \leftrightarrow \text{Technology (hardware, software)} \leftrightarrow \text{People (managers, operators, users)}
-$$
-- All three interact with each other $\to$ question shifts from *"who committed the error?"* to **"where does responsibility lie?"**
+> **Accountability gap**: Harm occurs but no actor can be clearly/fairly held responsible
+> - Causes: Opacity & poor explainability, distributed design/deployment, no audit trails
 
-#### Technological Liability
-- Liability traditionally relies on **clear cause-and-effect** relationships
-- With technology, causation becomes **diffuse** (e.g. self-driving car accident may involve code errors, data bias, and/or operator misuse)
-- **AI & autonomous systems** challenge existing frameworks: who is accountable when a system acts **without direct human intent**?
-- **Uber self-driving fatality (US, 2018)**:
-	- Test vehicle struck and **killed a pedestrian**
-	- Safety driver distracted + Uber had **disabled automatic emergency braking** + embedded system **misclassified** the pedestrian
-	- $\to$ Safety driver sentenced to **3 years' probation**; **Uber not held accountable**
-
-### Liability and the Challenge of Automation
-#### Five Levels of Automation (Burggräf et al., 2018)
-1. **Human only**: Self-reliant decision-making by one person
-2. **Assisted**: Person supported by assistance systems
-3. **Highly-automated**: Person released from major steps, but may not leave decision fully to system
-4. **Fully automated**: System makes decisions; person may intervene in case of problems
-5. **Autonomous**: No person necessary
-
-#### Implications of Automation
-- **Human role**:
-	- Delegation of tasks from human operators to technology
-	- **Hybrid agency**: Designing human-machine collaboration / co-agency
-	- Humans as **controllers & supervisors**
-- **Machine intelligence & autonomy**: Challenge of **complexity & opacity**
-- How to maintain control, prevent & mitigate failures
-> *"If the computer is being used to make the decisions because human judgement and intuitive reasoning are not adequate in this context, then which of the decisions is to be accepted? **The human monitor has been given an impossible task.**"* — Lisanne Bainbridge, *Ironies of Automation*, 1983
-
-#### Example: Self-driving Cars
-- Driving shared between human & machine (autonomous function may or may not be activated)
-- Sources of accidents:
-	- **Human error**: Driving, failing to supervise, incorrectly activating/deactivating autonomy
-	- **System failure**: Autonomous function malfunctions
-	- **Connectivity failure**: Connection to other vehicles and/or infrastructure fails
-- Liability **overlaps**: Driver, vehicle owner, manufacturer, connection & infrastructure provider
-
-#### The Accountability Gap
-> **Accountability gap**: When harm occurs and no actor can be clearly or fairly held responsible
-
-- Contributing factors:
-	- System **opacity** & poor explainability
-	- **Distributed** design and deployment
-	- Lack of **audit trails**
-- E.g. AI-assisted diagnostic tool fails to detect a tumour
-
-#### Court Cases: Human Defendant vs Machine
-- Case: Clinician charged with criminal negligence argues tumour misdiagnosis resulted from AI system's **failure to communicate its level of uncertainty**
-- Algorithmic systems cannot be **questioned, cross-examined**, or **provide intent** like humans
-- **Opaque / proprietary** systems $\to$ hard to trace how a decision was made or whether it was **fair**
-- Computer scientists increasingly called as **expert witnesses** in court
-
-#### Open Questions (Thimbleby, *Patient Safety: Stories for a Digital World*)
-Who is responsible for:
-- Behaviour of systems humans **cannot fully monitor and control**?
-- Information from automated systems the human **cannot verify**?
-- Operators failing to cope with emergencies involving **degraded automation**?
-- Operators defectively **making up for non-performing** automated systems?
-- Harms from **defective design of human-machine interaction**?
+- **E.g. AI misses tumour**: Clinician charged with negligence argues AI failed to communicate its uncertainty
+	- Machines can't be questioned, cross-examined, or give intent; opaque/proprietary systems hide how/whether decisions were fair
+	- Computer scientists increasingly called as expert witnesses
+- **Open questions** (Thimbleby, *Patient Safety*): Who is responsible for systems humans can't monitor/control, unverifiable automated info, coping with degraded automation, compensating for failing automation, defective HCI design?
