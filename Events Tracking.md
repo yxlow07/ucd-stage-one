@@ -38,6 +38,10 @@ Coffee morning the christmas remix
 Last Coffee Morning in 2026 oh dear! I would say what you guys can get at coffee mornings but after 11 coffee mornings I fear if you dont know by now you either havent read any of Alannah and mine lovely emails or you have bigger things to worry about than a Polsoc cofffe morning. But if you would like to see us before the new year come along like always to the Global lounge for free tea, free coffee, free biscuits and free chats!
 
 # Food Society (FooSoc)
+STUDY AND SNACK
+Come for the snacks, stay because you actually need to pass your exams
+📅 Monday, November 23rd, 17:00 - 19:00
+📍L0.16, O’Connor Centre for Learning
 
 # Global Events (UCDGlob)
 # BSc Comp Sci (BCS)
