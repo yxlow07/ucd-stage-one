@@ -81,6 +81,45 @@ We appreciate that not everyone may be able to make it, but we'd really love to 
 We hope you can make it and look forward to seeing you there!
 
 UCD Global
+
+UCD Global Media Club - November session
+UCD Global Lounge
+Dublin, Dublin
+Tuesday, November 24  •  4 PM - 5 PM
+Overview
+De-stress before exams with Global Media Club! Join interactive group games, learn new skills, and explore media in a relaxed space.
+
+Join Us in the UCD Comhar Programme
+
+Comhar (pronounced Core) is the Irish word for partnership, teamwork, and cooperation. The UCD Comhar Programme offers a dynamic series of cultural experiences and interactive workshops designed to build intercultural competence, personal connections, and global citizenship among all UCD students. Participating in these events helps you navigate a fast-changing, globalised world while giving you the opportunity to earn our programme Certificate of Engagement and credit toward the UCD Advantage Award.
+
+To register for the Comhar Programme, please click this Google Form. 
+
+
+
+Global Media Club – Hands-On Workshop & Cultural Exchange
+
+Take a break from pre-exam stress with an interactive, hands-on Global Media Club session! Co-led by your UCD Global Guides, this workshop focuses on learning a new skill through active group challenges, media-inspired icebreakers, and open discussion. We’ll examine a global theme using short visual and written prompts, giving you a chance to dive into meaningful conversations, bond with fellow students, and recharge in a welcoming, presentation-free environment.
+
+
+
+What You Will Learn From Attending
+
+Apply Hands-On Creative Skills: Participate in interactive team activities and practical exercises designed around global themes.
+Master Low-Stress Collaboration: Work through group prompts and discussions in an inclusive setting that respects your comfort level.
+Expand Global Awareness: Use media prompts as a gateway to explore broader social topics, deepen empathy, and broaden your worldview.
+
+
+Other Sessions You Might Be Interested In
+
+Build your complete professional and intercultural skillset. Don't miss the rest of the Comhar Programme series:
+
+17th November, 4pm - From Comhar to Policy: Shaping UCD's Cultural Life
+
+
+Contact Us With Any Questions
+
+Have a question about the session or the Comhar Programme? Get in touch via email at rachel.nidhugain@ucd.ie
 # BSc Comp Sci (BCS)
 ​
 # UCD Events (UCD)
