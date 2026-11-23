@@ -36,24 +36,6 @@
             }
           }
         ]
-      },
-      {
-        "id": "e71487337f8b06a7",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "5452a05775b8ebb8",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 21.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W11 Tutorial 21"
-            }
-          }
-        ]
       }
     ],
     "direction": "vertical"
