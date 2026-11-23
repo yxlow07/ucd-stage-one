@@ -83,3 +83,13 @@ We hope you can make it and look forward to seeing you there!
 UCD Global
 # BSc Comp Sci (BCS)
 ​
+# UCD Events (UCD)
+Charity Bake Sale
+When	Monday, 23 November 2026, 9am – 1:30pm
+Description	In support of Vision Ireland
+UCD Building	O'Brien Centre for Science
+Contact Name	UCD Ophthalmology Society
+Contact Email	ucdophthalmology@gmail.com
+Audience	All Welcome (including general public), Students
+Category	Student Societies
+More Details	Join UCD Ophthalmology Society for a delicious charity bake sale in support of Vision Ireland! We’ll be selling a variety of homemade treats, cakes, brownies, cookies and more, with all proceeds going towards supporting Vision Ireland and their incredible work helping people who are blind or vision impaired.,Come along, grab a sweet treat, support a fantastic cause and help us make a difference! Every purchase, big or small, contributes to raising awareness and supporting individuals living with vision impairment.
