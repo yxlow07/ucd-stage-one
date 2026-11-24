@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "40d0a32b326c71cd",
+        "id": "490274e2d2ac5712",
         "type": "tabs",
         "children": [
           {
-            "id": "1c605c9a3292d448",
+            "id": "c8ead2df93cea4ba",
             "type": "leaf",
             "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10300 Functional Programming/MIT Scheme Reference Manual.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "MIT Scheme Reference Manual"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -189,8 +187,10 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "fe99b494f8e2b07d",
+  "active": "c8ead2df93cea4ba",
   "lastOpenFiles": [
+    "TODO List.md",
+    "COMP10300 Functional Programming/MIT Scheme Reference Manual.pdf",
     "COMP10070 Formal Foundations/Lectures/W12 L21 Regular Expressions.pdf",
     "COMP10070 Formal Foundations/Lectures/W12 L20 Finite State Automata 2.pdf",
     "COMP10330 Critical Thinking/Lectures/W11 L17 Complex systems failure and accountability.pdf",
@@ -201,11 +201,9 @@
     "COMP10110 Computer Programming I/Practical/Practical 2/desktop.ini",
     "COMP10300 Functional Programming/Lectures/desktop.ini",
     "COMP10070 Formal Foundations/desktop.ini",
-    "desktop.ini",
     "Events Tracking.md",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 21 Solution.md",
-    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 21.pdf",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 22 Solution.md",
     "COMP10300 Functional Programming/Practice/COMP10300_practical_questions_with_answers.md",
     "COMP10300 Functional Programming/Practice/COMP10300_practical_questions.md",
@@ -230,7 +228,6 @@
     "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 12 Solution.md",
     "img/Pasted image 20261019140451.png",
     "img/Pasted image 20261012003525.png",
-    "TODO List.md",
     "Workout.md",
     "COMP10070 Formal Foundations/Tutorials/img/Pasted image 20261017205104.png",
     "COMP10070 Formal Foundations/Tutorials/img/Pasted image 20261017205102.png",
