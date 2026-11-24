@@ -11,10 +11,12 @@
             "id": "c8ead2df93cea4ba",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "vscode-editor",
+              "state": {
+                "file": "COMP10110 Computer Programming I/Practical/Practical 10/main.c"
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "main"
             }
           }
         ]
@@ -189,6 +191,11 @@
   },
   "active": "c8ead2df93cea4ba",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/Practical/Practical 3/desktop.ini",
+    "Societies/Netsoc/desktop.ini",
+    "MATH10200 Matrix Algebra/img/desktop.ini",
+    "COMP10040 Computer Architecture/Lectures/desktop.ini",
+    "desktop.ini",
     "TODO List.md",
     "COMP10300 Functional Programming/MIT Scheme Reference Manual.pdf",
     "COMP10070 Formal Foundations/Lectures/W12 L21 Regular Expressions.pdf",
@@ -197,10 +204,6 @@
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "COMP10330 Critical Thinking/Practicals/~WRL1502.tmp",
     "COMP10330 Critical Thinking/Practicals/~WRD1408.tmp",
-    "COMP10070 Formal Foundations/Lectures/desktop.ini",
-    "COMP10110 Computer Programming I/Practical/Practical 2/desktop.ini",
-    "COMP10300 Functional Programming/Lectures/desktop.ini",
-    "COMP10070 Formal Foundations/desktop.ini",
     "Events Tracking.md",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 21 Solution.md",
