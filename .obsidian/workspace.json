@@ -4,19 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "490274e2d2ac5712",
+        "id": "3409129ddc41de44",
         "type": "tabs",
         "children": [
           {
-            "id": "c8ead2df93cea4ba",
+            "id": "2d28705318783944",
             "type": "leaf",
             "state": {
-              "type": "vscode-editor",
+              "type": "pdf",
               "state": {
-                "file": "COMP10110 Computer Programming I/Practical/Practical 10/main.c"
+                "file": "MATH10200 Matrix Algebra/Lectures/W10 Cramers' Rule and SLEs.pdf"
               },
-              "icon": "lucide-file",
-              "title": "main"
+              "icon": "lucide-file-text",
+              "title": "W10 Cramers' Rule and SLEs"
             }
           }
         ]
@@ -189,8 +189,9 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "c8ead2df93cea4ba",
+  "active": "2d28705318783944",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/Practical/Practical 10/main.c",
     "COMP10110 Computer Programming I/Practical/Practical 3/desktop.ini",
     "Societies/Netsoc/desktop.ini",
     "MATH10200 Matrix Algebra/img/desktop.ini",
@@ -203,7 +204,6 @@
     "COMP10330 Critical Thinking/Lectures/W11 L17 Complex systems failure and accountability.pdf",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "COMP10330 Critical Thinking/Practicals/~WRL1502.tmp",
-    "COMP10330 Critical Thinking/Practicals/~WRD1408.tmp",
     "Events Tracking.md",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 21 Solution.md",
