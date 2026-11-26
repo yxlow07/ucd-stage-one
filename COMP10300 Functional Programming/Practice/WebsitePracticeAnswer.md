@@ -6,18 +6,18 @@ Tests are written `expression ;=> expected result`. The site prints fractions as
 
 ## Contents
 
-- [Final 15 Exam Revision Questions](#final-15-exam-revision-questions) (15)
-- [Level 1 · Easy](#level-1--easy) (30)
-- [Level 2 · Easy–Mid](#level-2--easymid) (31)
-- [Level 3 · Mid](#level-3--mid) (31)
-- [Level 4 · Mid–Hard](#level-4--midhard) (50)
-- [Level 5 · Hard](#level-5--hard) (30)
-- [Level 6 · Very Hard](#level-6--very-hard) (30)
-- [Q3 Exam Prac](#q3-exam-prac) (10)
-- [The House](#the-house) (10)
-- [Map, Apply & Variable Arguments](#map-apply--variable-arguments) (87)
-- [Scope & Closures](#scope--closures) (12)
-- [From the Lectures](#from-the-lectures) (9)
+- [[#Final 15 Exam Revision Questions]] (15)
+- [[#Level 1 · Easy]] (30)
+- [[#Level 2 · Easy–Mid]] (31)
+- [[#Level 3 · Mid]] (31)
+- [[#Level 4 · Mid–Hard]] (50)
+- [[#Level 5 · Hard]] (30)
+- [[#Level 6 · Very Hard]] (30)
+- [[#Q3 Exam Prac]] (10)
+- [[#The House]] (10)
+- [[#Map, Apply & Variable Arguments]] (87)
+- [[#Scope & Closures]] (12)
+- [[#From the Lectures]] (9)
 
 ---
 
