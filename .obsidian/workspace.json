@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 339.5
+    "width": 339.5,
+    "collapsed": true
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -99,7 +100,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "COMP10110 Computer Programming I/COMP10110 Notes.md",
+                "file": "COMP10300 Functional Programming/Practice/SchemeExamNotes.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -167,13 +168,23 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "d7fa7d87c2208b04",
+            "type": "leaf",
+            "state": {
+              "type": "copilot-agent-chat-view",
+              "state": {},
+              "icon": "copilot-agent",
+              "title": "Copilot Chat"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 425.833251953125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -192,8 +203,11 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "fe99b494f8e2b07d",
+  "active": "d7fa7d87c2208b04",
   "lastOpenFiles": [
+    "copilot/copilot-conversations/desktop.ini",
+    "copilot/copilot-conversations/agent__How_would_set!_be_used@20261126_020212.md",
+    "copilot/copilot-conversations",
     "copilot/skills/obsidian-markdown/SKILL.md",
     "copilot/skills/obsidian-markdown/LICENSE",
     "copilot/skills/obsidian-markdown/references/PROPERTIES.md",
@@ -213,7 +227,6 @@
     "COMP10300 Functional Programming/Practice/Practical Solutions.md",
     "COMP10300 Functional Programming/Practice/Practical Questions.md",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
-    "MATH10200 Matrix Algebra/Lectures/W10 Cramers' Rule and SLEs.pdf",
     "TODO List.md",
     "Events Tracking.md",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20 Solution.md",
@@ -228,8 +241,6 @@
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 15 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 14 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 9 Solution.md",
-    "Untitled.md",
-    "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10110 Computer Programming I/img/Pasted image 20261029151606.png",
     "COMP10110 Computer Programming I/img/Pasted image 20261028162414.png",
     "COMP10110 Computer Programming I/ASCII Character Codes.png",
