@@ -7,7 +7,7 @@ topic: "How would set! be used?"
 model: '{"baseModelId":"sonnet","effort":"low"}'
 tags:
   - copilot-conversation
-usage: '{"usedTokens":46438,"contextWindow":1000000,"inputTokens":4,"outputTokens":5,"cacheReadTokens":45668,"cacheWriteTokens":761,"updatedAt":1795659213115}'
+usage: '{"usedTokens":47113,"contextWindow":1000000,"inputTokens":4,"outputTokens":5,"cacheReadTokens":46429,"cacheWriteTokens":675,"updatedAt":1795660089478}'
 ---
 
 **user**: How would set! be used?
@@ -168,3 +168,50 @@ Most exam answers would prefer an accumulator parameter, with no `set!` at all:
 
 Both give the same result. Use `set!` if the question asks for mutation or state, for example "write a function that tracks how many times it's been called". For plain counting, the accumulator version is cleaner and easier to reason about.
 [Timestamp: 2026/11/26 02:13:27]
+
+**user**: What is identity checks?
+<!-- copilot-message {"notes":["COMP10300 Functional Programming/Practice/SchemeExamNotes.md"]} -->
+[Timestamp: 2026/11/26 02:28:03]
+
+**ai**: In Scheme, an identity check asks whether two things are the same object in memory, not just whether they look equal. Scheme has three levels of equality.
+
+| Predicate | Checks | Example |
+|---|---|---|
+| `eq?` | Identity (same object or pointer) | `(eq? 'a 'a)` → `#t` |
+| `eqv?` | Identity, plus same-value numbers and characters | `(eqv? 2.5 2.5)` → `#t` |
+| `equal?` | Structural equality (same contents) | `(equal? '(1 2) '(1 2))` → `#t` |
+| `=` | Numeric value only | `(= 2 2.0)` → `#t` |
+
+**Where `eq?` differs from `equal?`**
+
+```scheme
+(define a (list 1 2 3))
+(define b (list 1 2 3))
+(define c a)
+
+(equal? a b)  ; #t  - same contents
+(eq? a b)     ; #f  - two separate lists in memory
+(eq? a c)     ; #t  - c points at the very same list
+```
+
+`a` and `b` were built by separate `list` calls, so they are two different objects that happen to look the same. `c` is just another name for `a`.
+
+**Why it matters with mutation**
+Identity is what makes `set-car!` and `set-cdr!` tricky:
+
+```scheme
+(set-car! a 99)
+a  ; (99 2 3)
+c  ; (99 2 3)  - changed too, same object
+b  ; (1 2 3)   - unaffected
+```
+
+Because `a` and `c` are identical, mutating one changes the other. `b` is only equal to `a`, not identical to it, so it is unaffected.
+
+**When to use which**
+- Use `eq?` for symbols, and to ask "is this the very same object?" (for example, `(eq? m 'withdraw)` in the account example).
+- Use `equal?` to compare lists or strings by content.
+- Don't use `eq?` on numbers or strings. The result isn't guaranteed. `(eq? 1000000 1000000)` may be `#f` in some implementations.
+
+If your notes use "identity checks" in a more specific way, tell me which section and I'll match it.
+[Timestamp: 2026/11/26 02:28:03]

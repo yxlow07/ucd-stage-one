@@ -67,7 +67,17 @@ Note:
 - `cons` will always treat front argument as a **singular element**
 ### Predicates
 
-`null?` (empty list) · `list?` (is a proper list, true for `'()`) · `pair?` (non-empty list) · `number?` · `symbol?` · `procedure?` · `even?` `odd?` `zero?` `positive?` `negative?`
+`null?` (empty list) 
+`list?` (is a proper list, true for `'()`) 
+`pair?` (non-empty list) 
+`number?`
+`symbol?`
+`procedure?` 
+`even?` 
+`odd?` 
+`zero?`
+`positive?` 
+`negative?`
 
 Equality: `=` for numbers only · `equal?` for anything, including lists (the safe default) · `eq?`/`eqv?` are identity checks; avoid them.
 
