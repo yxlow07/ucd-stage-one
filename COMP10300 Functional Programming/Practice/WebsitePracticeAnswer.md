@@ -43,7 +43,7 @@ None of them are recursive. (Same as Lab 9 Question 1 on Moodle.)
 (map whatIsThis '(4 6 8 5 7 9) )     ;=> (3 5 7 6 8 10)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define addAnA
@@ -77,7 +77,7 @@ Also write `evenList?`, which returns `#t` if a list has an even number of eleme
 (howMany evenList? '())                     ;=> (0 0)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define howMany
@@ -105,7 +105,7 @@ Write `average`, which takes AS MANY ARGUMENTS as the caller wants and returns t
 
 **Not allowed:** `foldl`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; (lambda args ...) with no brackets: args is a list of all the arguments
@@ -127,7 +127,7 @@ Write `power`, which takes AS MANY ARGUMENTS as the caller wants and returns the
 (power 7)      ;=> 7
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define power
@@ -154,7 +154,7 @@ Write `pickOne`, which takes AS MANY ARGUMENTS as the caller wants and returns o
 ;=> 3
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define pickOne
@@ -189,7 +189,7 @@ The returned function has to remember `forEven` and `forOdd` after `byParity` ha
 ;=> (3 10 5)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define byParity
@@ -226,7 +226,7 @@ With one thing, it's lab 9's addAnA:
 ;=> ((a a 1) (a a))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define prefixWith
@@ -264,7 +264,7 @@ With n = 2 it's lab 9's duplicate:
 
 **Not allowed:** `make-list`, `build-list`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; helper: a list of k copies of x
@@ -310,7 +310,7 @@ With a function that changes nothing, it's lab 10's average:
 
 **Not allowed:** `foldl`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define averageWith
@@ -345,7 +345,7 @@ It has to pick again on **every** call, not once when the function is made.
 ;=> 3
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define chooser
@@ -372,7 +372,7 @@ It's lab 9's howMany, except the test is remembered and the values come as separ
 (let ((t (tally symbol?))) (list (t 'a 1 'b) (t 2)))  ;=> ((2 1) (0 1))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define tally
@@ -405,7 +405,7 @@ It's lab 9's howMany, except the test is remembered and the values come as separ
 ;=> ((2 1) (0 1))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define howManyEach
@@ -434,7 +434,7 @@ It's lab 9's howMany, except the test is remembered and the values come as separ
 (let ((f (relativeTo 1 2 3 4 5))) (list (f 3) (f 8)))  ;=> (0 5)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define relativeTo
@@ -475,7 +475,7 @@ With `expt` and 1, it's lab 10's power:
 
 **Not allowed:** `foldl`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define foldArgs
@@ -518,7 +518,7 @@ Two functions made by `runningTally` keep **separate** totals. You need `set!` (
 ;=> ((2 0) (0 1))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define runningTally
@@ -551,7 +551,7 @@ Write `sumList`, which takes a list of numbers `L` and returns their sum.
 
 **Not allowed:** `apply`, `foldl`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define sumList
@@ -577,7 +577,7 @@ Write `countOf`, which returns how many times `X` appears in the list `L`.
 
 **Not allowed:** `count`, `filter`, `foldl`, `foldr`, `remove*`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define countOf
@@ -602,7 +602,7 @@ Write `myLast`, which returns the last element of a **non-empty** list `L`.
 
 **Not allowed:** `last`, `reverse`, `last-pair`, `take-right`, `list-ref`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define myLast
@@ -626,7 +626,7 @@ Write `doubleAll`, which takes a list of numbers and returns a new list with eve
 
 **Not allowed:** `map`, `foldr`, `foldl`, `append-map`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define doubleAll
@@ -650,7 +650,7 @@ Write `removeAll`, which returns `L` with every occurrence of `X` removed. Every
 
 **Not allowed:** `filter`, `remove`, `remove*`, `remq*`, `remv*`, `filter-not`, `foldr`, `foldl`, `remq`, `remv`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define removeAll
@@ -675,7 +675,7 @@ Write `isMember`, which returns `#t` if `X` appears in `L` and `#f` otherwise.
 
 **Not allowed:** `member`, `memq`, `memv`, `memf`, `findf`, `index-of`, `ormap`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define isMember
@@ -700,7 +700,7 @@ Write `countDown`, which takes a whole number `N ≥ 0` and returns the list `(N
 
 **Not allowed:** `range`, `build-list`, `inclusive-range`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define countDown
@@ -722,7 +722,7 @@ Write `sumDigits`, which takes a whole number `N ≥ 0` and returns the sum of i
 (sumDigits 1009)  ;=> 10
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define sumDigits
@@ -747,7 +747,7 @@ Write `myNth`, which returns the element at position `N` of `L`, counting from 0
 
 **Not allowed:** `list-ref`, `list-tail`, `drop`, `take`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define myNth
@@ -772,7 +772,7 @@ Write `allEven`, which returns `#t` if every number in `L` is even, and `#f` oth
 
 **Not allowed:** `andmap`, `filter`, `count`, `ormap`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define allEven
@@ -797,7 +797,7 @@ Write `productList`, which returns the product of all the numbers in `L`.
 
 **Not allowed:** `foldr`, `foldl`, `apply`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define productList
@@ -821,7 +821,7 @@ Write `countEvens`, which returns how many even numbers are in `L`.
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `count`, `filter`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define countEvens
@@ -846,7 +846,7 @@ Write `myLength`, which returns how many elements are in `L`. The built-in `leng
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `length`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define myLength
@@ -870,7 +870,7 @@ Write `addOneAll`, which returns a new list with 1 added to every number in `L`.
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `map`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define addOneAll
@@ -892,7 +892,7 @@ Write `sumTo`, which takes a whole number `N ≥ 0` and returns 1 + 2 + … + N.
 (sumTo 10)  ;=> 55
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define sumTo
@@ -914,7 +914,7 @@ Write `factorial`, which takes a whole number `N ≥ 0` and returns N! = 1 × 2 
 (factorial 10)  ;=> 3628800
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define factorial
@@ -938,7 +938,7 @@ Write `power`, which returns `B` raised to the whole-number power `E ≥ 0`. The
 
 **Not allowed:** `expt`, `exp`, `sqr`, `apply`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define power
@@ -962,7 +962,7 @@ Write `countZeros`, which returns how many times the number 0 appears in `L`.
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `count`, `filter`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define countZeros
@@ -987,7 +987,7 @@ Write `negateAll`, which returns a new list where every number in `L` has its si
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `map`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define negateAll
@@ -1011,7 +1011,7 @@ Write `allPositive`, which returns `#t` if every number in `L` is greater than 0
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `andmap`, `every`, `filter`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define allPositive
@@ -1036,7 +1036,7 @@ Write `anyNegative`, which returns `#t` if at least one number in `L` is less th
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `ormap`, `any`, `filter`, `memf`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define anyNegative
@@ -1061,7 +1061,7 @@ Write `squareEach`, which returns a new list containing the square of every numb
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `map`, `sqr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define squareEach
@@ -1085,7 +1085,7 @@ Write `removeFirst`, which returns `L` with only the **first** occurrence of `X`
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `remove`, `remq`, `remv`, `filter`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define removeFirst
@@ -1110,7 +1110,7 @@ Write `secondLast`, which returns the second-to-last element of `L`. `L` always 
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `list-ref`, `reverse`, `last`, `take-right`, `drop-right`, `length`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define secondLast
@@ -1134,7 +1134,7 @@ Write `repeatN`, which returns a list containing `N` copies of `X` (`N ≥ 0`).
 
 **Not allowed:** `make-list`, `build-list`, `apply`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define repeatN
@@ -1158,7 +1158,7 @@ Write `sumOdds`, which returns the sum of the odd numbers in `L`.
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `filter`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define sumOdds
@@ -1183,7 +1183,7 @@ Write `countAbove`, which returns how many numbers in `L` are strictly greater t
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `count`, `filter`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define countAbove
@@ -1208,7 +1208,7 @@ Write `keepPositives`, which returns a list of just the numbers in `L` that are 
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `filter`, `remove`, `filter-not`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define keepPositives
@@ -1233,7 +1233,7 @@ Write `digitCount`, which takes a whole number `N ≥ 0` and returns how many di
 
 **Not allowed:** `number->string`, `string-length`, `log`, `apply`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define digitCount
@@ -1257,7 +1257,7 @@ Write `multiplyAll`, which returns a new list where every number in `L` is multi
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `map`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define multiplyAll
@@ -1285,7 +1285,7 @@ Write `replaceAll`, which returns `L` with every `Old` replaced by `New`.
 
 **Not allowed:** `map`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define replaceAll
@@ -1310,7 +1310,7 @@ Write `myAppend`, which joins two lists: all of `A`, followed by all of `B`. The
 
 **Not allowed:** `append`, `reverse`, `append*`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define myAppend
@@ -1334,7 +1334,7 @@ Write `myAppend`, which joins two lists: all of `A`, followed by all of `B`. The
 
 **Not allowed:** `map`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define addPairs
@@ -1357,7 +1357,7 @@ Write `everyOther`, which keeps the elements at positions 0, 2, 4, … of `L` an
 (everyOther '(z))          ;=> (z)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define everyOther
@@ -1382,7 +1382,7 @@ Write `insertAfter`, which returns `L` with `Y` inserted right after every occur
 
 **Not allowed:** `append-map`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define insertAfter
@@ -1408,7 +1408,7 @@ Write `maxList`, which returns the largest number in a **non-empty** list. The b
 
 **Not allowed:** `max`, `apply`, `sort`, `argmax`, `argmin`, `foldl`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define maxList
@@ -1433,7 +1433,7 @@ Write `maxList`, which returns the largest number in a **non-empty** list. The b
 
 **Not allowed:** `count`, `filter`, `filter-not`, `foldl`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define countNumbers
@@ -1458,7 +1458,7 @@ Write `makeRange`, which takes whole numbers `A ≤ B` and returns the list `(A 
 
 **Not allowed:** `range`, `build-list`, `inclusive-range`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define makeRange
@@ -1482,7 +1482,7 @@ Write `stutter`, which repeats every element of `L` twice in a row.
 
 **Not allowed:** `append-map`, `foldr`, `map`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define stutter
@@ -1507,7 +1507,7 @@ Write `indexOf`, which returns the position (counting from 0) of the **first** `
 
 **Not allowed:** `index-of`, `indexes-of`, `member`, `memf`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define indexOf
@@ -1534,7 +1534,7 @@ Write `listEqual`, which returns `#t` if the number lists `A` and `B` have the s
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `equal?`, `eqv?`, `eq?`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define listEqual
@@ -1561,7 +1561,7 @@ Write `isPrefix`, which returns `#t` if `A` is a prefix of `B`: `B` starts with 
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `take`, `list-prefix?`, `string-prefix?`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define isPrefix
@@ -1587,7 +1587,7 @@ Write `takeN`, which returns the first `N` elements of `L`. If `L` has fewer tha
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `take`, `list-head`, `drop`, `list-tail`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define takeN
@@ -1611,7 +1611,7 @@ Write `dropN`, which returns `L` without its first `N` elements. If `L` has fewe
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `drop`, `list-tail`, `take`, `list-ref`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define dropN
@@ -1637,7 +1637,7 @@ Write `lastIndexOf`, which returns the position (starting at 0) of the **last** 
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `index-of`, `indexes-of`, `list-index`, `reverse`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define lastIndexOf
@@ -1664,7 +1664,7 @@ Write `mergeSorted`, which takes two lists of numbers, each sorted from smallest
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `sort`, `merge`, `append`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define mergeSorted
@@ -1690,7 +1690,7 @@ Write `compress`, which collapses every run of consecutive equal elements in `L`
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `remove-duplicates`, `group-by`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define compress
@@ -1715,7 +1715,7 @@ Write `dotProduct`, which takes two number lists of the same length and returns 
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `map`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define dotProduct
@@ -1740,7 +1740,7 @@ Write `countMatches`, which returns how many positions hold the same element in 
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `count`, `map`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define countMatches
@@ -1765,7 +1765,7 @@ Write `rotateLeft`, which moves the first element of `L` to the end. An empty li
 
 **Not allowed:** `reverse`, `last`, `rotate`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define rotateLeft
@@ -1790,7 +1790,7 @@ Write `elementAfter`, which returns the element right after the first `X` in `L`
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `member`, `memq`, `memv`, `index-of`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define elementAfter
@@ -1817,7 +1817,7 @@ Write `countRuns`, which returns how many runs of consecutive equal elements the
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `group-by`, `remove-duplicates`, `length`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define countRuns
@@ -1844,7 +1844,7 @@ Write `isSorted`, which returns `#t` if the numbers in `L` never go down (each i
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `sort`, `sorted?`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define isSorted
@@ -1870,7 +1870,7 @@ Write `isSorted`, which returns `#t` if the numbers in `L` never go down (each i
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `sort`, `append`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define insertSorted
@@ -1896,7 +1896,7 @@ Write `firstDifference`, which returns the first position (starting at 0) where 
 
 **Not allowed:** `foldr`, `foldl`, `apply`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define firstDifference
@@ -1923,7 +1923,7 @@ Write `replaceNth`, which returns `L` with the element at position `N` (starting
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `list-set`, `list-update`, `list-ref`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define replaceNth
@@ -1948,7 +1948,7 @@ Write `removeNth`, which returns `L` without the element at position `N` (starti
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `list-ref`, `drop`, `take`, `remove`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define removeNth
@@ -1973,7 +1973,7 @@ Write `sumUntilZero`, which adds up the numbers in `L` from the start, stopping 
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `takef`, `take-while`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define sumUntilZero
@@ -1998,7 +1998,7 @@ Write `pairwiseMax`, which returns a list of the larger of each pair of matching
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `map`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define pairwiseMax
@@ -2024,7 +2024,7 @@ Write `compareLengths`, which returns the symbol `shorter` if `A` has fewer elem
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `length`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define compareLengths
@@ -2049,7 +2049,7 @@ Write `countConsecutive`, which counts how many times an element of `L` is immed
 (countConsecutive '(x))                  ;=> 0
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define countConsecutive
@@ -2078,7 +2078,7 @@ Write `revAcc`, which reverses a list. Both `reverse` and `append` are off-limit
 
 **Not allowed:** `reverse`, `append`, `foldl`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define revHelp                          ; acc = what's been reversed so far
@@ -2107,7 +2107,7 @@ Write `revAcc`, which reverses a list. Both `reverse` and `append` are off-limit
 
 **Not allowed:** `apply`, `foldl`, `foldr`, `string->number`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define toNum                            ; acc = number built so far
@@ -2136,7 +2136,7 @@ Write `deepCount`, which counts how many times the symbol or number `X` appears 
 
 **Not allowed:** `flatten`, `count`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define deepCount
@@ -2168,7 +2168,7 @@ Write `maxDepth`, which measures how deeply a list is nested:
 
 **Not allowed:** `flatten`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define maxDepth
@@ -2192,7 +2192,7 @@ Write `longestRun`, which returns the length of the longest run of equal element
 (longestRun '(1 1 2 1 1 1))  ;=> 3
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define runLength                        ; length of the run at the front
@@ -2226,7 +2226,7 @@ Write `interleave`, which alternates elements from `A` and `B`, starting with `A
 (interleave '() '(y z))         ;=> (y z)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define interleave
@@ -2251,7 +2251,7 @@ Write `dedup`, which removes duplicates from `L`, keeping only the **last** occu
 
 **Not allowed:** `member`, `memq`, `remove-duplicates`, `memv`, `memf`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define isIn
@@ -2282,7 +2282,7 @@ Write `splitEvenOdd`, which returns a list of two lists: the even numbers of `L`
 
 **Not allowed:** `filter`, `filter-not`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define splitEvenOdd
@@ -2309,7 +2309,7 @@ Write `zip`, which pairs up elements of `A` and `B` by position, as 2-element li
 
 **Not allowed:** `map`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define zip
@@ -2334,7 +2334,7 @@ Write `zip`, which pairs up elements of `A` and `B` by position, as 2-element li
 
 **Not allowed:** `assoc`, `assq`, `assv`, `assf`, `findf`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define lookup
@@ -2360,7 +2360,7 @@ So `(alternateSum '(5 3 8))` is 5 − 3 + 8 = 10.
 (alternateSum '(1 1 1 1 1))  ;=> 1
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; a - (b - (c - ...)) flips the sign each step: a - b + c - ...
@@ -2384,7 +2384,7 @@ Write `pairUp`, which groups `L` into 2-element lists, taking the elements two a
 (pairUp '((1) 2 3 (4)))  ;=> (((1) 2) (3 (4)))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define pairUp
@@ -2408,7 +2408,7 @@ Write `cumulative`, which returns the running totals of a list of numbers: each 
 (cumulative '(0 0 7))    ;=> (0 0 7)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define runningFrom                      ; total = sum of everything before L
@@ -2438,7 +2438,7 @@ Write `listDiff`, which returns the elements of `A` that do **not** appear anywh
 
 **Not allowed:** `member`, `memq`, `memv`, `remove*`, `filter`, `filter-not`, `remove`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define isIn
@@ -2471,7 +2471,7 @@ Write `isPalindrome`, which returns `#t` if `L` reads the same forwards and back
 
 **Not allowed:** `reverse`, `foldl`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define revHelp
@@ -2500,7 +2500,7 @@ Write `splitAt`, which returns a list of two lists: the first `N` elements of `L
 
 **Not allowed:** `take`, `drop`, `list-tail`, `take-right`, `drop-right`, `split-at`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define splitAt
@@ -2526,7 +2526,7 @@ Write `splitAt`, which returns a list of two lists: the first `N` elements of `L
 
 **Not allowed:** `argmin`, `argmax`, `sort`, `apply`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define minMax
@@ -2553,7 +2553,7 @@ Write `flattenOnce`, which removes exactly **one** level of nesting: every eleme
 
 **Not allowed:** `flatten`, `append*`, `apply`, `append-map`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define flattenOnce
@@ -2579,7 +2579,7 @@ Write `flattenOnce`, which removes exactly **one** level of nesting: every eleme
 
 **Not allowed:** `flatten`, `apply`, `argmax`, `sort`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define biggestIn                        ; a number, or the deepMax of a list
@@ -2608,7 +2608,7 @@ Write `flattenOnce`, which removes exactly **one** level of nesting: every eleme
 
 **Not allowed:** `assoc`, `assq`, `assv`, `list-set`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define updateKey
@@ -2634,7 +2634,7 @@ Write `flattenOnce`, which removes exactly **one** level of nesting: every eleme
 
 **Not allowed:** `take`, `drop`, `list-tail`, `split-at`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define firstN
@@ -2669,7 +2669,7 @@ Write `flattenOnce`, which removes exactly **one** level of nesting: every eleme
 
 **Not allowed:** `assoc`, `assq`, `assv`, `hash-update!`, `hash-set!`, `make-hash`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; add n to key's total in the table; a new key goes at the end
@@ -2705,7 +2705,7 @@ Write `flatten`, which returns a flat list of all the non-list elements of `L`, 
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `flatten`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define flatten
@@ -2730,7 +2730,7 @@ Write `deepSum`, which returns the sum of all the numbers in `L`, however deeply
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `flatten`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define deepSum
@@ -2755,7 +2755,7 @@ Write `countAtoms`, which returns how many non-list elements are in `L`, at any 
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `flatten`, `length`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define countAtoms
@@ -2780,7 +2780,7 @@ Write `frequencies`, which returns a list of `(element count)` pairs, one for ea
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `count`, `group-by`, `remove*`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define bump                             ; add 1 to x's count (new x goes at the end)
@@ -2815,7 +2815,7 @@ Write `mostFrequent`, which returns the element that appears most often in the n
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `count`, `argmax`, `sort`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define bump
@@ -2857,7 +2857,7 @@ Write `encodeRuns`, which turns each run of consecutive equal elements in `L` in
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `group-by`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define runLength
@@ -2894,7 +2894,7 @@ Write `removeDeep`, which returns `L` with every occurrence of the atom `X` remo
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `remove*`, `filter`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define removeDeep
@@ -2920,7 +2920,7 @@ Write `unzip`, which takes a list of two-element lists and returns a list of two
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `map`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define unzip
@@ -2945,7 +2945,7 @@ Write `longest`, which takes a list of lists and returns the longest one. If sev
 (longest '(() ()))                                  ;=> ()
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define longest
@@ -2974,7 +2974,7 @@ Write `myMap`, which returns a new list where every element of `L` has had the f
 
 **Not allowed:** `map`, `for-each`, `append-map`, `filter-map`, `foldr`, `foldl`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define myMap
@@ -2998,7 +2998,7 @@ Write `myFilter`, which returns the elements of `L` for which `(P element)` is t
 
 **Not allowed:** `filter`, `remove`, `filter-not`, `filter-map`, `remf`, `foldr`, `foldl`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define myFilter
@@ -3024,7 +3024,7 @@ Write `anyOf`, which returns `#t` if at least one element of `L` makes `P` retur
 
 **Not allowed:** `ormap`, `filter`, `member`, `memf`, `findf`, `count`, `andmap`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define anyOf
@@ -3055,7 +3055,7 @@ So `(myFoldr + 0 L)` behaves like sumList. The built-ins `foldr`, `foldl` and `a
 
 **Not allowed:** `foldr`, `foldl`, `apply`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define myFoldr
@@ -3079,7 +3079,7 @@ Write `applyN`, which applies the function `F` to `X`, `N` times over. So `(appl
 
 **Not allowed:** `compose`, `compose1`, `make-list`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define applyN
@@ -3104,7 +3104,7 @@ Write `applyN`, which applies the function `F` to `X`, `N` times over. So `(appl
 
 **Not allowed:** `map`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define zipWith
@@ -3129,7 +3129,7 @@ Write `applyN`, which applies the function `F` to `X`, `N` times over. So `(appl
 
 **Not allowed:** `argmax`, `sort`, `argmin`, `foldl`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define bestOf                           ; best = winner so far
@@ -3158,7 +3158,7 @@ Write `applyN`, which applies the function `F` to `X`, `N` times over. So `(appl
 
 **Not allowed:** `filter`, `map`, `filter-map`, `filter-not`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define keysWhere
@@ -3186,7 +3186,7 @@ So `((makeAdder 3) 4)` is 7: `(makeAdder 3)` gives you a function, and the outer
 
 **Not allowed:** `curry`, `curryr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define makeAdder
@@ -3222,7 +3222,7 @@ The built-in `sort` is off-limits.
 
 **Not allowed:** `sort`, `remove`, `argmin`, `argmax`, `remf`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define findFirst                        ; the element that should come first
@@ -3265,7 +3265,7 @@ The built-in `sort` is off-limits.
 
 **Not allowed:** `map`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define applyAll
@@ -3290,7 +3290,7 @@ Write `takeWhile`, which returns the elements at the **front** of `L` for which 
 
 **Not allowed:** `takef`, `dropf`, `filter`, `splitf-at`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define takeWhile
@@ -3316,7 +3316,7 @@ Write `dropWhile`, which removes elements from the **front** of `L` as long as `
 
 **Not allowed:** `dropf`, `takef`, `filter`, `splitf-at`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define dropWhile
@@ -3342,7 +3342,7 @@ Write `adjacentMap`, which calls the two-argument function `F` on every pair of 
 
 **Not allowed:** `map`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define adjacentMap
@@ -3367,7 +3367,7 @@ Write `mapIndexed`, which works like myMap, except `F` takes **two** arguments: 
 
 **Not allowed:** `map`, `build-list`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define mapFrom                          ; i = position of (car L)
@@ -3401,7 +3401,7 @@ Write `mapIndexed`, which works like myMap, except `F` takes **two** arguments: 
 
 **Not allowed:** `append-map`, `map`, `apply`, `append*`, `flatten`, `filter-map`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define flatMap
@@ -3431,7 +3431,7 @@ Write `mapIndexed`, which works like myMap, except `F` takes **two** arguments: 
 
 **Not allowed:** `compose`, `compose1`, `foldl`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define pipeline
@@ -3459,7 +3459,7 @@ Write `iterateUntil`, which keeps applying `F` to `X` until `P` is true of the v
 ;=> (x x x)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define iterateUntil
@@ -3486,7 +3486,7 @@ So `(myFoldl cons '() '(1 2 3))` is `(cons 3 (cons 2 (cons 1 '())))`, which is `
 
 **Not allowed:** `foldl`, `foldr`, `apply`, `reverse`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define myFoldl
@@ -3513,7 +3513,7 @@ So `(myScan + 0 '(1 2 3))` is `(0 1 3 6)`.
 
 **Not allowed:** `foldl`, `foldr`, `map`, `apply`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define myScan
@@ -3538,7 +3538,7 @@ So `(myScan + 0 '(1 2 3))` is `(0 1 3 6)`.
 
 **Not allowed:** `remove-duplicates`, `filter`, `filter-not`, `remove*`, `remf`, `remove`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define dropKey                          ; L without the elements whose key is k
@@ -3570,7 +3570,7 @@ So `(myScan + 0 '(1 2 3))` is `(0 1 3 6)`.
 
 **Not allowed:** `group-by`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define groupAdjacentBy
@@ -3598,7 +3598,7 @@ Write `countIf`, which returns how many elements of `L` make the function `P` re
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `count`, `filter`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define countIf
@@ -3624,7 +3624,7 @@ Write `allOrdered`, which returns `#t` if `(CMP a b)` is true for every pair of 
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `sorted?`, `andmap`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define allOrdered
@@ -3655,7 +3655,7 @@ Write `allOrdered`, which returns `#t` if `(CMP a b)` is true for every pair of 
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `argmax`, `argmin`, `sort`, `max`, `min`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define bestSoFar
@@ -3690,7 +3690,7 @@ Write `allOrdered`, which returns `#t` if `(CMP a b)` is true for every pair of 
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `sort`, `merge`, `append`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define mergeBy
@@ -3716,7 +3716,7 @@ Write `partitionBy`, which returns a list of two lists: the elements of `L` that
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `partition`, `filter`, `filter-not`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define partitionBy
@@ -3743,7 +3743,7 @@ Write `countUntil`, which returns how many elements of `L` come before the first
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `length`, `index-where`, `takef`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define countUntil
@@ -3774,7 +3774,7 @@ Write `memberBy`, which returns `#t` if `(EQ X e)` is true for some element `e` 
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `member`, `memf`, `ormap`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define memberBy
@@ -3799,7 +3799,7 @@ Write `indexWhere`, which returns the position (starting at 0) of the first elem
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `index-where`, `index-of`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define indexWhere
@@ -3823,7 +3823,7 @@ Write `complement`, which takes a predicate `P` and returns a new predicate that
 (filter (complement odd?) '(1 2 3 4))  ;=> (2 4)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define complement
@@ -3845,7 +3845,7 @@ Write `curry2`, which takes a two-argument function `F` and returns a function t
 (map ((curry2 *) 3) '(1 2 3))  ;=> (3 6 9)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define curry2
@@ -3868,7 +3868,7 @@ Write `juxt`, which takes two functions and returns a function of one argument `
 ((juxt length reverse) '(1 2))              ;=> (2 (2 1))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define juxt
@@ -3890,7 +3890,7 @@ Write `either`, which takes two predicates and returns a predicate that is true 
 (filter (either zero? positive?) '(-1 0 2))  ;=> (0 2)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define either
@@ -3912,7 +3912,7 @@ Write `compareBy`, which takes a key function `F` and returns a comparison funct
 ((compareBy -) 3 1)               ;=> #t
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define compareBy
@@ -3934,7 +3934,7 @@ Write `splitWhen`, which returns a list of two lists: the elements before the fi
 (splitWhen even? '())           ;=> (() ())
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define splitWhen
@@ -3958,7 +3958,7 @@ Write `tails`, which returns every suffix of `L`, longest first, ending with `()
 (map length (tails '(x y)))  ;=> (2 1 0)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define tails
@@ -3980,7 +3980,7 @@ Write `countBy`, which applies `F` to every element and returns a list of `(key 
 (countBy car '())                                  ;=> ()
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define bump                             ; add 1 to k's count; a new key goes at the end
@@ -4013,7 +4013,7 @@ Write `zipWith3`, which calls `F` on the first elements of `A`, `B` and `C`, the
 (zipWith3 (lambda (x y z) (* x (+ y z))) '(2) '(3) '(4))  ;=> (14)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define zipWith3
@@ -4038,7 +4038,7 @@ Write `sumBy`, which returns the sum of `(F x)` over every element `x` of `L`.
 
 **Not allowed:** `apply`, `foldr`, `foldl`, `reduce`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define sumBy
@@ -4068,7 +4068,7 @@ Write `insertionSortBy`, which sorts `L` using the comparison `LT` (`(LT a b)` i
 
 **Not allowed:** `sort`, `list-sort`, `sort!`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; x came earlier than everything in S, so it only moves past
@@ -4098,7 +4098,7 @@ Write `pairwise`, which returns `(F a b)` for every pair where `a` comes before 
 (pairwise - '(10 1 2))    ;=> (9 8 -1)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define pairwise
@@ -4121,7 +4121,7 @@ Write `filterIndex`, which keeps the elements of `L` whose POSITION (counting fr
 (filterIndex even? '())                      ;=> ()
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define keepFrom                         ; i = position of (car L)
@@ -4148,7 +4148,7 @@ Write `cartesian`, which returns `(F a b)` for every `a` in `A` and every `b` in
 (cartesian * '(2) '(3))          ;=> (6)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define cartesian
@@ -4173,7 +4173,7 @@ Write `deepMap`, which applies `F` to every non-list element anywhere in the nes
 
 **Not allowed:** `flatten`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define deepMap
@@ -4196,7 +4196,7 @@ Write `firstN`, which returns the first `N` elements of `L` that satisfy `P` (fe
 (firstN symbol? 2 '(1 a 2 b c))  ;=> (a b)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define firstN
@@ -4221,7 +4221,7 @@ Write `windows`, which returns every run of `N` neighbouring elements of `L`, fr
 
 **Not allowed:** `take`, `list-head`, `list-tail`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define firstK
@@ -4248,7 +4248,7 @@ Write `maxRunBy`, which returns the length of the longest run of neighbouring el
 (maxRunBy even? '())                ;=> 0
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; cur = length of the run we're in now, best = longest finished run
@@ -4280,7 +4280,7 @@ Write `unfold`: starting from `SEED`, as long as `(STOP seed)` is false, output 
 ;=> ()
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define unfold
@@ -4302,7 +4302,7 @@ Write `positionsOf`, which returns the positions (counting from 0) of every elem
 (positionsOf null? '(() (a) ()))  ;=> (0 2)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define positionsFrom                    ; i = position of (car L)
@@ -4347,7 +4347,7 @@ The built-in `sort` is off-limits.
 
 **Not allowed:** `sort`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define quicksortBy
@@ -4381,7 +4381,7 @@ An expression `E` is one of:
 
 **Not allowed:** `eval`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define evalWith
@@ -4412,7 +4412,7 @@ Write `deepReverse`, which reverses `L` **and** every list nested inside it, at 
 
 **Not allowed:** `reverse`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define deepRev                          ; acc = reversed so far
@@ -4442,7 +4442,7 @@ Write `deepReverse`, which reverses `L` **and** every list nested inside it, at 
 
 **Not allowed:** `make-list`, `build-list`, `append-map`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define copies
@@ -4474,7 +4474,7 @@ Write `subsets`, which returns a list of **all** subsets of `L`. Each subset kee
 
 **Not allowed:** `combinations`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; every subset of the rest, once without (car L) and once with it
@@ -4502,7 +4502,7 @@ Write `bstInsert`, which returns a new tree with the number `N` added in the rig
 (bstInsert 5 '(5 () ()))                ;=> (5 () (5 () ()))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define bstInsert
@@ -4528,7 +4528,7 @@ Using the same tree format as bstInsert, write `bstToList`, which returns all th
 
 **Not allowed:** `sort`, `flatten`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define bstToList
@@ -4553,7 +4553,7 @@ Write `deepSubst`, which replaces every `Old` in `L` with `New`, at any depth. `
 (deepSubst 'a '(new) '(a (a)))      ;=> ((new) ((new)))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define deepSubst
@@ -4579,7 +4579,7 @@ Write `countChange`, which returns how many different ways there are to make `Am
 (countChange 100 '(50 25 10 5 1))  ;=> 292
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; ways that use the first coin at least once + ways that never use it
@@ -4607,7 +4607,7 @@ A matrix `M` is a non-empty list of rows, all the same non-zero length. Write `t
 
 **Not allowed:** `apply`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define transpose
@@ -4631,7 +4631,7 @@ Trees here use the same format as bstInsert: `'()` or `(value left right)`. Writ
 (treeHeight '(1 () (2 () (3 () (4 () ())))))  ;=> 4
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define treeHeight
@@ -4654,7 +4654,7 @@ Write `mirror`, which returns the mirror image of the tree `T`: at **every** nod
 (mirror '(4 (2 (1 () ()) (3 () ())) (6 () ())))  ;=> (4 (6 () ()) (2 (3 () ()) (1 () ())))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define mirror
@@ -4679,7 +4679,7 @@ Write `treeMap`, which returns a tree with the same shape as `T`, but with `F` a
 
 **Not allowed:** `map`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define treeMap
@@ -4702,7 +4702,7 @@ Expressions use the same format as evalWith: a number, a symbol, or `(op left ri
 (toInfix '(- (* 2 x) (+ y 1)))  ;=> ((2 * x) - (y + 1))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define toInfix
@@ -4725,7 +4725,7 @@ Write `treeLevel`, which returns the values at depth `K` of tree `T`, from left 
 (treeLevel 3 '(5 () ()))                              ;=> ()
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define treeLevel
@@ -4751,7 +4751,7 @@ A **leaf** is a node whose left and right subtrees are both empty. Write `pathSu
 (pathSum 10 '(1 (2 (7 () ()) ()) (4 () ())))  ;=> #t
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define pathSum
@@ -4779,7 +4779,7 @@ Write `listToBST`, which builds a binary search tree by inserting the numbers of
 
 **Not allowed:** `sort`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define bstInsert
@@ -4815,7 +4815,7 @@ Write `binaryStrings`, which returns a list of **all** lists of length `N` made 
 
 **Not allowed:** `cartesian-product`, `permutations`, `combinations`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define binaryStrings
@@ -4843,7 +4843,7 @@ Write `binaryStrings`, which returns a list of **all** lists of length `N` made 
 
 **Not allowed:** `combinations`, `permutations`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; either use (car L) or don't
@@ -4872,7 +4872,7 @@ Write `binaryStrings`, which returns a list of **all** lists of length `N` made 
 
 **Not allowed:** `combinations`, `permutations`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; subsets that use (car L) + subsets that don't
@@ -4901,7 +4901,7 @@ Write `interleavings`, which returns **all** the ways to merge `A` and `B` into 
 
 **Not allowed:** `permutations`, `cartesian-product`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; the merged list starts with either A's first element or B's
@@ -4930,7 +4930,7 @@ Write `interleavings`, which returns **all** the ways to merge `A` and `B` into 
 
 **Not allowed:** `combinations`, `sort`, `argmax`, `apply`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define maxSubsetSum
@@ -4956,7 +4956,7 @@ Trees use the same format as bstInsert: `'()` (empty) or a list `(value left rig
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `flatten`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define treeSum
@@ -4980,7 +4980,7 @@ Trees use the same format as bstInsert: `'()` (empty) or a list `(value left rig
 
 **Not allowed:** `foldr`, `foldl`, `apply`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define countLeaves
@@ -5005,7 +5005,7 @@ Trees use the same format as bstInsert: `'()` (empty) or a list `(value left rig
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `flatten`, `member`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define bstContains
@@ -5031,7 +5031,7 @@ Trees use the same format as bstInsert: `'()` (empty) or a list `(value left rig
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `min`, `flatten`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define bstMin
@@ -5056,7 +5056,7 @@ Trees use the same format as bstInsert: `'()` (empty) or a list `(value left rig
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `equal?`, `eqv?`, `eq?`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define treeEqual
@@ -5082,7 +5082,7 @@ You climb a staircase of `N` steps, taking 1 or 2 steps at a time. Write `climbS
 (climbStairs 10)  ;=> 89
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; the first move is either 1 step or 2 steps
@@ -5106,7 +5106,7 @@ A partition of `N` is a way of writing it as a sum of positive whole numbers, ig
 (countPartitions 10)  ;=> 42
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; partitions of n using parts no bigger than k
@@ -5138,7 +5138,7 @@ Trees use the same format as bstInsert: `'()` (empty) or a list `(value left rig
 
 **Not allowed:** `foldr`, `foldl`, `apply`, `flatten`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define treeDepthOf
@@ -5173,7 +5173,7 @@ Trees use the same format as bstInsert: `'()` (empty) or a list `(value left rig
 
 **Not allowed:** `permutations`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define removeOne
@@ -5211,7 +5211,7 @@ Write `combinations`, which returns every way of choosing `K` elements from `L`,
 
 **Not allowed:** `combinations`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; choose (car L) and K-1 from the rest, or skip it and choose K from the rest
@@ -5249,7 +5249,7 @@ where `A'` means the derivative of `A`.
 
 **Not allowed:** `eval`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define derive
@@ -5291,7 +5291,7 @@ Numbers and symbols are already simple. Try `(simplify (derive '(* x x) 'x))` on
 
 **Not allowed:** `eval`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define simplify
@@ -5326,7 +5326,7 @@ Matrices are lists of rows. The number of columns of `A` equals the number of ro
 
 **Not allowed:** `apply`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define transpose
@@ -5364,7 +5364,7 @@ Reverse Polish notation puts the operator **after** its two operands: `(3 4 +)` 
 
 **Not allowed:** `eval`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; stack: most recent number first
@@ -5400,7 +5400,7 @@ Using the `(value left right)` tree format, write `treePaths`, which returns eve
 (treePaths '(5 () (7 (6 () ()) (9 () ()))))  ;=> ((5 7 6) (5 7 9))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define treePaths
@@ -5425,7 +5425,7 @@ A subsequence keeps elements in order but may skip some: `(a c)` is a subsequenc
 (lcsLength '(x y x) '(x x))                ;=> 2
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define lcsLength
@@ -5449,7 +5449,7 @@ Write `groupBy`, which groups the elements of `L` by the key `(F element)`. Retu
 (groupBy car '((x 1) (y 2) (x 3)))    ;=> ((x ((x 1) (x 3))) (y ((y 2))))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; add x to key k's group; a new key goes at the end
@@ -5491,7 +5491,7 @@ The empty list gives the empty tree `'()`.
 
 **Not allowed:** `list-tail`, `list-ref`, `take`, `drop`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define firstN
@@ -5530,7 +5530,7 @@ Write `mergeSort`, which returns the numbers in `L` sorted from smallest to larg
 
 **Not allowed:** `sort`, `sort!`, `merge`, `list-sort`, `vector-sort`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define firstN
@@ -5572,7 +5572,7 @@ Write `nQueens`, which returns how many ways there are to place `N` queens on an
 (nQueens 6)  ;=> 4
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; placed = columns of the queens already placed, most recent row first
@@ -5616,7 +5616,7 @@ Matrices are lists of rows, and `M` is square. Write `determinant`, using cofact
 
 **Not allowed:** `matrix-determinant`, `apply`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define removeAt                         ; L without position j
@@ -5655,7 +5655,7 @@ Brackets are written as the symbols `o` (open) and `c` (close). Write `allBalanc
 
 *The answer list can come in any order.*
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; opens/closes = how many of each are still to be used
@@ -5692,7 +5692,7 @@ Brackets are written as the symbols `o` (open) and `c` (close). Write `allBalanc
 
 **Not allowed:** `permutations`, `remove-duplicates`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define removeOne
@@ -5733,7 +5733,7 @@ Brackets are written as the symbols `o` (open) and `c` (close). Write `allBalanc
 
 *The answer list can come in any order.*
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define subsetsSumTo
@@ -5762,7 +5762,7 @@ Brackets are written as the symbols `o` (open) and `c` (close). Write `allBalanc
 
 **Not allowed:** `eval`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define item                             ; a number, or a bracketed sub-expression
@@ -5807,7 +5807,7 @@ A polynomial is a list of coefficients, lowest power first: `(2 0 3)` means 2 + 
 (polyMultiply '(2 0 3) '(1 4))  ;=> (2 8 3 12)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define polyAdd
@@ -5844,7 +5844,7 @@ Write `lisLength`, which returns the length of the longest strictly increasing s
 
 **Not allowed:** `sort`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; longest increasing subsequence of L using only values bigger than prev
@@ -5875,7 +5875,7 @@ Write `editDistance`, which returns the fewest single-element edits (insert one,
 (editDistance '(x) '())             ;=> 1
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define editDistance
@@ -5902,7 +5902,7 @@ Each item is a list `(weight value)`. Write `knapsack`, which returns the larges
 (knapsack 4 '((5 10)))                   ;=> 0
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define knapsack
@@ -5931,7 +5931,7 @@ Write `coinCombos`, which returns every way to make `N` from the coin values in 
 
 *The answer list can come in any order.*
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; countChange, but building the ways instead of counting them
@@ -5958,7 +5958,7 @@ Write `coinCombos`, which returns every way to make `N` from the coin values in 
 (countIslands '())                         ;=> 0
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; Turn the grid into a list of land cells (row col), then repeatedly
@@ -6013,7 +6013,7 @@ Matrices are lists of rows. Write `rotateMatrix`, which returns `M` rotated 90°
 
 **Not allowed:** `apply`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define transpose
@@ -6043,7 +6043,7 @@ Write `spiralOrder`, which returns the elements of matrix `M` in clockwise spira
 
 **Not allowed:** `apply`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define transpose
@@ -6075,7 +6075,7 @@ Trees use the same format as bstInsert: `'()` (empty) or a list `(value left rig
 (bstDelete 5 '())                                     ;=> ()
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define bstMin
@@ -6112,7 +6112,7 @@ Trees use the same format as bstInsert: `'()` (empty) or a list `(value left rig
 ;=> #f
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define height
@@ -6141,7 +6141,7 @@ Write `lcsList`, which returns the longest common subsequence of lists `A` and `
 (lcsList '(k a t e) '(c a t))    ;=> (a t)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define lcsList
@@ -6168,7 +6168,7 @@ Write `partitionsList`, which returns every partition of `N ≥ 0` as a list of 
 
 *The answer list can come in any order.*
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; partitions of n whose parts are all <= k (largest first)
@@ -6200,7 +6200,7 @@ Write `nextPermutation`, which returns the next arrangement of the numbers in `L
 (nextPermutation '(2 3 1))  ;=> (3 1 2)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define nonIncreasing                    ; already the last arrangement?
@@ -6270,7 +6270,7 @@ Both levels take any number of arguments, so you need two `(lambda name …)` fo
 
 **Not allowed:** `foldl`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define sumWith
@@ -6302,7 +6302,7 @@ The first function goes with the first value, the second with the second, and so
 ;=> ((#t #f) (#f #t))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define zipApply
@@ -6332,7 +6332,7 @@ Solve it by recursion on `n`: each step builds a new closure out of a smaller on
 ((repeated (repeated (lambda (x) (* x 2)) 2) 3) 1)  ;=> 64
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define repeated
@@ -6365,7 +6365,7 @@ Check the predicates in order, and stop at the first one that fails. With no pre
 ;=> ((2 4) (0))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; does x pass every test in preds? stops at the first failure
@@ -6401,7 +6401,7 @@ The arguments collected so far have to be remembered between calls. That's the c
 (((((curryN max 4) 3) 9) 2) 7)                             ;=> 9
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; collected holds the arguments so far, newest first
@@ -6440,7 +6440,7 @@ The arguments come in twos, so you'll step through them two at a time (`cddr`, l
 (map (lookupFn 'x 10 'y 20) '(y x z))         ;=> (20 10 #f)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; L is (key value key value ...)
@@ -6486,7 +6486,7 @@ It returns the argument itself, not its `f` value.
 
 **Not allowed:** `argmax`, `argmin`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; best is the winner so far; only replace it if something is strictly bigger
@@ -6527,7 +6527,7 @@ With no functions at all, you get `x` back.
 ;=> (-10 (-10))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; apply the functions right to left
@@ -6575,7 +6575,7 @@ Two functions made by `withCount` keep **separate** counts. You need `set!` (see
 ;=> (2 1)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define withCount
@@ -6620,7 +6620,7 @@ Only the last function gets several arguments. Every other function gets exactly
 ;=> (3 4)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define runChain
@@ -6673,7 +6673,7 @@ Every problem in this section starts with these definitions already loaded:
 
 **Not allowed:** `filter`, `filter-not`, `filter-map`, `remf`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define keepAtoms                        ; the elements of L that aren't lists
@@ -6703,7 +6703,7 @@ Write `subRooms`, which returns the **names** of the rooms directly inside the r
 
 **Not allowed:** `filter`, `filter-map`, `map`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define roomNames                        ; names of the rooms in L
@@ -6734,7 +6734,7 @@ Write `countObjects`, which counts every object in the room `T` and in every roo
 
 **Not allowed:** `flatten`, `count`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define countIn                          ; objects in a list of things
@@ -6765,7 +6765,7 @@ Write `hasRoom`, which returns `#t` if a room named `R` exists anywhere in the r
 
 **Not allowed:** `flatten`, `member`, `memq`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define anyHas                           ; is R in any room in L?
@@ -6799,7 +6799,7 @@ The Library can be reached along four different paths, but your answer must cont
 
 **Not allowed:** `flatten`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define keepAtoms
@@ -6844,7 +6844,7 @@ Write `whereIs`, which returns the **name** of the first room (depth-first, left
 
 **Not allowed:** `flatten`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define keepAtoms
@@ -6883,7 +6883,7 @@ Write `allRooms`, which returns the names of every room in `T`, including `T` it
 
 **Not allowed:** `remove-duplicates`, `flatten`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define namesOf                          ; every room name, duplicates included
@@ -6924,7 +6924,7 @@ Write `roomsWith`, which returns the names of **every** room in `T` (including `
 
 **Not allowed:** `remove-duplicates`, `flatten`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define keepAtoms
@@ -6972,7 +6972,7 @@ Write `pathTo`, which returns the list of room names leading from `T` down to th
 (pathTo 'spade Cottage)  ;=> #f
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define pathIn                           ; path from the first sub-room in L that leads to R
@@ -7007,7 +7007,7 @@ Depth is counted from `T`: `T` has depth 0, a room directly inside it has depth 
 
 **Not allowed:** `argmax`, `sort`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define depthsOf                         ; ((name depth) ...) depth-first
@@ -7053,7 +7053,7 @@ Write `squareAll`, which takes a list of numbers and returns a list of their squ
 
 **Not allowed:** `for-each`, `foldl`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define squareAll
@@ -7078,7 +7078,7 @@ No recursion: `map` can walk through several lists side by side. `(map f L1 L2)`
 
 **Not allowed:** `for-each`, `foldl`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define addLists
@@ -7103,7 +7103,7 @@ No recursion: use `apply`. `(apply + '(1 2 3))` means the same as `(+ 1 2 3)`. I
 
 **Not allowed:** `foldl`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define average
@@ -7128,7 +7128,7 @@ A lambda whose parameter has **no brackets** around it, like `(lambda args …)`
 
 **Not allowed:** `list`, `list*`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define myList
@@ -7153,7 +7153,7 @@ Write `pickOne`, which takes **one or more** arguments and returns one of them, 
 ;=> #t
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define pickOne
@@ -7180,7 +7180,7 @@ Build the expression as a list, e.g. `(+ 1 2 3)`, then run it with `eval`. `appl
 
 **Not allowed:** `apply`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define applyOp
@@ -7206,7 +7206,7 @@ A parameter list like `(x . rest)` means: the first argument goes in `x`, and a 
 
 **Not allowed:** `max`, `argmax`, `foldl`, `foldr`, `sort`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define myMax
@@ -7233,7 +7233,7 @@ Solve it by recursion on `countBigger` itself (filter is switched off). You'll n
 
 **Not allowed:** `filter`, `filter-not`, `count`, `foldl`, `foldr`, `length`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define countBigger
@@ -7259,7 +7259,7 @@ Write `nestList`, which takes **one or more** arguments and nests them, each one
 (nestList '(x) 'y)  ;=> ((x) (y))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define nestList
@@ -7287,7 +7287,7 @@ This can be done in **one line** with no recursion.
 
 **Not allowed:** `foldl`, `foldr`, `for-each`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; (apply map + M) is (map + row1 row2 ...), which adds down each column
@@ -7313,7 +7313,7 @@ Write `zipAll`, which takes **one or more** lists of the same length and groups 
 
 **Not allowed:** `foldl`, `foldr`, `for-each`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define zipAll
@@ -7341,7 +7341,7 @@ With no functions at all, `composeAll` returns a function that gives back its in
 
 **Not allowed:** `compose`, `compose1`, `foldl`, `foldr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define composeAll
@@ -7373,7 +7373,7 @@ The built-in `map` is switched off, so you'll need helpers to take the cars and 
 
 **Not allowed:** `map`, `for-each`, `andmap`, `ormap`, `foldl`, `foldr`, `append-map`, `filter-map`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define cars                             ; first element of every list
@@ -7407,7 +7407,7 @@ A variable-arity function takes any number of arguments. `(lambda args ...)` put
 (chain - 3)                                ;=> -3
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define chain
@@ -7429,7 +7429,7 @@ Write `chainLeft`: like `chain`, but it calls the FIRST function on the value, t
 (chainLeft (lambda (x) (+ x 1)) (lambda (x) (* x 10)) 4)  ;=> 50
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; apply fns in order, first to last
@@ -7457,7 +7457,7 @@ Write `chainTrace`, which works like `chain` (last function first) but returns e
 (chainTrace (lambda (x) (* x x)) (lambda (x) (* x x)) 3)  ;=> (3 9 81)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; fns are in the order they get applied
@@ -7489,7 +7489,7 @@ Write `chainOrFalse`: like `chain` (last function first), but if any step return
 ;=> 9
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define chainOrFalse
@@ -7513,7 +7513,7 @@ Write `pipeAll`, which takes any number of one-argument functions and RETURNS a 
 (map (pipeAll car -) '((1) (2)))                         ;=> (-1 -2)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define runLeft
@@ -7541,7 +7541,7 @@ Write `partial`, which takes a function `f` and some of its first arguments, and
 (map (partial * 3) '(1 2 3))  ;=> (3 6 9)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define partial
@@ -7563,7 +7563,7 @@ Write `reverseArgs`, which takes a function `f` and returns a new function that 
 ((reverseArgs list))          ;=> ()
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define reverseArgs
@@ -7585,7 +7585,7 @@ Write `applyEach`, which takes a value `x` followed by any number of one-argumen
 (applyEach -4 abs (lambda (n) (* n n)))  ;=> (4 16)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define applyEach
@@ -7606,7 +7606,7 @@ Write `mapArgs`, which takes a one-argument function `f` and any number of furth
 (mapArgs list 1)                      ;=> ((1))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define mapArgs
@@ -7627,7 +7627,7 @@ Write `countWhere`, which takes a predicate followed by any number of values, an
 (countWhere null? '() '(1) '())   ;=> 2
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define countWhere
@@ -7648,7 +7648,7 @@ Write `argmax`, which takes a scoring function `f` and one or more values, and r
 (argmax (lambda (x) 0) 5 6)               ;=> 5
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define bestOf                           ; best = winner so far
@@ -7675,7 +7675,7 @@ Write `maxOfAll`, which takes any number of lists of numbers and returns the lar
 (maxOfAll '(1) '(2) '(3) '(2))  ;=> 3
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define maxOfAll
@@ -7696,7 +7696,7 @@ Write `longestArg`, which takes one or more lists as separate arguments and retu
 (longestArg '(1 2) '(3 4 5 6) '(7))  ;=> (3 4 5 6)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define longestArg
@@ -7719,7 +7719,7 @@ Write `countLongest`, which takes one or more lists and returns how many of them
 (countLongest '(1 2 3) '(1) '(1 2))  ;=> 1
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define countLongest
@@ -7741,7 +7741,7 @@ Write `sumAll`, which takes any number of arguments, each either a number or a l
 (sumAll '(1 2) '(3 4))  ;=> 10
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define sumAll
@@ -7763,7 +7763,7 @@ Write `elementMax`, which takes one or more lists of numbers, all the same lengt
 (elementMax '(-1 -2) '(-3 0))            ;=> (-1 0)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define elementMax
@@ -7784,7 +7784,7 @@ Write `spread`, which takes one or more numbers and returns the difference betwe
 (spread 2 2 2)    ;=> 0
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define spread
@@ -7805,7 +7805,7 @@ Write `maxPosition`, which takes one or more numbers and returns the position (c
 (maxPosition -1 -5 -1)  ;=> 0
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define posOf                            ; position of the first x in L
@@ -7831,7 +7831,7 @@ When a function is written `(lambda args ...)` with NO brackets around `args`, S
 (argCount '() '())       ;=> 2
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define argCount
@@ -7852,7 +7852,7 @@ A dotted parameter list `(lambda (a . more) ...)` gives the FIRST argument a nam
 (firstAndRest 1 2)        ;=> (1 (2))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define firstAndRest
@@ -7873,7 +7873,7 @@ Write `lastArg`, which returns its last argument. It always gets at least one.
 (lastArg 5 4 3 2 1)  ;=> 1
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define lastArg
@@ -7895,7 +7895,7 @@ Write `allEqual`, which returns `#t` if all of its arguments are `equal?` to eac
 (allEqual 'x)         ;=> #t
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define allEqual
@@ -7919,7 +7919,7 @@ Write `someArg`, which takes a predicate followed by any number of values, and r
 (someArg null? '(1) '())  ;=> #t
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define someArg
@@ -7942,7 +7942,7 @@ A rest parameter can make an argument OPTIONAL: if the caller leaves it out, the
 (powerOf -2 3)  ;=> -8
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define powerOf
@@ -7965,7 +7965,7 @@ Write `myRange`, which builds a list of numbers like Python's `range`: `(myRange
 (myRange 5 2)     ;=> ()
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define rangeFrom
@@ -7993,7 +7993,7 @@ Write `groupArgs`, which takes a group size `n` (at least 1) followed by any num
 (groupArgs 1 7 8)        ;=> ((7) (8))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define firstN
@@ -8029,7 +8029,7 @@ Write `groupArgs`, which takes a group size `n` (at least 1) followed by any num
 (callWithBoth - '(10) '(1 2))    ;=> 7
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define callWithBoth
@@ -8052,7 +8052,7 @@ Write `groupArgs`, which takes a group size `n` (at least 1) followed by any num
 
 **Not allowed:** `cons`, `append`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define prependCall
@@ -8073,7 +8073,7 @@ Write `groupArgs`, which takes a group size `n` (at least 1) followed by any num
 (maxOfMaxes '((7 7) (7)))        ;=> 7
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define maxOfMaxes
@@ -8094,7 +8094,7 @@ Write `groupArgs`, which takes a group size `n` (at least 1) followed by any num
 (applyPairs list '())                ;=> ()
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define applyPairs
@@ -8115,7 +8115,7 @@ Write `logCall`, which takes a function `f` and any arguments, calls `f` with th
 (logCall +)          ;=> (() 0)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define logCall
@@ -8136,7 +8136,7 @@ Write `logCall`, which takes a function `f` and any arguments, calls `f` with th
 (zipPairs '(1 2) '(1 2))      ;=> ((1 1) (2 2))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define zipPairs
@@ -8157,7 +8157,7 @@ Write `dot`: multiply the two equal-length lists of numbers position by position
 (dot '(1 0 1) '(5 9 5))  ;=> 10
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define dot
@@ -8178,7 +8178,7 @@ Write `dot`: multiply the two equal-length lists of numbers position by position
 (flipRows '((1) (2) (3)))      ;=> ((1 2 3))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define flipRows
@@ -8199,7 +8199,7 @@ Write `addMatrices`, which adds two matrices of the same shape element by elemen
 (addMatrices '((5) (6)) '((1) (2)))              ;=> ((6) (8))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define addMatrices
@@ -8220,7 +8220,7 @@ Write `mapWithIndex`, which calls `(f i x)` for each element `x` of `L` together
 (mapWithIndex (lambda (i x) (if (even? i) x 0)) '(5 6 7 8))  ;=> (5 0 7 0)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define countUp                          ; (i i+1 ... n-1)
@@ -8246,7 +8246,7 @@ Write `rowMaxes`, which returns a list of two lists: the maximum of each row of 
 (rowMaxes '((-1 -5) (-3 -2)))  ;=> ((-1 -2) (-1 -2))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define rowMaxes
@@ -8268,7 +8268,7 @@ Write `juxtAll`, which takes any number of one-argument functions and returns a 
 (map (juxtAll car cadr) '((a b) (c d)))  ;=> ((a b) (c d))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define juxtAll
@@ -8291,7 +8291,7 @@ Write `everyPred`, which takes any number of predicates and returns ONE predicat
 (filter (everyPred odd? positive?) '(-3 1 2 5))  ;=> (1 5)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define passesAll
@@ -8319,7 +8319,7 @@ Write `intersectAll`, which takes one or more lists and returns the elements of 
 (intersectAll '(x y) '(y x) '(x) '(z x))   ;=> (x)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define inEvery                          ; is x in every list of LL?
@@ -8348,7 +8348,7 @@ Write `unionAll`, which takes any number of lists and returns every distinct ele
 
 **Not allowed:** `remove-duplicates`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; keep the first copy of each element, drop the later copies
@@ -8379,7 +8379,7 @@ Write `flattenArgs`, which takes any number of arguments, each an atom or a (pos
 
 **Not allowed:** `flatten`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define flat
@@ -8406,7 +8406,7 @@ Write `matMul`, which multiplies matrix `A` (n×m) by matrix `B` (m×p). Entry (
 (matMul '((2)) '((3 4)))                ;=> ((6 8))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define matMul
@@ -8432,7 +8432,7 @@ Write `matMul`, which multiplies matrix `A` (n×m) by matrix `B` (m×p). Entry (
 (calc '(+))                         ;=> 0
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define opFor                            ; symbol -> the real function
@@ -8465,7 +8465,7 @@ The trap: writing `(apply min L)` *inside* the lambda recomputes the minimum for
 (shiftToZero '(1 1 1))   ;=> (0 0 0)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define shiftToZero
@@ -8487,7 +8487,7 @@ The trap: writing `(apply min L)` *inside* the lambda recomputes the minimum for
 (aboveMean '(3 4))         ;=> (4)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define aboveMean
@@ -8509,7 +8509,7 @@ The trap: writing `(apply min L)` *inside* the lambda recomputes the minimum for
 (percentOfTotal '(3 1))    ;=> (75 25)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define percentOfTotal
@@ -8533,7 +8533,7 @@ The trap: writing `(apply min L)` *inside* the lambda recomputes the minimum for
 (minMaxRange '(10 1 10))  ;=> (1 10 9)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define minMaxRange
@@ -8556,7 +8556,7 @@ Return the element of the non-empty list `L` that is closest to the number `x`. 
 (closestTo 10 '(10))     ;=> 10
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define closest                          ; best = closest so far
@@ -8586,7 +8586,7 @@ The point: the lambda you give to `map` takes only `x`, but it can still use `ta
 (tagWith 'z '(z))      ;=> ((z z))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define tagWith
@@ -8609,7 +8609,7 @@ You need two lambdas, one inside the other. The inner one uses both `x` (from th
 (tableOf - '(10 20) '(1))    ;=> ((9) (19))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define tableOf
@@ -8632,7 +8632,7 @@ You need two lambdas, one inside the other. The inner one uses both `x` (from th
 (distancesFrom '(-1 2) '((2 2) (-1 -2)))  ;=> (3 4)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define distancesFrom
@@ -8659,7 +8659,7 @@ Trick: `(cdr L)` is the list without its first element; `L` without its last ele
 (stepChanges '())          ;=> ()
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define allButLast
@@ -8685,7 +8685,7 @@ Trick: `(cdr L)` is the list without its first element; `L` without its last ele
 (longestRowLength '((1 2 3 4) ()))       ;=> 4
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define longestRowLength
@@ -8706,7 +8706,7 @@ Trick: `(cdr L)` is the list without its first element; `L` without its last ele
 (sumOfProducts '())             ;=> 0
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define sumOfProducts
@@ -8730,7 +8730,7 @@ Return `#t` if every list in `LL` has the same length (and `#t` for no lists at 
 (allSameLength '(() () ()))     ;=> #t
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define allSameLength
@@ -8752,7 +8752,7 @@ Return `#t` if every list in `LL` has the same length (and `#t` for no lists at 
 (averageLength '(() (1 2 3)))       ;=> 1.5
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; In Racket/Moodle this prints 3/2 rather than 1.5 -- same number.
@@ -8774,7 +8774,7 @@ Return `#t` if every list in `LL` has the same length (and `#t` for no lists at 
 (bestRow '((0) (0) (9 1)))      ;=> 2
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define posOf                            ; position of the first x in L
@@ -8801,7 +8801,7 @@ Write `meanOf`, which takes one or more numbers as separate arguments and return
 (meanOf 10 0 0 0)  ;=> 2.5
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define meanOf
@@ -8822,7 +8822,7 @@ Write `spreadOf`, which takes one or more numbers and returns the biggest minus 
 (spreadOf 2 2 2 2)  ;=> 0
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define spreadOf
@@ -8843,7 +8843,7 @@ Write `scaleAll`, which takes a number `k` followed by any number of numbers, an
 (scaleAll 0 9 9)    ;=> (0 0)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define scaleAll
@@ -8866,7 +8866,7 @@ Write `sumLists`, which takes one or more lists of numbers (all the same length)
 (sumLists '() '())                     ;=> ()
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define sumLists
@@ -8889,7 +8889,7 @@ Like `sumLists`, but instead of `+` you pass `map` a lambda of your own that tak
 (averageLists '(1) '(2))                   ;=> (1.5)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define averageLists
@@ -8914,7 +8914,7 @@ Three lambdas: `makeScaler` itself, the one it returns, and the one inside `map`
 ((makeScaler -1) '())              ;=> ()
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define makeScaler
@@ -8936,7 +8936,7 @@ Three lambdas: `makeScaler` itself, the one it returns, and the one inside `map`
 (map (makeClamp 1 3) '(0 2 9))  ;=> (1 2 3)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define makeClamp
@@ -8960,7 +8960,7 @@ Three lambdas: `makeScaler` itself, the one it returns, and the one inside `map`
 ((twice reverse) '(a b))                  ;=> (a b)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define twice
@@ -8984,7 +8984,7 @@ The tests can't print functions, so they call each one on 10.
 ((car (adders '(100 7))) 1)                  ;=> 101
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define adders
@@ -9007,7 +9007,7 @@ The tests can't print functions, so they call each one on 10.
 (filter (memberOf '(2 4)) '(1 2 3 4 4))      ;=> (2 4 4)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define memberOf
@@ -9033,7 +9033,7 @@ No `filter` this time. Turn every element into a 1 or a 0 with `map`, then add t
 
 **Not allowed:** `filter`, `length`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define counterFor
@@ -9061,7 +9061,7 @@ Return the list of grades as symbols. Tip: to avoid decimals, compare `(* 10 s)`
 (gradeAll '(40 100 89 69))  ;=> (C A B C)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define gradeAll
@@ -9091,7 +9091,7 @@ No `filter`: count with `map` and `apply +`, like `counterFor`.
 
 **Not allowed:** `filter`, `length`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define countEach
@@ -9114,7 +9114,7 @@ No `filter`: count with `map` and `apply +`, like `counterFor`.
 (topScorer '(x y) '(-1 -2))            ;=> x
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define nameWith                         ; first name whose score is s
@@ -9142,7 +9142,7 @@ You need each coefficient paired with its power `(0 1 2 ...)`. Build that list o
 (polyEval '() 4)        ;=> 0
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define countUp                          ; (i i+1 ... n-1)
@@ -9172,7 +9172,7 @@ This is `shiftToZero` done to every row: the `let` now goes *inside* the lambda,
 (rowsMinusMin '((-1 -5 0)))       ;=> ((4 0 5))
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define rowsMinusMin
@@ -9210,7 +9210,7 @@ This is a **closure**: the function you return remembers the `N` it was made wit
 
 **Not allowed:** `curry`, `curryr`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define makeMultiplier
@@ -9241,7 +9241,7 @@ What does `(list (f 5) (g 5) (h 5) x)` give? Define `predictShadow` to be your a
 (list-ref predictShadow 3)  ;=> 10
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; (f 5): f's own x is 5, so 6.
@@ -9267,7 +9267,7 @@ Then `(filter (makeGreaterThan 3) '(1 5 2 7))` gives `(5 7)`.
 (map (makeGreaterThan 0) '(-1 0 1))      ;=> (#f #f #t)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define makeGreaterThan
@@ -9310,7 +9310,7 @@ Define `predictLexical` to be your answer (a list of four values).
 (list-ref predictLexical 3)  ;=> 100
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; (test 100):        getN was defined at top level, so it sees the global n = 1.
@@ -9337,7 +9337,7 @@ Write `compose2`, which takes two one-argument functions `F` and `G` and returns
 
 **Not allowed:** `compose`, `compose1`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define compose2
@@ -9361,7 +9361,7 @@ Write `flip`, which takes a two-argument function `F` and returns a new two-argu
 ((flip expt) 2 3)       ;=> 9
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define flip
@@ -9389,7 +9389,7 @@ You need `set!`, which changes the value of a variable that already exists: `(se
 ;=> (3 2)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define makeCounter
@@ -9423,7 +9423,7 @@ Write `makeAccumulator`, which takes a starting number and returns a function. T
 ;=> 0
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define makeAccumulator
@@ -9452,7 +9452,7 @@ Write `makeIterator`, which takes a list and returns a function of **no argument
 ;=> (3 1)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define makeIterator
@@ -9492,7 +9492,7 @@ What does the **last** call `(b)` return? Define `predictShared` to be your answ
 (cadr predictShared)  ;=> 4
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; total is created ONCE (the let is outside the lambda), so a and b share it.
@@ -9529,7 +9529,7 @@ Each stack has its own contents.
 ;=> 0
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define makeStack
@@ -9568,7 +9568,7 @@ Store the answers in an association list, like `((4 16) (5 25))`. `(assoc 4 tabl
 ;=> (4 30)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define memoize
@@ -9603,7 +9603,7 @@ Write `hailstone`, which returns the whole sequence from n down to 1.
 (hailstone 3)  ;=> (3 10 5 16 8 4 2 1)
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define nextHail
@@ -9634,7 +9634,7 @@ Write `hailLength`, which returns how many numbers are in the hailstone sequence
 
 **Not allowed:** `length`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define nextHail
@@ -9664,7 +9664,7 @@ You'll need your hailLength from the last problem: define it again in this file.
 (longestHail 1 30)   ;=> 27
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define nextHail
@@ -9708,7 +9708,7 @@ Write `hanoi`, which returns the list of moves. Each move is a two-element list 
 (length (hanoi 5 'x 'y 'z))  ;=> 31
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; argument order is (hanoi N from via to)
@@ -9735,7 +9735,7 @@ Write `hanoiMoves`, which returns how many moves `(hanoi N …)` makes, **withou
 
 **Not allowed:** `expt`, `length`, `arithmetic-shift`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; same shape as hanoi: two smaller towers plus one move
@@ -9762,7 +9762,7 @@ In the countdown problem, an answer is an expression like `(* (+ 1 2) 8)`, store
 
 **Not allowed:** `apply`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 (define checkSolution
@@ -9789,7 +9789,7 @@ A countdown answer may use each number in `L` **at most once** (and may skip som
 
 **Not allowed:** `flatten`, `remove*`
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; every number used in E, in order
@@ -9839,7 +9839,7 @@ Any correct expression is accepted: the tests check your answer with eval. This 
 ;=> ()
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; Idea: keep a pool of (value expression) items. Either something in the
@@ -9912,7 +9912,7 @@ The lecture's countdown 3 notes show why the simple approach fails on `(countdow
 (countdown 25 '(5))                                    ;=> ()
 ```
 
-#### ✅ Answer
+#### Solution
 
 ```scheme
 ;; Same pool search as countdownPM, plus *. Combining ANY two items
