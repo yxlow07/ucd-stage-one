@@ -7,7 +7,7 @@ topic: "How would set! be used?"
 model: '{"baseModelId":"sonnet","effort":"low"}'
 tags:
   - copilot-conversation
-usage: '{"usedTokens":47113,"contextWindow":1000000,"inputTokens":4,"outputTokens":5,"cacheReadTokens":46429,"cacheWriteTokens":675,"updatedAt":1795660089478}'
+usage: '{"usedTokens":48003,"contextWindow":1000000,"inputTokens":4,"outputTokens":6,"cacheReadTokens":47104,"cacheWriteTokens":889,"updatedAt":1795660344884}'
 ---
 
 **user**: How would set! be used?
@@ -215,3 +215,39 @@ Because `a` and `c` are identical, mutating one changes the other. `b` is only e
 
 If your notes use "identity checks" in a more specific way, tell me which section and I'll match it.
 [Timestamp: 2026/11/26 02:28:03]
+
+**user**: What does list ref give me
+<!-- copilot-message {"notes":["COMP10300 Functional Programming/Practice/SchemeExamNotes.md"]} -->
+[Timestamp: 2026/11/26 02:32:20]
+
+**ai**: `list-ref` returns the element at a given zero-based index in a list.
+
+```scheme
+(list-ref '(a b c d) 0)  ; a
+(list-ref '(a b c d) 2)  ; c
+(list-ref '(10 20 30) 1) ; 20
+```
+
+**Points to remember**
+- Indexing starts at 0, so `(list-ref lst 0)` is the same as `(car lst)`.
+- It returns the element itself, not a list. To get the rest of the list from that position, use `list-tail`:
+  ```scheme
+  (list-tail '(a b c d) 2)  ; (c d)
+  ```
+- An index that is out of range (negative or `>=` the length) raises an error.
+- It takes O(n) time, because it walks the list one pair at a time. Lists aren't arrays.
+
+**What it does under the hood**
+
+```scheme
+(define (my-list-ref lst n)
+  (if (= n 0)
+      (car lst)
+      (my-list-ref (cdr lst) (- n 1))))
+```
+
+It takes `cdr` n times, then `car`. Exams sometimes ask you to write this yourself.
+
+**Related to your earlier question**
+`list-ref` returns the same object that is stored in the list, not a copy. If the element is itself a list, `eq?` on the result and the original element is `#t`, and mutating one affects the other.
+[Timestamp: 2026/11/26 02:32:20]
