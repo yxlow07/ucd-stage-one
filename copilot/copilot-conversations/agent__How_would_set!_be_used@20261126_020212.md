@@ -7,7 +7,7 @@ topic: "How would set! be used?"
 model: '{"baseModelId":"sonnet","effort":"low"}'
 tags:
   - copilot-conversation
-usage: '{"usedTokens":49320,"contextWindow":1000000,"inputTokens":4,"outputTokens":8,"cacheReadTokens":48566,"cacheWriteTokens":742,"updatedAt":1795661147082}'
+usage: '{"usedTokens":50328,"contextWindow":1000000,"inputTokens":4,"outputTokens":4,"cacheReadTokens":49308,"cacheWriteTokens":1012,"updatedAt":1795661588631}'
 ---
 
 **user**: How would set! be used?
@@ -366,3 +366,70 @@ Use a freshly built list, not a quoted literal, if you do this, because mutating
 
 **Performance:** it is O(n), since it scans the list from the front, and the first match wins. Duplicate keys further along are ignored.
 [Timestamp: 2026/11/26 02:45:40]
+
+**user**: (cond ((null? L) -1)
+      ((equal? X (car L)) 0)
+      (else (let ((i (indexOf X (cdr L))))
+              (if (= i -1) -1 (+ i 1))))) 
+
+Explain this
+<!-- copilot-message {"notes":["COMP10300 Functional Programming/Practice/SchemeExamNotes.md"]} -->
+[Timestamp: 2026/11/26 02:53:01]
+
+**ai**: This is a recursive `indexOf`. It returns the zero-based position of `X` in `L`, or `-1` if `X` isn't there.
+
+```scheme
+(define (indexOf X L)
+  (cond ((null? L) -1)
+        ((equal? X (car L)) 0)
+        (else (let ((i (indexOf X (cdr L))))
+                (if (= i -1) -1 (+ i 1))))))
+```
+
+**The three cases**
+
+1. `(null? L)` → `-1`. This is the base case. The list is empty, so `X` wasn't found.
+2. `(equal? X (car L))` → `0`. `X` is the first element, so its index is 0.
+3. `else`. `X` isn't first, so search the rest of the list, `(cdr L)`. If it's found there, it sits one position further along in `L`, so add 1.
+
+**Why the `let` and `if` are needed**
+The recursive call returns an index into the *shorter* list. There are two possible outcomes:
+- `i` is `-1`: not found anywhere, so return `-1`. If you did `(+ i 1)` here you'd get `0`, which wrongly says "found at the start".
+- `i` is `0` or more: found, so shift it by one with `(+ i 1)`.
+
+The `let` stores the result so the `if` can check it and reuse it without calling `indexOf` twice.
+
+**Trace: `(indexOf 'c '(a b c d))`**
+
+```
+indexOf c (a b c d)
+  c ≠ a → indexOf c (b c d)
+    c ≠ b → indexOf c (c d)
+      c = c → 0
+    i = 0 → (+ 0 1) = 1
+  i = 1 → (+ 1 1) = 2
+result: 2
+```
+
+**Trace: not found, `(indexOf 'z '(a b))`**
+
+```
+indexOf z (a b) → indexOf z (b) → indexOf z () → -1
+each level sees i = -1 and returns -1
+result: -1
+```
+
+**Notes**
+- It isn't tail recursive, because there is work (`+ i 1`) after the recursive call returns. Each call waits on the stack.
+- It uses `equal?`, so it works for lists and strings too, like `member`.
+- A tail-recursive version carries a counter instead:
+  ```scheme
+  (define (indexOf X L)
+    (define (loop l n)
+      (cond ((null? l) -1)
+            ((equal? X (car l)) n)
+            (else (loop (cdr l) (+ n 1)))))
+    (loop L 0))
+  ```
+  This one needs no `-1` check on the way back, because the count builds up as it goes.
+[Timestamp: 2026/11/26 02:53:01]
