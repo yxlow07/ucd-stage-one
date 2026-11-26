@@ -135,13 +135,13 @@ The base value is the **identity** of the operation: `0` for sum and count, `1` 
 
 ### D. Search with early exit
 
-| Kind | Base case | Match | No match |
-|---|---|---|---|
-| `isMember`/`anyOf` ("exists") | `#f` | `#t` | recurse |
-| `allEven`/`allPositive` ("for all") | `#t` | recurse | `#f` |
-| `removeFirst` (stop after one) | `'()` | `(cdr L)`, the rest unchanged | `cons` + recurse |
-| `takeWhile` | `'()` | `cons` + recurse | `'()` (stop completely) |
-| `dropWhile` | `'()` | recurse | `L` |
+| Kind                                | Base case | Match                         | No match                |
+| ----------------------------------- | --------- | ----------------------------- | ----------------------- |
+| `isMember`/`anyOf` ("exists")       | `#f`      | `#t`                          | recurse                 |
+| `allEven`/`allPositive` ("for all") | `#t`      | recurse                       | `#f`                    |
+| `removeFirst` (stop after one)      | `'()`     | `(cdr L)`, the rest unchanged | `cons` + recurse        |
+| `takeWhile`                         | `'()`     | `cons` + recurse              | `'()` (stop completely) |
+| `dropWhile`                         | `'()`     | recurse                       | `L`                     |
 
 An empty list: "all" gives `#t` (vacuously true), "any" gives `#f`.
 
