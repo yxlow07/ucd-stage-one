@@ -7,7 +7,7 @@ topic: "How would set! be used?"
 model: '{"baseModelId":"sonnet","effort":"low"}'
 tags:
   - copilot-conversation
-usage: '{"usedTokens":45675,"contextWindow":1000000,"inputTokens":4,"outputTokens":3,"cacheReadTokens":44722,"cacheWriteTokens":946,"updatedAt":1795658665943}'
+usage: '{"usedTokens":46438,"contextWindow":1000000,"inputTokens":4,"outputTokens":5,"cacheReadTokens":45668,"cacheWriteTokens":761,"updatedAt":1795659213115}'
 ---
 
 **user**: How would set! be used?
@@ -126,3 +126,45 @@ The `set!` runs for its effect, and the final `balance` is the value `cond` retu
 
 **Gotcha:** if the last expression is a side-effect call like `(set! ...)` or `(display ...)`, the clause's value is unspecified. End with the value you want returned.
 [Timestamp: 2026/11/26 02:04:20]
+
+**user**: so basically does that mean i could have like a cond where if it matches, i update a count variable and call the recursive function?
+<!-- copilot-message {"notes":["COMP10300 Functional Programming/Practice/SchemeExamNotes.md"]} -->
+[Timestamp: 2026/11/26 02:13:27]
+
+**ai**: Yes, that works. The clause runs the `set!` first, and the recursive call goes last as its value.
+
+```scheme
+(define (count-evens lst)
+  (let ((count 0))
+    (define (loop l)
+      (cond ((null? l) count)
+            ((even? (car l))
+             (set! count (+ count 1))   ; update first
+             (loop (cdr l)))            ; recurse last, value returned
+            (else (loop (cdr l)))))
+    (loop lst)))
+
+(count-evens '(1 2 4 5 6))  ; 3
+```
+
+`count` is created once in the `let`, outside `loop`. The inner `define` lets every recursive call share and update that same variable.
+
+**Pitfalls**
+- If you put `(define count 0)` or `(let ((count 0)) ...)` inside the recursive function, each call gets a fresh `count` and the updates are lost.
+- Put the recursive call last. If the `set!` came last, the clause would return an unspecified value instead of continuing the recursion.
+- The recursive call stays in tail position here, because it is the last expression in the clause. So it is still a proper tail call.
+
+**The functional alternative**
+Most exam answers would prefer an accumulator parameter, with no `set!` at all:
+
+```scheme
+(define (count-evens lst)
+  (define (loop l count)
+    (cond ((null? l) count)
+          ((even? (car l)) (loop (cdr l) (+ count 1)))
+          (else (loop (cdr l) count))))
+  (loop lst 0))
+```
+
+Both give the same result. Use `set!` if the question asks for mutation or state, for example "write a function that tracks how many times it's been called". For plain counting, the accumulator version is cleaner and easier to reason about.
+[Timestamp: 2026/11/26 02:13:27]
