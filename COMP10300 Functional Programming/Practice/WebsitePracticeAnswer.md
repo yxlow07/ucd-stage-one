@@ -6,22 +6,22 @@ Tests are written `expression ;=> expected result`. The site prints fractions as
 
 ## Contents
 
-- [[#Final 15 Exam Revision Questions]] (15)
-- [[#Level 1 · Easy]] (30)
-- [[#Level 2 · Easy–Mid]] (31)
-- [[#Level 3 · Mid]] (31)
-- [[#Level 4 · Mid–Hard]] (50)
-- [[#Level 5 · Hard]] (30)
-- [[#Level 6 · Very Hard]] (30)
-- [[#Q3 Exam Prac]] (10)
-- [[#The House]] (10)
-- [[#Map, Apply & Variable Arguments]] (87)
-- [[#Scope & Closures]] (12)
-- [[#From the Lectures]] (9)
+- [Final 15 Exam Revision Questions](#final-15-exam-revision-questions) (15)
+- [Level 1 · Easy](#level-1-easy) (30)
+- [Level 2 · Easy–Mid](#level-2-easy-mid) (31)
+- [Level 3 · Mid](#level-3-mid) (31)
+- [Level 4 · Mid–Hard](#level-4-mid-hard) (50)
+- [Level 5 · Hard](#level-5-hard) (30)
+- [Level 6 · Very Hard](#level-6-very-hard) (30)
+- [Q3 Exam Prac](#q3-exam-prac) (10)
+- [The House](#the-house) (10)
+- [Map, Apply & Variable Arguments](#map-apply-and-variable-arguments) (87)
+- [Scope & Closures](#scope-and-closures) (12)
+- [From the Lectures](#from-the-lectures) (9)
 
 ---
 
-## Final 15 Exam Revision Questions
+## Final-15-Exam-Revision-Questions
 
 ### F.01 addAnA, duplicate, whatIsThis (Lab 9 Q1)
 
@@ -534,7 +534,7 @@ Two functions made by `runningTally` keep **separate** totals. You need `set!` (
 
 ---
 
-## Level 1 · Easy
+## Level-1-Easy
 
 ### sumList
 
@@ -1268,7 +1268,7 @@ Write `multiplyAll`, which returns a new list where every number in `L` is multi
 
 ---
 
-## Level 2 · Easy–Mid
+## Level-2-Easy-Mid
 
 ### replaceAll
 
@@ -2061,7 +2061,7 @@ Write `countConsecutive`, which counts how many times an element of `L` is immed
 
 ---
 
-## Level 3 · Mid
+## Level-3-Mid
 
 ### revAcc
 
@@ -2957,7 +2957,7 @@ Write `longest`, which takes a list of lists and returns the longest one. If sev
 
 ---
 
-## Level 4 · Mid–Hard
+## Level-4-Mid-Hard
 
 ### myMap
 
@@ -4318,7 +4318,7 @@ Write `positionsOf`, which returns the positions (counting from 0) of every elem
 
 ---
 
-## Level 5 · Hard
+## Level-5-Hard
 
 ### quicksortBy
 
@@ -5154,7 +5154,7 @@ Trees use the same format as bstInsert: `'()` (empty) or a list `(value left rig
 
 ---
 
-## Level 6 · Very Hard
+## Level-6-Very-Hard
 
 ### permutations
 
@@ -6241,7 +6241,7 @@ Write `nextPermutation`, which returns the next arrangement of the numbers in `L
 
 ---
 
-## Q3 Exam Prac
+## Q3-Exam-Prac
 
 ### sumWith
 
@@ -6636,7 +6636,7 @@ Only the last function gets several arguments. Every other function gets exactly
 
 ---
 
-## The House
+## The-House
 
 Every problem in this section starts with these definitions already loaded:
 
@@ -7034,7 +7034,7 @@ Depth is counted from `T`: `T` has depth 0, a room directly inside it has depth 
 
 ---
 
-## Map, Apply & Variable Arguments
+## Map-Apply-and-Variable-Arguments
 
 ### squareAll
 
@@ -9185,7 +9185,7 @@ This is `shiftToZero` done to every row: the `let` now goes *inside* the lambda,
 
 ---
 
-## Scope & Closures
+## Scope-and-Closures
 
 ### makeMultiplier
 
@@ -9584,7 +9584,7 @@ Store the answers in an association list, like `((4 16) (5 25))`. `(assoc 4 tabl
 
 ---
 
-## From the Lectures
+## From-the-Lectures
 
 ### hailstone
 
