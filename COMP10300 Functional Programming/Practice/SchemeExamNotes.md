@@ -93,13 +93,14 @@ Equality: `=` for numbers only · `equal?` for anything, including lists (the sa
 
 ### Lists and lookup
 
-| Function | Notes |
-|---|---|
-| `length`, `reverse`, `list-ref` | `(list-ref L i)` is 0-indexed. |
-| `(member x L)` | the **tail of L starting at x**, or `#f`. Not `#t`! Wrap it: `(if (member x L) #t #f)`. |
-| `(assoc k AL)` | the first **pair** `(k v)` whose key is `k`, or `#f`. The value is `(cadr (assoc k AL))`. |
-| `map`, `filter`, `apply` | see sections 5–6. |
-| `(eval expr)` | runs a list as code, e.g. `(eval (cons '+ '(1 2)))` gives 3. On Moodle it may be called `primitive-eval`: `(define eval primitive-eval)`. |
+| Function                        | Notes                                                                                                                                     |
+| ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| `length`, `reverse`, `list-ref` | `(list-ref L i)` is 0-indexed.                                                                                                            |
+| `(member x L)`                  | the **tail of L starting at x**, or `#f`. Not `#t`! Wrap it: `(if (member x L) #t #f)`.                                                   |
+| `(assoc k AL)`                  | the first **pair** `(k v)` whose key is `k`, or `#f`. The value is `(cadr (assoc k AL))`.                                                 |
+| `map`, `filter`, `apply`        | see sections 5–6.                                                                                                                         |
+| `(eval expr)`                   | runs a list as code, e.g. `(eval (cons '+ '(1 2)))` gives 3. On Moodle it may be called `primitive-eval`: `(define eval primitive-eval)`. |
+|                                 |                                                                                                                                           |
 
 ---
 
