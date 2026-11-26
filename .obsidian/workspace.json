@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "3409129ddc41de44",
+        "id": "997beadeacbba799",
         "type": "tabs",
         "children": [
           {
-            "id": "2d28705318783944",
+            "id": "e3e90702b705d66d",
             "type": "leaf",
             "state": {
-              "type": "pdf",
-              "state": {
-                "file": "MATH10200 Matrix Algebra/Lectures/W10 Cramers' Rule and SLEs.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W10 Cramers' Rule and SLEs"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -189,8 +187,10 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "2d28705318783944",
+  "active": "e3e90702b705d66d",
   "lastOpenFiles": [
+    "COMP10330 Critical Thinking/COMP10330 Notes.md",
+    "MATH10200 Matrix Algebra/Lectures/W10 Cramers' Rule and SLEs.pdf",
     "COMP10110 Computer Programming I/Practical/Practical 10/main.c",
     "COMP10110 Computer Programming I/Practical/Practical 3/desktop.ini",
     "Societies/Netsoc/desktop.ini",
@@ -201,9 +201,6 @@
     "COMP10300 Functional Programming/MIT Scheme Reference Manual.pdf",
     "COMP10070 Formal Foundations/Lectures/W12 L21 Regular Expressions.pdf",
     "COMP10070 Formal Foundations/Lectures/W12 L20 Finite State Automata 2.pdf",
-    "COMP10330 Critical Thinking/Lectures/W11 L17 Complex systems failure and accountability.pdf",
-    "COMP10330 Critical Thinking/COMP10330 Notes.md",
-    "COMP10330 Critical Thinking/Practicals/~WRL1502.tmp",
     "Events Tracking.md",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 21 Solution.md",
