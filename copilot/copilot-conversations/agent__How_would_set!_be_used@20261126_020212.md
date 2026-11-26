@@ -7,7 +7,7 @@ topic: "How would set! be used?"
 model: '{"baseModelId":"sonnet","effort":"low"}'
 tags:
   - copilot-conversation
-usage: '{"usedTokens":48575,"contextWindow":1000000,"inputTokens":4,"outputTokens":5,"cacheReadTokens":47993,"cacheWriteTokens":573,"updatedAt":1795660583689}'
+usage: '{"usedTokens":49320,"contextWindow":1000000,"inputTokens":4,"outputTokens":8,"cacheReadTokens":48566,"cacheWriteTokens":742,"updatedAt":1795661147082}'
 ---
 
 **user**: How would set! be used?
@@ -292,3 +292,77 @@ This ties back to the identity question. `member` compares with `equal?`, `memv`
 (memq '(1) '((1) (2)))    ; #f         - different objects
 ```
 [Timestamp: 2026/11/26 02:36:17]
+
+**user**: explain assoc
+<!-- copilot-message {"notes":["COMP10300 Functional Programming/Practice/SchemeExamNotes.md"]} -->
+[Timestamp: 2026/11/26 02:45:40]
+
+**ai**: `assoc` looks up a key in an **association list** (alist), which is a list of pairs. It returns the whole pair whose `car` matches the key, or `#f` if there is none.
+
+```scheme
+(define table '((a . 1) (b . 2) (c . 3)))
+
+(assoc 'b table)  ; (b . 2)
+(assoc 'z table)  ; #f
+```
+
+**Getting the value**
+`assoc` returns the pair, not the value, so take the `cdr`:
+
+```scheme
+(cdr (assoc 'b table))  ; 2
+```
+
+**Safe lookup with a default**
+If the key is missing, `(cdr #f)` is an error, so check first:
+
+```scheme
+(define (lookup key alist default)
+  (let ((p (assoc key alist)))
+    (if p (cdr p) default)))
+
+(lookup 'z table 0)  ; 0
+```
+
+This is the same truthy-value idea as `member`. The pair is truthy if found, and `#f` if not.
+
+**The alist shape**
+Each entry is a pair, with the key in the `car` and the value in the `cdr`:
+
+```scheme
+'((apple . 3) (pear . 5))     ; dotted pairs
+'((apple 3) (pear 5))         ; lists work too, then use (cadr (assoc ...))
+```
+
+**The three variants**
+Like `member`, it comes in three versions that differ in the comparison they use:
+
+| Function | Compares keys with |
+|---|---|
+| `assq` | `eq?` |
+| `assv` | `eqv?` |
+| `assoc` | `equal?` |
+
+Use `assoc` for string or list keys. `assq` is fine for symbols.
+
+```scheme
+(assoc "bob" '(("bob" . 1)))  ; ("bob" . 1)
+(assq "bob" '(("bob" . 1)))   ; #f (likely, different string objects)
+```
+
+**Updating an entry with `set-cdr!`**
+Because `assoc` returns the actual pair, not a copy, you can mutate it in place:
+
+```scheme
+(set-cdr! (assoc 'b table) 20)
+table  ; ((a . 1) (b . 20) (c . 3))
+```
+
+Use a freshly built list, not a quoted literal, if you do this, because mutating literal constants is undefined behaviour in many implementations.
+
+```scheme
+(define table (list (cons 'a 1) (cons 'b 2)))
+```
+
+**Performance:** it is O(n), since it scans the list from the front, and the first match wins. Duplicate keys further along are ignored.
+[Timestamp: 2026/11/26 02:45:40]
