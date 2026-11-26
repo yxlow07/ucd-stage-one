@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "COMP10300 Functional Programming/COMP10300 Notes.md",
+                "file": "COMP10300 Functional Programming/Practice/SchemeExamNotes.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "COMP10300 Notes"
+              "title": "SchemeExamNotes"
             }
           }
         ]
@@ -188,11 +188,22 @@
       "pdf-notes:PDF.notes": false,
       "pdf-notes:PDF.notes (New blank file)": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "vscode-editor:Create Code File": false
+      "vscode-editor:Create Code File": false,
+      "copilot:Open Copilot Chat": false
     }
   },
   "active": "fe99b494f8e2b07d",
   "lastOpenFiles": [
+    "copilot/skills/obsidian-markdown/SKILL.md",
+    "copilot/skills/obsidian-markdown/LICENSE",
+    "copilot/skills/obsidian-markdown/references/PROPERTIES.md",
+    "copilot/skills/obsidian-markdown/references/EMBEDS.md",
+    "copilot/skills/obsidian-markdown/references/CALLOUTS.md",
+    "copilot/skills/obsidian-markdown/references",
+    "copilot/skills/obsidian-markdown",
+    "copilot/skills",
+    "copilot",
+    "COMP10300 Functional Programming/COMP10300 Notes.md",
     "COMP10300 Functional Programming/Practice/SchemeExamNotes.md.tmp.30232.f8f6bbb196e3",
     "COMP10300 Functional Programming/Practice/SchemeExamNotes.md",
     "COMP10300 Functional Programming/Practice/SchemeExamNotes.md.tmp.30232.47c319d7144d",
@@ -201,15 +212,8 @@
     "COMP10300 Functional Programming/Practice/WebsitePracticeAnswer.md.tmp.30232.60b7217521eb",
     "COMP10300 Functional Programming/Practice/Practical Solutions.md",
     "COMP10300 Functional Programming/Practice/Practical Questions.md",
-    "COMP10300 Functional Programming/COMP10300 Notes.md",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "MATH10200 Matrix Algebra/Lectures/W10 Cramers' Rule and SLEs.pdf",
-    "COMP10110 Computer Programming I/Practical/Practical 10/main.c",
-    "COMP10110 Computer Programming I/Practical/Practical 3/desktop.ini",
-    "Societies/Netsoc/desktop.ini",
-    "MATH10200 Matrix Algebra/img/desktop.ini",
-    "COMP10040 Computer Architecture/Lectures/desktop.ini",
-    "desktop.ini",
     "TODO List.md",
     "Events Tracking.md",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20 Solution.md",
@@ -226,9 +230,6 @@
     "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 9 Solution.md",
     "Untitled.md",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
-    "COMP10040 Computer Architecture/Practicals/Challenge Sheet 2.md",
-    "COMP10110 Computer Programming I/Example Programs.md",
-    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "COMP10110 Computer Programming I/img/Pasted image 20261029151606.png",
     "COMP10110 Computer Programming I/img/Pasted image 20261028162414.png",
     "COMP10110 Computer Programming I/ASCII Character Codes.png",
