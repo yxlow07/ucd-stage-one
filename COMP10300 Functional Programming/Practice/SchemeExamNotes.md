@@ -60,7 +60,11 @@ Notes built from the 345 practice problems in `WebsitePracticeAnswer.md`. Learn 
 | `(append '(1) '(2 3))` | `(1 2 3)` | joins **lists** (each argument must be a list) |
 | `(cons '(1) '(2))` | `((1) 2)` | the first argument becomes one element |
 | `(append L (list x))` | `L` with `x` at the end | the usual way to add at the end |
-
+Note:
+- When appending **one element** to its recursive call, use `cons`
+- When appending **two elements** use `list`
+- When appending **two lists** use `append`, note that it flattens them into one flat list
+- `cons` will always treat front argument as a **singular element**
 ### Predicates
 
 `null?` (empty list) · `list?` (is a proper list, true for `'()`) · `pair?` (non-empty list) · `number?` · `symbol?` · `procedure?` · `even?` `odd?` `zero?` `positive?` `negative?`

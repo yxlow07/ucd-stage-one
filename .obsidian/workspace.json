@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "COMP10300 Functional Programming/Practice/SchemeExamNotes.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
@@ -203,7 +203,7 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "d7fa7d87c2208b04",
+  "active": "e3e90702b705d66d",
   "lastOpenFiles": [
     "copilot/copilot-conversations/desktop.ini",
     "copilot/copilot-conversations/agent__How_would_set!_be_used@20261126_020212.md",
