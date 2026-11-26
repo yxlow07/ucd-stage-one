@@ -7,7 +7,7 @@ topic: "How would set! be used?"
 model: '{"baseModelId":"sonnet","effort":"low"}'
 tags:
   - copilot-conversation
-usage: '{"usedTokens":48003,"contextWindow":1000000,"inputTokens":4,"outputTokens":6,"cacheReadTokens":47104,"cacheWriteTokens":889,"updatedAt":1795660344884}'
+usage: '{"usedTokens":48575,"contextWindow":1000000,"inputTokens":4,"outputTokens":5,"cacheReadTokens":47993,"cacheWriteTokens":573,"updatedAt":1795660583689}'
 ---
 
 **user**: How would set! be used?
@@ -251,3 +251,44 @@ It takes `cdr` n times, then `car`. Exams sometimes ask you to write this yourse
 **Related to your earlier question**
 `list-ref` returns the same object that is stored in the list, not a copy. If the element is itself a list, `eq?` on the result and the original element is `#t`, and mutating one affects the other.
 [Timestamp: 2026/11/26 02:32:20]
+
+**user**: i could write (if (member x L) #t #f) is it because member returns a truthy value for things if it found
+<!-- copilot-message {"notes":["COMP10300 Functional Programming/Practice/SchemeExamNotes.md"]} -->
+[Timestamp: 2026/11/26 02:36:17]
+
+**ai**: Yes, that's the reason. `member` returns the **tail of the list** starting at the first match, or `#f` if there is no match.
+
+```scheme
+(member 3 '(1 2 3 4 5))  ; (3 4 5)   <- truthy
+(member 9 '(1 2 3 4 5))  ; #f
+```
+
+In Scheme, **everything except `#f` counts as true**. That includes non-empty lists, `0`, and `'()`. So `if` treats `(3 4 5)` as true, and `(if (member x L) #t #f)` gives you `#t` or `#f`.
+
+**It can be shortened**
+The `if` only converts a truthy value into a real boolean, so you can often drop it:
+
+```scheme
+(if (member x L) 'found 'missing)   ; fine, no conversion needed
+(cond ((member x L) ...) ...)       ; same, works directly in cond
+```
+
+You only need `(if (member x L) #t #f)` when you want a strict `#t` or `#f` as the return value, for example when writing your own predicate.
+
+**Gotcha: `member` returns the tail, not the item**
+If you want the found element, you'd get it with `(car (member x L))`. And if the match is the last element, the result is still truthy:
+
+```scheme
+(member 5 '(1 2 5))  ; (5)  <- a one-element list, truthy
+```
+
+Even a match that is itself `#f` or `'()` is safe, because `member` returns the tail `(#f ...)`, not the bare `#f`. That's the whole reason it returns the tail instead of `#t`.
+
+**`member` uses `equal?`**
+This ties back to the identity question. `member` compares with `equal?`, `memv` uses `eqv?`, and `memq` uses `eq?`:
+
+```scheme
+(member '(1) '((1) (2)))  ; ((1) (2))  - found by content
+(memq '(1) '((1) (2)))    ; #f         - different objects
+```
+[Timestamp: 2026/11/26 02:36:17]
