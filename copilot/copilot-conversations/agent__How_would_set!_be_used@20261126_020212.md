@@ -7,7 +7,7 @@ topic: "How would set! be used?"
 model: '{"baseModelId":"sonnet","effort":"low"}'
 tags:
   - copilot-conversation
-usage: '{"usedTokens":44729,"contextWindow":1000000,"inputTokens":2,"outputTokens":5,"cacheReadTokens":0,"cacheWriteTokens":44722,"updatedAt":1795658541876}'
+usage: '{"usedTokens":45675,"contextWindow":1000000,"inputTokens":4,"outputTokens":3,"cacheReadTokens":44722,"cacheWriteTokens":946,"updatedAt":1795658665943}'
 ---
 
 **user**: How would set! be used?
@@ -73,3 +73,56 @@ Each call to `make-counter` creates its own private `count`. The returned lambda
 
 I can also look at the specific questions in your [[SchemeExamNotes]] and show where `set!` fits, if you'd like.
 [Timestamp: 2026/11/26 02:02:12]
+
+**user**: A clause may hold several expressions (run in order, last one is the value)
+
+How does this work?
+<!-- copilot-message {"notes":["COMP10300 Functional Programming/Practice/SchemeExamNotes.md"]} -->
+[Timestamp: 2026/11/26 02:04:20]
+
+**ai**: This is about `cond` clauses (and `case`). The body of a clause is an implicit `begin`, so you can put several expressions in it.
+
+```scheme
+(cond ((> x 0)
+       (display "positive")   ; evaluated first, result discarded
+       (newline)              ; evaluated second, result discarded
+       'pos)                  ; evaluated last, this is the clause's value
+      ((< x 0)
+       (display "negative")
+       'neg)
+      (else 'zero))
+```
+
+**How it works**
+1. `cond` tests each clause's condition in order.
+2. For the first clause whose test is true, it evaluates every expression after the test, left to right.
+3. Only the last expression's value is returned. The earlier ones run only for their side effects, such as `display`, `set!`, or `newline`.
+
+**Why this matters**
+Without it, you'd have to write `(begin ...)` yourself, as you do in an `if` branch:
+
+```scheme
+(if (> x 0)
+    (begin (display "positive") 'pos)   ; if needs begin
+    'other)
+
+(cond ((> x 0) (display "positive") 'pos)   ; cond doesn't
+      (else 'other))
+```
+
+`if` takes exactly one expression per branch, so you need `begin` there. `cond` clauses, `lambda` bodies, `let` bodies, and `define` function bodies all allow several expressions.
+
+**Connection to `set!`**
+This is what makes patterns like this work:
+
+```scheme
+(cond ((>= balance amount)
+       (set! balance (- balance amount))   ; side effect
+       balance)                            ; value returned
+      (else "Insufficient funds"))
+```
+
+The `set!` runs for its effect, and the final `balance` is the value `cond` returns.
+
+**Gotcha:** if the last expression is a side-effect call like `(set! ...)` or `(display ...)`, the clause's value is unspecified. End with the value you want returned.
+[Timestamp: 2026/11/26 02:04:20]
