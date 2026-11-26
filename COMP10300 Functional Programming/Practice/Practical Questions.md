@@ -1,9 +1,3 @@
-# COMP10300 Functional Programming 2026–27 — Programming Lab Questions
-
-Question text from programming labs 1–10, each followed by a worked answer. Example tests are shown as `expression ;=> result`.
-
-Every answer has been run in Racket against all the examples given in its question.
-
 ## Contents
 
 - [Lab 1 — Defining functions](#lab-1--defining-functions)
@@ -40,14 +34,6 @@ where `(lambda (X)` means "here is a function that takes a single argument, labe
 
 In these questions you can type your definition for the function into the given box. When you click submit the system will call your function with some different numbers as arguments, and check if the answers are correct.
 
-#### ✅ Answer
-
-```scheme
-(define square
-  (lambda (X)
-    (* X X)))
-```
-
 ### 1.2 `hypotenuse`
 
 Define a function called `hypotenuse` that takes two numbers as arguments (call them `X` and `Y`) and returns the result of squaring `X`, squaring `Y`, adding the results together, and returning the square root of that sum.
@@ -64,18 +50,6 @@ You can use a built-in function called `sqrt` to get the square root: `(sqrt 9)`
 
 (`(square 3)` turns into the number 9, and then that number 9 gets given to the `sqrt` function.)
 
-#### ✅ Answer
-
-```scheme
-(define square
-  (lambda (X)
-    (* X X)))
-
-(define hypotenuse
-  (lambda (X Y)
-    (sqrt (+ (square X) (square Y)))))
-```
-
 ### 1.3 `midpoint`
 
 Write a Scheme function called `midpoint` that takes two numbers as input, and evaluates to the number that is half-way between those two numbers.
@@ -83,14 +57,6 @@ Write a Scheme function called `midpoint` that takes two numbers as input, and e
 ```scheme
 (midpoint 1 5)   ;=> 3
 (midpoint 2 5)   ;=> 7/2
-```
-
-#### ✅ Answer
-
-```scheme
-(define midpoint
-  (lambda (X Y)
-    (/ (+ X Y) 2)))
 ```
 
 ### 1.4 `whatAgeIs`
@@ -113,18 +79,6 @@ Write a function called `whatAgeIs` so that:
 
 This function is VERY VERY SIMPLE!!! Don't overcomplicate things.
 
-#### ✅ Answer
-
-```scheme
-;; Alice, Bob and Cathal are already defined as their ages,
-;; so the function just returns whatever it is given.
-(define whatAgeIs
-  (lambda (person)
-    person))
-```
-
-> **Note:** Racket evaluates `Alice` to 17 *before* calling the function, so `whatAgeIs` just gets the number.
-
 ---
 
 ## Lab 2 — Recursion on numbers
@@ -144,19 +98,6 @@ Stop and think! Remember to use recursion! Plan your function by:
 (sum_of_squares 5)   ;=> 55
 ```
 
-#### ✅ Answer
-
-```scheme
-(define square
-  (lambda (X)
-    (* X X)))
-
-(define sum_of_squares
-  (lambda (N)
-    (cond ((= N 0) 0)                                    ; base case
-          (else (+ (square N) (sum_of_squares (- N 1)))))))
-```
-
 ### 2.2 `reciprocals`
 
 Write a recursive function called `reciprocals` that takes as its argument an integer `N` and returns as its answer the sum of all the fractions 1/N + 1/(N−1) + … + 1/2 + 1/1. You can assume that `N` is going to be greater than 0.
@@ -170,15 +111,6 @@ Remember to plan your function by:
 
 ```scheme
 (reciprocals 4)   ;=> 25/12
-```
-
-#### ✅ Answer
-
-```scheme
-(define reciprocals
-  (lambda (N)
-    (cond ((= N 0) 0)                                    ; base case
-          (else (+ (/ 1 N) (reciprocals (- N 1)))))))
 ```
 
 ### 2.3 `changingFractions`
@@ -201,16 +133,6 @@ Things to consider: what will change in the recursive call? Can we make both `X`
 (changingFractions 1 2)   ;=> 1/2
 ```
 
-#### ✅ Answer
-
-```scheme
-(define changingFractions
-  (lambda (X Y)
-    (cond ((or (= X 0) (= Y 0)) 0)                       ; stop when either hits 0
-          (else (+ (/ X Y)
-                   (changingFractions (- X 1) (- Y 1)))))))
-```
-
 ---
 
 ## Lab 3 — Recursion on lists
@@ -231,15 +153,6 @@ Remember to plan your function by (1) thinking about the simple case, and (2) th
 (product '(1 2 3))   ;=> 6
 ```
 
-#### ✅ Answer
-
-```scheme
-(define product
-  (lambda (L)
-    (cond ((null? L) 1)                                  ; empty product is 1
-          (else (* (car L) (product (cdr L)))))))
-```
-
 ### 3.2 `last`
 
 The function `car` gives the first element of a list; `cdr` gives everything but the first element. Write a function `last` that gives the last element of a list. It should be recursive!
@@ -249,15 +162,6 @@ The function `car` gives the first element of a list; `cdr` gives everything but
 (last '((a) (a b) (a b c)))     ;=> (a b c)
 (last '(4 3 2 1 lift-off))      ;=> lift-off
 (last '(vanessa kelley oyin))   ;=> oyin
-```
-
-#### ✅ Answer
-
-```scheme
-(define last
-  (lambda (L)
-    (cond ((null? (cdr L)) (car L))                      ; only one element left
-          (else (last (cdr L))))))
 ```
 
 ### 3.3 `getElement`
@@ -285,15 +189,6 @@ Some hints to consider:
 (getElement 3 '(a b c d e))   ;=> c
 ```
 
-#### ✅ Answer
-
-```scheme
-(define getElement
-  (lambda (N L)
-    (cond ((= N 1) (car L))                              ; 1st element is the car
-          (else (getElement (- N 1) (cdr L))))))
-```
-
 ---
 
 ## Lab 4 — More list recursion
@@ -315,16 +210,6 @@ If `N` is greater than the number of elements in `L`, the function should return
 (removeN 5 '(a b c))           ;=> ()
 ```
 
-#### ✅ Answer
-
-```scheme
-(define removeN
-  (lambda (N L)
-    (cond ((= N 0) L)                                    ; nothing left to remove
-          ((null? L) '())                                ; ran out of list
-          (else (removeN (- N 1) (cdr L))))))
-```
-
 ### 4.2 `removeAfter`
 
 Write a function `(removeAfter E L)` that takes an element `E` and a list `L` and returns `L` with everything from the first occurrence of `E` onwards removed. If `E` is not in the list, the function should just return the entire list.
@@ -334,16 +219,6 @@ Write a function `(removeAfter E L)` that takes an element `E` and a list `L` an
 ```scheme
 (removeAfter '(1 lemon) '((4 apples) (3 bananas) (1 lemon) (1 orange)))   ;=> ((4 apples) (3 bananas))
 (removeAfter 3 '(4 1 2 3 1))                                             ;=> (4 1 2)
-```
-
-#### ✅ Answer
-
-```scheme
-(define removeAfter
-  (lambda (E L)
-    (cond ((null? L) '())
-          ((equal? E (car L)) '())                       ; drop E and everything after
-          (else (cons (car L) (removeAfter E (cdr L)))))))
 ```
 
 ### 4.3 `thing` (puzzle)
@@ -377,20 +252,6 @@ Tips: every time a function is called in `thing`, it is always given two argumen
 (thing / * 1 2)   ;=> 1
 ```
 
-#### ✅ Answer
-
-```scheme
-(define thing
-  (lambda (fun1 fun2 num1 num2)
-    (fun2 (fun1 num1 num2) (fun2 num2 num1))))
-
-;; How to crack it: (thing / + 1 2) = 7/2 = 1/2 + 3, i.e. (+ (/ 1 2) (+ 1 2)).
-;; (thing + / 1 2) = 3/2 = 3 / 2, so the inner fun2 call must be
-;; (fun2 num2 num1) -- order only matters when fun2 is - or /.
-```
-
-> **Note:** Any expression that matches all 8 examples is accepted; this is one that does.
-
 ---
 
 ## Lab 5 — Building lists
@@ -402,17 +263,6 @@ Write a recursive function `(orderAdded A L)` which takes an element `A` and a l
 ```scheme
 (orderAdded 'a '(a b a a c))   ;=> (5 3 2)
 (orderAdded 'a '(a b b a))     ;=> (4 1)
-```
-
-#### ✅ Answer
-
-```scheme
-(define orderAdded
-  (lambda (A L)
-    (cond ((null? L) '())
-          ((equal? A (car L))
-           (cons (length L) (orderAdded A (cdr L))))     ; position counted from the end
-          (else (orderAdded A (cdr L))))))
 ```
 
 ### 5.2 `flatten`
@@ -429,17 +279,6 @@ You will need the function `(list? L)`, which returns true if `L` is a list.
 (flatten '((I see) said Tom (coldly)))   ;=> (I see said Tom coldly)
 ```
 
-#### ✅ Answer
-
-```scheme
-(define flatten
-  (lambda (L)
-    (cond ((null? L) '())
-          ((list? (car L))
-           (append (car L) (flatten (cdr L))))           ; splice the sublist in
-          (else (cons (car L) (flatten (cdr L)))))))
-```
-
 ---
 
 ## Lab 6 — Functions as arguments
@@ -453,16 +292,6 @@ Start by trying some examples on paper and working out the stopping and recursiv
 ```scheme
 (removeFirst 'c '(a b c d c b a))   ;=> (a b d c b a)
 (removeFirst 1 '(2 1 1 2))          ;=> (2 1 2)
-```
-
-#### ✅ Answer
-
-```scheme
-(define removeFirst
-  (lambda (A L)
-    (cond ((null? L) '())                                ; stop 1: A not found
-          ((equal? A (car L)) (cdr L))                   ; stop 2: found it, drop it
-          (else (cons (car L) (removeFirst A (cdr L))))))) ; keep looking
 ```
 
 ### 6.2 `removeMatch`
@@ -485,16 +314,6 @@ Don't overthink this: you don't need to check what function is "in" `Fn` before 
 (removeMatch (lambda (x) (< x 5)) '(2 5 7 1 3 11 13))  ;=> (5 7 11 13)
 ```
 
-#### ✅ Answer
-
-```scheme
-(define removeMatch
-  (lambda (Fn L)
-    (cond ((null? L) '())
-          ((Fn (car L)) (removeMatch Fn (cdr L)))        ; matches: skip it
-          (else (cons (car L) (removeMatch Fn (cdr L)))))))
-```
-
 ### 6.3 `removeAllMatches`
 
 Write a function `(removeAllMatches Fn L)` that removes all elements in `L` that match `Fn` (that is, return true when given to `Fn`), **even elements inside sublists** of `L`.
@@ -510,19 +329,6 @@ Ask yourself: if `(car L)` is a list and I want to remove all matches to `Fn` fr
 ```scheme
 (removeAllMatches odd? '(1 2 3 4 (11 12 13 14) 15 16))                 ;=> (2 4 (12 14) 16)
 (removeAllMatches (lambda (x) (< x 10)) '(1 2 3 4 (11 12 13 14) 15 16))  ;=> ((11 12 13 14) 15 16)
-```
-
-#### ✅ Answer
-
-```scheme
-(define removeAllMatches
-  (lambda (Fn L)
-    (cond ((null? L) '())
-          ((list? (car L))                               ; check list? FIRST, since Fn
-           (cons (removeAllMatches Fn (car L))           ; only works on elements
-                 (removeAllMatches Fn (cdr L))))
-          ((Fn (car L)) (removeAllMatches Fn (cdr L)))
-          (else (cons (car L) (removeAllMatches Fn (cdr L)))))))
 ```
 
 ---
@@ -562,16 +368,6 @@ If you struggle with passing in `C`, try writing your code with a fixed comparis
 ;=> ((1 1) (3 3) (4 4) (2 5))
 ```
 
-#### ✅ Answer
-
-```scheme
-(define insertBy
-  (lambda (C E S)
-    (cond ((null? S) (list E))                           ; base 1: empty list
-          ((C E (car S)) (cons E S))                     ; base 2: E goes in front
-          (else (cons (car S) (insertBy C E (cdr S)))))))
-```
-
 ### 7.2 `mySort`
 
 Write a recursive function called `mySort` that takes two arguments (a comparison function `C` and a list `L`) and returns `L` sorted in the order specified by `C`.
@@ -585,21 +381,6 @@ Your `insertBy` function from the previous question will be VERY helpful here �
 (mySort > '(4 6 1 3 2 5))   ;=> (6 5 4 3 2 1)
 (mySort (lambda (X Y) (< (car X) (car Y))) '((4 oranges) (2 lemons) (1 apple) (3 pears)))
 ;=> ((1 apple) (2 lemons) (3 pears) (4 oranges))
-```
-
-#### ✅ Answer
-
-```scheme
-(define insertBy
-  (lambda (C E S)
-    (cond ((null? S) (list E))
-          ((C E (car S)) (cons E S))
-          (else (cons (car S) (insertBy C E (cdr S)))))))
-
-(define mySort
-  (lambda (C L)
-    (cond ((null? L) '())
-          (else (insertBy C (car L) (mySort C (cdr L))))))) ; sort the rest, insert the car
 ```
 
 ---
@@ -618,20 +399,6 @@ You don't need to write `path` yourself (it's included in the answer box): you o
 (path 'champagne Mansion)   ;=> (hall diningRoom kitchen champagne)
 ```
 
-#### ✅ Answer
-
-```scheme
-;; Each room is a list: (roomName  contents...)
-;; where contents are objects (symbols) or other rooms (lists).
-(define Mansion
-  '(hall
-     (bedroom jewels)
-     (office (safe money))
-     (diningRoom (kitchen champagne))))
-```
-
-> **Note:** I couldn't open `find_path_example.txt`, so this layout assumes what Question 8.2 describes: a room is a list with its name first, followed by its objects and sub-rooms. If the lecturer's `path` uses a different layout, keep the same nesting and copy that layout.
-
 ### 8.2 `objects`
 
 Write a function called `objects` that takes two arguments: the name of a room `R`, and a data structure like `House` in the find-path file (or your `Mansion`). It should return a list of the objects in room `R`.
@@ -647,34 +414,6 @@ Your function needs to do two things: find the room `R` in the structure, and wh
 (objects 'library House)   ;=> (book chair)
 (objects 'dungeon House)   ;=> (skeleton)
 ```
-
-#### ✅ Answer
-
-```scheme
-;; Search a single item: if it is a room named R, return it; if it is
-;; any other room, search inside it. Non-lists (objects) give #f.
-(define findRoom
-  (lambda (R S)
-    (cond ((not (list? S)) #f)
-          ((null? S) #f)
-          ((equal? (car S) R) S)
-          (else (findInList R S)))))
-
-;; Search every element of a list, returning the first room found.
-(define findInList
-  (lambda (R L)
-    (cond ((null? L) #f)
-          (else (or (findRoom R (car L))
-                    (findInList R (cdr L)))))))
-
-;; Objects = things in the room (after its name) that are not lists.
-(define objects
-  (lambda (R House)
-    (filter (lambda (x) (not (list? x)))
-            (cdr (findRoom R House)))))
-```
-
-> **Note:** This works whether `House` is a single top-level room or a list of rooms, and it finds rooms at any depth.
 
 ---
 
@@ -700,24 +439,6 @@ For `whatIsThis`, you'll have to figure out the rule yourself! Write the input a
 (map whatIsThis '(4 6 8 5 7 9))       ;=> (3 5 7 6 8 10)
 ```
 
-#### ✅ Answer
-
-```scheme
-(define addAnA
-  (lambda (X)
-    (cons 'a X)))
-
-(define duplicate
-  (lambda (X)
-    (cons (car X) X)))
-
-;; even numbers go down 1, odd numbers go up 1
-(define whatIsThis
-  (lambda (N)
-    (cond ((even? N) (- N 1))
-          (else (+ N 1)))))
-```
-
 ### 9.2 `howMany` and `evenList?`
 
 Write a function called `howMany` that takes two inputs, a function `test?` and a list `L`, and returns a list of two numbers: the number of elements in `L` for which `test?` returns true, and the number for which it returns false.
@@ -732,19 +453,6 @@ The tests call `howMany` with built-in functions (`even?`, `negative?`) as the t
 (howMany evenList? '((1 2 3) (4 5) (6 7))) ;=> (2 1)
 (howMany evenList? '((1 2) () ()))         ;=> (3 0)
 (howMany evenList? '())                    ;=> (0 0)
-```
-
-#### ✅ Answer
-
-```scheme
-(define howMany
-  (lambda (test? L)
-    (list (length (filter test? L))
-          (length (filter (lambda (x) (not (test? x))) L)))))
-
-(define evenList?
-  (lambda (L)
-    (even? (length L))))
 ```
 
 ---
@@ -766,15 +474,6 @@ You will probably need `apply`. Reminder: if `L` is `(1 2 3)` then `(apply + L)`
 (average 1 2 3 4 5)   ;=> 3
 ```
 
-#### ✅ Answer
-
-```scheme
-;; (lambda args ...) with no brackets: args is a LIST of all arguments
-(define average
-  (lambda args
-    (/ (apply + args) (length args))))
-```
-
 ### 10.2 `power`
 
 Write a function called `power` that takes AS MANY ARGUMENTS as the caller wants to give, and returns the first number to the power of (the second number to the power of (the third number …)). For example, `(power 4 3 2)` returns 4^(3^2) = 4^9 = 262144.
@@ -788,16 +487,6 @@ As well as being recursive, you will probably need `apply` again, to apply `powe
 ```scheme
 (power 4 3 2)   ;=> 262144
 (power 2 3 2)   ;=> 512
-```
-
-#### ✅ Answer
-
-```scheme
-(define power
-  (lambda args
-    (cond ((null? args) 1)                               ; (power) = 1
-          (else (expt (car args)
-                      (apply power (cdr args)))))))      ; apply spreads the list out
 ```
 
 ### 10.3 `pickOne`
@@ -814,14 +503,3 @@ Note that each time the Scheme interpreter Moodle uses restarts, it generates th
 (pickOne 'cut-red-wire 'cut-blue-wire 'cut-yellow-wire)   ;=> cut-blue-wire
 (pickOne 'work 'rest 'play)                                ;=> rest
 ```
-
-#### ✅ Answer
-
-```scheme
-(define pickOne
-  (lambda args
-    (list-ref args (random (length args)))))             ; index 0 .. length-1
-```
-
-> **Note:** Which element comes out depends on the interpreter's random seed, so your output may differ from the examples. The function is still correct.
-
