@@ -191,8 +191,7 @@
       "pdf-notes:PDF.notes": false,
       "pdf-notes:PDF.notes (New blank file)": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "vscode-editor:Create Code File": false,
-      "copilot:Open Copilot Chat": false
+      "vscode-editor:Create Code File": false
     }
   },
   "active": "e3e90702b705d66d",
