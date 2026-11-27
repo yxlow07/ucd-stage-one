@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "COMP10300 Functional Programming/Practice/Practical Solutions.md",
+                "file": "COMP10300 Functional Programming/Practice/SchemeBuiltins.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Practical Solutions"
+              "title": "SchemeBuiltins"
             }
           }
         ]
@@ -160,7 +160,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "COMP10300 Functional Programming/Practice/Practical Solutions.md",
+                "file": "COMP10300 Functional Programming/Practice/SchemeBuiltins.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -196,6 +196,8 @@
   },
   "active": "e3e90702b705d66d",
   "lastOpenFiles": [
+    "COMP10300 Functional Programming/Practice/Practical Solutions.md",
+    "COMP10300 Functional Programming/Practice/SchemeBuiltins.md",
     "COMP10110 Computer Programming I/Practical/Practical 3/desktop.ini",
     "COMP10070 Formal Foundations/Lectures/desktop.ini",
     "COMP10110 Computer Programming I/Practical/Practical 2/desktop.ini",
@@ -206,7 +208,6 @@
     "MATH10200 Matrix Algebra/desktop.ini",
     "COMP10070 Formal Foundations/desktop.ini",
     "COMP10110 Computer Programming I/Practical/desktop.ini",
-    "COMP10110 Computer Programming I/desktop.ini",
     "COMP10300 Functional Programming/Practice/SchemeExamNotes.md",
     "copilot/copilot-conversations/agent__How_would_set!_be_used@20261126_020212.md",
     "copilot/skills/obsidian-markdown/SKILL.md",
@@ -215,7 +216,6 @@
     "copilot/skills/obsidian-markdown/references/CALLOUTS.md",
     "COMP10300 Functional Programming/COMP10300 Notes.md",
     "COMP10300 Functional Programming/Practice/WebsitePracticeAnswer.md",
-    "COMP10300 Functional Programming/Practice/Practical Solutions.md",
     "COMP10300 Functional Programming/Practice/Practical Questions.md",
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "TODO List.md",
