@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "COMP10300 Functional Programming/Practice/SchemeExamNotes.md",
+                "file": "COMP10300 Functional Programming/Practice/Practical Solutions.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "SchemeExamNotes"
+              "title": "Practical Solutions"
             }
           }
         ]
@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 339.5,
-    "collapsed": true
+    "width": 339.5
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -161,6 +160,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "COMP10300 Functional Programming/Practice/Practical Solutions.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -168,23 +168,14 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
-          },
-          {
-            "id": "d7fa7d87c2208b04",
-            "type": "leaf",
-            "state": {
-              "type": "copilot-agent-chat-view",
-              "state": {},
-              "icon": "copilot-agent",
-              "title": "Copilot Chat"
-            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 521.1666259765625
+    "width": 521.1666259765625,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -203,10 +194,10 @@
       "copilot:Open Copilot Chat": false
     }
   },
-  "active": "d7fa7d87c2208b04",
+  "active": "e3e90702b705d66d",
   "lastOpenFiles": [
-    "copilot/copilot-conversations/agent__How_would_set!_be_used@20261126_020212.md",
     "COMP10300 Functional Programming/Practice/SchemeExamNotes.md",
+    "copilot/copilot-conversations/agent__How_would_set!_be_used@20261126_020212.md",
     "copilot/copilot-conversations/desktop.ini",
     "copilot/copilot-conversations",
     "copilot/skills/obsidian-markdown/SKILL.md",
