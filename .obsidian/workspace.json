@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "COMP10300 Functional Programming/Practice/SchemeBuiltins.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 339.5
+    "width": 339.5,
+    "collapsed": true
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -196,6 +197,7 @@
   },
   "active": "e3e90702b705d66d",
   "lastOpenFiles": [
+    "COMP10300 Functional Programming/Practice/sed1kgYRB",
     "COMP10300 Functional Programming/Practice/Practical Solutions.md",
     "COMP10300 Functional Programming/Practice/SchemeBuiltins.md",
     "COMP10110 Computer Programming I/Practical/Practical 3/desktop.ini",
@@ -231,7 +233,6 @@
     "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 16 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 15 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 14 Solution.md",
-    "COMP10070 Formal Foundations/Tutorials/W6 Tutorial 9 Solution.md",
     "COMP10110 Computer Programming I/img/Pasted image 20261029151606.png",
     "COMP10110 Computer Programming I/img/Pasted image 20261028162414.png",
     "COMP10110 Computer Programming I/ASCII Character Codes.png",
