@@ -11,10 +11,12 @@
             "id": "94ca27204b51c586",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "pdf",
+              "state": {
+                "file": "COMP10040 Computer Architecture/Lectures/W7_6800_Example_Programs.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W7_6800_Example_Programs"
             }
           }
         ]
@@ -191,6 +193,7 @@
   },
   "active": "94ca27204b51c586",
   "lastOpenFiles": [
+    "COMP10040 Computer Architecture/Lectures/Original Slides/~$01_Evolution_of_Computing.ppt",
     "COMP10040 Computer Architecture/Exams/Comp10040 Exam 2025 Paper Final.pdf",
     "COMP10040 Computer Architecture/Exams/~$mp10040 Exam 2025 Answers.docx",
     "COMP10040 Computer Architecture/Lectures/Original Slides/~$05_Boolean_Algebra_Logic_Gates.ppt",
@@ -203,7 +206,6 @@
     "COMP10300 Functional Programming/Practice/Practical Solutions.md",
     "COMP10110 Computer Programming I/Practical/Practical 3/desktop.ini",
     "COMP10070 Formal Foundations/Lectures/desktop.ini",
-    "COMP10110 Computer Programming I/Practical/Practical 2/desktop.ini",
     "COMP10300 Functional Programming/Practice/SchemeExamNotes.md",
     "copilot/copilot-conversations/agent__How_would_set!_be_used@20261126_020212.md",
     "copilot/skills/obsidian-markdown/SKILL.md",
