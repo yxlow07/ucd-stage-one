@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "f067ba453c9a1212",
+        "id": "e9d3b06569ade39c",
         "type": "tabs",
         "children": [
           {
-            "id": "f2511b984f88939e",
+            "id": "c277df14b5c35d9b",
             "type": "leaf",
             "state": {
-              "type": "pdf",
-              "state": {
-                "file": "MATH10200 Matrix Algebra/Lectures/W10 Cramers' Rule and SLEs.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W10 Cramers' Rule and SLEs"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -191,8 +189,10 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "f2511b984f88939e",
+  "active": "c277df14b5c35d9b",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/Lectures/W12 L20 Finite State Automata 2.pdf",
+    "MATH10200 Matrix Algebra/Lectures/W10 Cramers' Rule and SLEs.pdf",
     "img/Pasted image 20261019140451.png",
     "img/Pasted image 20261012003525.png",
     "COMP10110 Computer Programming I/Lectures/W12 L16 More functions, errors, etc.pdf",
@@ -204,7 +204,6 @@
     "COMP10040 Computer Architecture/Exams/Comp10040 Exam 2025 Paper Final.pdf",
     "COMP10040 Computer Architecture/Exams/~$mp10040 Exam 2025 Answers.docx",
     "COMP10040 Computer Architecture/Lectures/Original Slides/~$05_Boolean_Algebra_Logic_Gates.ppt",
-    "COMP10040 Computer Architecture/Exams/Comp10040 Exam 2025 Answers.docx",
     "COMP10300 Functional Programming/Practice/SchemeBuiltins.md",
     "COMP10300 Functional Programming/Practice/Practical Solutions.md",
     "COMP10300 Functional Programming/Practice/SchemeExamNotes.md",
