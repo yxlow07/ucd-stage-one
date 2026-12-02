@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "cc987a526716ea28",
+        "id": "f0540e90d3d20e5f",
         "type": "tabs",
         "children": [
           {
-            "id": "94ca27204b51c586",
+            "id": "cdece5d150c44ccf",
             "type": "leaf",
             "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10040 Computer Architecture/Lectures/W7_6800_Example_Programs.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W7_6800_Example_Programs"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -191,8 +189,12 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "94ca27204b51c586",
+  "active": "cdece5d150c44ccf",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/Lectures/W12 L16 More functions, errors, etc.pdf",
+    "COMP10110 Computer Programming I/Lectures/W11 L15 More functions.pdf",
+    "COMP10110 Computer Programming I/Exams/Final Exam Overview.pdf",
+    "COMP10040 Computer Architecture/Lectures/W7_6800_Example_Programs.pdf",
     "COMP10040 Computer Architecture/Lectures/Original Slides/~$01_Evolution_of_Computing.ppt",
     "COMP10040 Computer Architecture/Exams/Comp10040 Exam 2025 Paper Final.pdf",
     "COMP10040 Computer Architecture/Exams/~$mp10040 Exam 2025 Answers.docx",
@@ -200,12 +202,8 @@
     "COMP10040 Computer Architecture/Exams/Comp10040 Exam 2025 Answers.docx",
     "COMP10040 Computer Architecture/Lectures/Original Slides/09_Bootstrapping_and_Subroutines.ppt",
     "COMP10040 Computer Architecture/Lectures/Original Slides/08_Memory_Systems.ppt",
-    "COMP10040 Computer Architecture/Lectures/Original Slides/07_Transistors_and_Silicon_Chips.ppt",
     "COMP10300 Functional Programming/Practice/SchemeBuiltins.md",
-    "COMP10300 Functional Programming/Practice/sed1kgYRB",
     "COMP10300 Functional Programming/Practice/Practical Solutions.md",
-    "COMP10110 Computer Programming I/Practical/Practical 3/desktop.ini",
-    "COMP10070 Formal Foundations/Lectures/desktop.ini",
     "COMP10300 Functional Programming/Practice/SchemeExamNotes.md",
     "copilot/copilot-conversations/agent__How_would_set!_be_used@20261126_020212.md",
     "copilot/skills/obsidian-markdown/SKILL.md",
