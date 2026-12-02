@@ -4,17 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "f0540e90d3d20e5f",
+        "id": "f067ba453c9a1212",
         "type": "tabs",
         "children": [
           {
-            "id": "cdece5d150c44ccf",
+            "id": "f2511b984f88939e",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "pdf",
+              "state": {
+                "file": "MATH10200 Matrix Algebra/Lectures/W10 Cramers' Rule and SLEs.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W10 Cramers' Rule and SLEs"
             }
           }
         ]
@@ -189,9 +191,12 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "cdece5d150c44ccf",
+  "active": "f2511b984f88939e",
   "lastOpenFiles": [
+    "img/Pasted image 20261019140451.png",
+    "img/Pasted image 20261012003525.png",
     "COMP10110 Computer Programming I/Lectures/W12 L16 More functions, errors, etc.pdf",
+    "COMP10110 Computer Programming I/Lectures/W4 L7 Nested loops, assignment shorthands, loop design, post_pre_increment.pdf",
     "COMP10110 Computer Programming I/Lectures/W11 L15 More functions.pdf",
     "COMP10110 Computer Programming I/Exams/Final Exam Overview.pdf",
     "COMP10040 Computer Architecture/Lectures/W7_6800_Example_Programs.pdf",
@@ -200,8 +205,6 @@
     "COMP10040 Computer Architecture/Exams/~$mp10040 Exam 2025 Answers.docx",
     "COMP10040 Computer Architecture/Lectures/Original Slides/~$05_Boolean_Algebra_Logic_Gates.ppt",
     "COMP10040 Computer Architecture/Exams/Comp10040 Exam 2025 Answers.docx",
-    "COMP10040 Computer Architecture/Lectures/Original Slides/09_Bootstrapping_and_Subroutines.ppt",
-    "COMP10040 Computer Architecture/Lectures/Original Slides/08_Memory_Systems.ppt",
     "COMP10300 Functional Programming/Practice/SchemeBuiltins.md",
     "COMP10300 Functional Programming/Practice/Practical Solutions.md",
     "COMP10300 Functional Programming/Practice/SchemeExamNotes.md",
@@ -230,8 +233,6 @@
     "COMP10110 Computer Programming I/img/Pasted image 20261029151606.png",
     "COMP10110 Computer Programming I/img/Pasted image 20261028162414.png",
     "COMP10110 Computer Programming I/ASCII Character Codes.png",
-    "img/Pasted image 20261019140451.png",
-    "img/Pasted image 20261012003525.png",
     "COMP10070 Formal Foundations/Tutorials/img/Pasted image 20261017205104.png",
     "COMP10070 Formal Foundations/Tutorials/img/Pasted image 20261017205102.png",
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261009103258.png",
