@@ -66,3 +66,11 @@ Critical path delay:
 ${}2 \times 4ns + 3ns + 2 \times 1ns = 13ns{}$
 ##### d. Simplifying A=B
 Yes, it can be simplified, I am already using the simplified version in my circuit. Basically A=B is automatically true when both A < B and A > B is false
+##### e. Boolean Equation
+$$
+\begin{array}{l}
+A>B= a_{1}'a_{0}b_{1}'b_{0}' + a_{1}b_{1}' + a_{1}a_{0}b_{1}b_{0}' \\
+A<B=a_{1}'a_{0}'b_{1}'b_{0}+a_{1}'b_{1}+a_{1}a_{0}'b_{1}b_{0} \\
+A=B=
+\end{array}
+$$
