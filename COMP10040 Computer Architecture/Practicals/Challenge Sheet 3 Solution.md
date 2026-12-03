@@ -92,3 +92,12 @@ $$
 Longest path: NOT -> OR -> NOT -> AND -> OR -> OR
 ${}1ns \times 2 + 2ns \times 3 + 3ns = 11ns{}$
 ##### b. Boolean Eq
+$$
+\begin{array}{l@{\qquad}r}
+((A+B'+C')'+((C+B')'(AB)'))+0 \\
+=(A+B'+C')'+((C+B')'(AB)')  & \text{Remove 0}\\
+=(A'BC)+((C+B')'(AB)') & \text{De Morgan's on 1st term} \\
+=(A'BC)+((C'B)(A'+B')) & \text{De Morgan's on 2nd term} \\
+=
+\end{array}
+$$

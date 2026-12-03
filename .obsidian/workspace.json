@@ -34,6 +34,20 @@
               "icon": "lucide-file",
               "title": "Challenge Sheet 3 Solution"
             }
+          },
+          {
+            "id": "adbc061b22c56142",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "COMP10070 Formal Foundations/COMP10070 Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "COMP10070 Notes"
+            }
           }
         ],
         "currentTab": 1
@@ -98,7 +112,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 339.5
+    "width": 339.5,
+    "collapsed": true
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -210,11 +225,17 @@
   },
   "active": "929a39c39d4cd4f5",
   "lastOpenFiles": [
+    "COMP10070 Formal Foundations/COMP10070 Notes.md",
+    "COMP10040 Computer Architecture/Practicals/Challenge Sheet 3 Solution.md",
+    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 22 Solution.md",
+    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 21 Solution.md",
+    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18 Solution.md",
+    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 19 Solution.md",
+    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20 Solution.md",
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261203172316.png",
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261203172301.png",
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261203172238.png",
     "COMP10040 Computer Architecture/Practicals/img/circuit.png",
-    "COMP10040 Computer Architecture/Practicals/Challenge Sheet 3 Solution.md",
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261203171629.png",
     "COMP10040 Computer Architecture/Practicals/2 Bit Comparator.circ",
     "COMP10040 Computer Architecture/Comparator_2bit.circ",
@@ -245,16 +266,9 @@
     "COMP10330 Critical Thinking/COMP10330 Notes.md",
     "TODO List.md",
     "Events Tracking.md",
-    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20 Solution.md",
-    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 21 Solution.md",
-    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 22 Solution.md",
-    "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Definitions.md",
-    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 19 Solution.md",
-    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18 Solution.md",
     "COMP10110 Computer Programming I/img/Pasted image 20261029151606.png",
     "COMP10110 Computer Programming I/img/Pasted image 20261028162414.png",
-    "COMP10110 Computer Programming I/ASCII Character Codes.png",
-    "COMP10070 Formal Foundations/Tutorials/img/Pasted image 20261017205104.png"
+    "COMP10110 Computer Programming I/ASCII Character Codes.png"
   ]
 }
