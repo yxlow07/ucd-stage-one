@@ -59,3 +59,9 @@ A > B
 
 A = B
 ![[Pasted image 20261203172316.png]]
+
+##### c. Critical path delay
+
+
+##### d. Simplifying A=B
+Yes, it can be simplified, I am already using the simplified version in my circuit. Basically A=B is automatically true when both A < B and A > B is false
