@@ -100,6 +100,8 @@ $$
 =(A'BC)+((C'B)(A'+B')) & \text{De Morgan's on 2nd term} \\
 =(A'BC)+(C'BA'+C'BB') & \text{Expand 2nd term} \\
 =(A'BC)+(C'BA'+C'0)  & \text{Law of contradiction} \\
+=A'BC+C'BA' & \text{AND with 0 will always be 0} \\
+=A'B(C+C') & \text{Factorize} \\
 
 \end{array}
 $$
