@@ -40,3 +40,11 @@ A < B \\
 =a_{1}'a_{0}'b_{1}'b_{0}+a_{1}'b_{1}+a_{1}a_{0}'b_{1}b_{0}
 \end{array}
 $$
+A = B: 0000, 0101, 1010, 1111
+Only true when A < B is false and A > B is false
+$$
+\begin{array}{l}
+A=B \\
+= (A<B)' \land (A>B)'
+\end{array}
+$$
