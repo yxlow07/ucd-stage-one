@@ -98,8 +98,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 339.5,
-    "collapsed": true
+    "width": 339.5
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -211,12 +210,16 @@
   },
   "active": "929a39c39d4cd4f5",
   "lastOpenFiles": [
+    "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261203172316.png",
+    "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261203172301.png",
+    "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261203172238.png",
+    "COMP10040 Computer Architecture/Practicals/img/circuit.png",
+    "COMP10040 Computer Architecture/Practicals/Challenge Sheet 3 Solution.md",
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261203171629.png",
     "COMP10040 Computer Architecture/Practicals/2 Bit Comparator.circ",
     "COMP10040 Computer Architecture/Comparator_2bit.circ",
     "COMP10040 Computer Architecture/Comparator_2bit.circ.crdownload",
     "MATH10200 Matrix Algebra/Lectures/W4 Matrix Algebra.pdf",
-    "COMP10040 Computer Architecture/Practicals/Challenge Sheet 3 Solution.md",
     "Societies/desktop.ini",
     "COMP10300 Functional Programming/desktop.ini",
     "COMP10070 Formal Foundations/desktop.ini",
@@ -252,10 +255,6 @@
     "COMP10110 Computer Programming I/img/Pasted image 20261029151606.png",
     "COMP10110 Computer Programming I/img/Pasted image 20261028162414.png",
     "COMP10110 Computer Programming I/ASCII Character Codes.png",
-    "COMP10070 Formal Foundations/Tutorials/img/Pasted image 20261017205104.png",
-    "COMP10070 Formal Foundations/Tutorials/img/Pasted image 20261017205102.png",
-    "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261009103258.png",
-    "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261009094105.png",
-    "COMP10070 Formal Foundations/Assessments/img/Pasted image 20261008113449.png"
+    "COMP10070 Formal Foundations/Tutorials/img/Pasted image 20261017205104.png"
   ]
 }

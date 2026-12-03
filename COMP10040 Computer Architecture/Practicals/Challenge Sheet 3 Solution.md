@@ -49,5 +49,13 @@ A=B \\
 \end{array}
 $$
 ##### a. Screenshot of circuit
-
+![[circuit.png]]
 ##### b. Verification Screenshots
+A < B
+![[Pasted image 20261203172238.png]]
+
+A > B
+![[Pasted image 20261203172301.png]]
+
+A = B
+![[Pasted image 20261203172316.png]]

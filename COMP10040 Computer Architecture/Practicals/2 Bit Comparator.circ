@@ -66,8 +66,6 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
     <wire from="(670,420)" to="(730,420)"/>
     <wire from="(670,500)" to="(730,500)"/>
     <wire from="(500,300)" to="(620,300)"/>
-    <wire from="(730,560)" to="(790,560)"/>
-    <wire from="(730,600)" to="(790,600)"/>
     <wire from="(500,440)" to="(620,440)"/>
     <wire from="(370,450)" to="(370,470)"/>
     <wire from="(370,470)" to="(370,490)"/>
@@ -77,6 +75,7 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
     <wire from="(510,370)" to="(510,390)"/>
     <wire from="(520,480)" to="(620,480)"/>
     <wire from="(840,490)" to="(840,580)"/>
+    <wire from="(670,580)" to="(780,580)"/>
     <wire from="(490,490)" to="(490,520)"/>
     <wire from="(420,260)" to="(520,260)"/>
     <wire from="(460,270)" to="(460,360)"/>
@@ -106,8 +105,9 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
     <wire from="(830,350)" to="(840,350)"/>
     <wire from="(480,430)" to="(550,430)"/>
     <wire from="(470,330)" to="(470,400)"/>
-    <wire from="(670,580)" to="(790,580)"/>
     <wire from="(840,350)" to="(890,350)"/>
+    <wire from="(730,600)" to="(780,600)"/>
+    <wire from="(730,560)" to="(780,560)"/>
     <wire from="(440,490)" to="(490,490)"/>
     <wire from="(840,580)" to="(900,580)"/>
     <wire from="(320,470)" to="(370,470)"/>
@@ -142,11 +142,9 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
     <wire from="(490,520)" to="(620,520)"/>
     <wire from="(840,450)" to="(850,450)"/>
     <wire from="(840,490)" to="(850,490)"/>
+    <wire from="(830,580)" to="(840,580)"/>
     <wire from="(370,490)" to="(440,490)"/>
     <wire from="(510,390)" to="(510,510)"/>
-    <comp lib="1" loc="(420,320)" name="NOT Gate"/>
-    <comp lib="1" loc="(420,390)" name="NOT Gate"/>
-    <comp lib="1" loc="(420,260)" name="NOT Gate"/>
     <comp lib="0" loc="(320,410)" name="Pin">
       <a name="tristate" val="false"/>
       <a name="label" val="b1"/>
@@ -168,19 +166,57 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
       <a name="label" val="A=B"/>
       <a name="labelloc" val="east"/>
     </comp>
-    <comp lib="1" loc="(830,350)" name="OR Gate">
-      <a name="inputs" val="3"/>
-    </comp>
     <comp lib="1" loc="(670,500)" name="AND Gate">
       <a name="inputs" val="4"/>
     </comp>
-    <comp lib="1" loc="(880,490)" name="NOT Gate"/>
+    <comp lib="6" loc="(637,691)" name="Text">
+      <a name="text" val="a1 a0' b1 b0"/>
+    </comp>
     <comp lib="1" loc="(950,470)" name="AND Gate">
       <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="6" loc="(643,586)" name="Text">
+      <a name="text" val="a1' b1"/>
     </comp>
     <comp lib="1" loc="(880,450)" name="NOT Gate"/>
     <comp lib="1" loc="(670,280)" name="AND Gate">
       <a name="inputs" val="4"/>
+    </comp>
+    <comp lib="6" loc="(639,390)" name="Text">
+      <a name="text" val="a1 a0 b1 b0'"/>
+    </comp>
+    <comp lib="0" loc="(900,580)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="A&lt;B"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="6" loc="(638,541)" name="Text">
+      <a name="text" val="a1' a0' b1' b0"/>
+    </comp>
+    <comp lib="0" loc="(320,340)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="label" val="a0"/>
+    </comp>
+    <comp lib="1" loc="(670,580)" name="AND Gate">
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="1" loc="(420,320)" name="NOT Gate"/>
+    <comp lib="1" loc="(420,390)" name="NOT Gate"/>
+    <comp lib="1" loc="(420,260)" name="NOT Gate"/>
+    <comp lib="6" loc="(644,353)" name="Text">
+      <a name="text" val="a1 b1'"/>
+    </comp>
+    <comp lib="1" loc="(830,350)" name="OR Gate">
+      <a name="inputs" val="3"/>
+    </comp>
+    <comp lib="6" loc="(636,241)" name="Text">
+      <a name="text" val="a1' a0 b1' b0'"/>
+    </comp>
+    <comp lib="1" loc="(880,490)" name="NOT Gate"/>
+    <comp lib="1" loc="(830,580)" name="OR Gate">
+      <a name="inputs" val="3"/>
     </comp>
     <comp lib="0" loc="(320,280)" name="Pin">
       <a name="tristate" val="false"/>
@@ -193,25 +229,8 @@ This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
     <comp lib="1" loc="(670,420)" name="AND Gate">
       <a name="inputs" val="4"/>
     </comp>
-    <comp lib="0" loc="(900,580)" name="Pin">
-      <a name="facing" val="west"/>
-      <a name="output" val="true"/>
-      <a name="tristate" val="false"/>
-      <a name="label" val="A&lt;B"/>
-      <a name="labelloc" val="east"/>
-    </comp>
     <comp lib="1" loc="(670,650)" name="AND Gate">
       <a name="inputs" val="4"/>
-    </comp>
-    <comp lib="0" loc="(320,340)" name="Pin">
-      <a name="tristate" val="false"/>
-      <a name="label" val="a0"/>
-    </comp>
-    <comp lib="1" loc="(670,580)" name="AND Gate">
-      <a name="inputs" val="2"/>
-    </comp>
-    <comp lib="1" loc="(840,580)" name="OR Gate">
-      <a name="inputs" val="3"/>
     </comp>
   </circuit>
 </project>
