@@ -98,6 +98,8 @@ $$
 =(A+B'+C')'+((C+B')'(AB)')  & \text{Remove 0}\\
 =(A'BC)+((C+B')'(AB)') & \text{De Morgan's on 1st term} \\
 =(A'BC)+((C'B)(A'+B')) & \text{De Morgan's on 2nd term} \\
-=
+=(A'BC)+(C'BA'+C'BB') & \text{Expand 2nd term} \\
+=(A'BC)+(C'BA'+C'0)  & \text{Law of contradiction} \\
+
 \end{array}
 $$
