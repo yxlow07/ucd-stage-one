@@ -48,3 +48,6 @@ A=B \\
 = (A<B)' \land (A>B)'
 \end{array}
 $$
+##### a. Screenshot of circuit
+
+##### b. Verification Screenshots
