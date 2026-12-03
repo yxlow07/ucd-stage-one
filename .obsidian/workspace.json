@@ -25,12 +25,14 @@
             "id": "929a39c39d4cd4f5",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "MATH10200 Matrix Algebra/Lectures/W4 Matrix Algebra.pdf"
+                "file": "COMP10040 Computer Architecture/Practicals/Challenge Sheet 3 Solution.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "W4 Matrix Algebra"
+              "icon": "lucide-file",
+              "title": "Challenge Sheet 3 Solution"
             }
           }
         ],
@@ -208,6 +210,12 @@
   },
   "active": "929a39c39d4cd4f5",
   "lastOpenFiles": [
+    "MATH10200 Matrix Algebra/Lectures/W4 Matrix Algebra.pdf",
+    "COMP10040 Computer Architecture/Practicals/Challenge Sheet 3 Solution.md",
+    "Societies/desktop.ini",
+    "COMP10300 Functional Programming/desktop.ini",
+    "COMP10070 Formal Foundations/desktop.ini",
+    "COMP10330 Critical Thinking/Practicals/desktop.ini",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "MATH10200 Matrix Algebra/Lectures/W3 Network Flow.pdf",
     "MATH10200 Matrix Algebra/Lectures/W2 Gauss Jordan Algorithm.pdf",
@@ -215,12 +223,8 @@
     "MATH10200 Matrix Algebra/math10200_sample_paper.pdf",
     "MATH10200 Matrix Algebra/MATH10200-Matrix Algebra-201920 Autumn Paper.pdf",
     "MATH10200 Matrix Algebra/drive-download-20261118T113439Z-1-001.zip",
-    "MATH10200 Matrix Algebra/drive-download-20261118T113439Z-1-001.zip.crdownload",
     "MATH10200 Matrix Algebra/MATH10200_Quiz_Solutions.md",
     "MATH10200 Matrix Algebra/MATH10200_Practice_Problems.md",
-    "MATH10200 Matrix Algebra/MATH10200_Practice_Problems.md.crdownload",
-    "COMP10040 Computer Architecture/Lectures/W10_Bootstrapping_and_Subroutines.pdf",
-    "COMP10040 Computer Architecture/Lectures/W9_Transistors_and_Silicon_Chips.pdf",
     "img/Pasted image 20261019140451.png",
     "img/Pasted image 20261012003525.png",
     "COMP10300 Functional Programming/Practice/SchemeBuiltins.md",
@@ -244,7 +248,6 @@
     "COMP10070 Formal Foundations/Definitions.md",
     "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 19 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18 Solution.md",
-    "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 17 Solution.md",
     "COMP10110 Computer Programming I/img/Pasted image 20261029151606.png",
     "COMP10110 Computer Programming I/img/Pasted image 20261028162414.png",
     "COMP10110 Computer Programming I/ASCII Character Codes.png",
