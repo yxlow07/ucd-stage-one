@@ -63,7 +63,6 @@ A = B
 ##### c. Critical path delay
 Longest path: NOT -> AND -> OR -> NOT -> AND for input 0000
 Critical path delay: 
-${}2 ti 4ns \times{}$
-
+${}2 \times 4ns + 3ns + 2 \times 1ns = 13ns{}$
 ##### d. Simplifying A=B
 Yes, it can be simplified, I am already using the simplified version in my circuit. Basically A=B is automatically true when both A < B and A > B is false
