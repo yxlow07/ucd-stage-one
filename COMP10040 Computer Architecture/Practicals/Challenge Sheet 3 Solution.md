@@ -92,6 +92,8 @@ $$
 Longest path: NOT -> OR -> NOT -> AND -> OR -> OR
 ${}1ns \times 2 + 2ns \times 3 + 3ns = 11ns{}$
 ##### b. Boolean Eq
+${}((A+B'+C')'+((C+B')'(AB)'))+0{}$
+##### c. Simplification
 $$
 \begin{array}{l@{\qquad}r}
 ((A+B'+C')'+((C+B')'(AB)'))+0 \\
@@ -102,6 +104,11 @@ $$
 =(A'BC)+(C'BA'+C'0)  & \text{Law of contradiction} \\
 =A'BC+C'BA' & \text{AND with 0 will always be 0} \\
 =A'B(C+C') & \text{Factorize} \\
-
+=A'B(1) & \text{C+C' always 1} \\
+=A'B & \text{Simplify} \\
+ \\
+\text{Critical Path Delay }  \\
+\text{Longest path: NOT -> AND }  \\
+1ns + 3ns = 4ns
 \end{array}
 $$
