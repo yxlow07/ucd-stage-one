@@ -61,7 +61,7 @@ A = B
 ![[Pasted image 20261203172316.png]]
 
 ##### c. Critical path delay
-Longest path: NOT -> AND -> OR -> NOT -> AND for input 0000
+Longest path: NOT -> AND -> OR -> NOT -> AND
 Critical path delay: 
 ${}2 \times 4ns + 3ns + 2 \times 1ns = 13ns{}$
 ##### d. Simplifying A=B
