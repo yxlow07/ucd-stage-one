@@ -20,37 +20,8 @@
               "icon": "lucide-file",
               "title": "MATH10200 Notes"
             }
-          },
-          {
-            "id": "929a39c39d4cd4f5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "COMP10040 Computer Architecture/Practicals/Challenge Sheet 3 Solution.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Challenge Sheet 3 Solution"
-            }
-          },
-          {
-            "id": "adbc061b22c56142",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "COMP10070 Formal Foundations/COMP10070 Notes.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "COMP10070 Notes"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -223,7 +194,7 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "929a39c39d4cd4f5",
+  "active": "bee6c877ce08e408",
   "lastOpenFiles": [
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10040 Computer Architecture/Practicals/Challenge Sheet 3 Solution.md",
