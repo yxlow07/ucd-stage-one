@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "e9d3b06569ade39c",
+        "id": "53dab263d6e709be",
         "type": "tabs",
         "children": [
           {
-            "id": "bee6c877ce08e408",
+            "id": "c53a71c3fcbde28f",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "MATH10200 Matrix Algebra/MATH10200 Notes.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "MATH10200 Notes"
+              "title": "New tab"
             }
           }
         ]
@@ -83,8 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 339.5,
-    "collapsed": true
+    "width": 339.5
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -194,8 +189,9 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "bee6c877ce08e408",
+  "active": "c53a71c3fcbde28f",
   "lastOpenFiles": [
+    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10040 Computer Architecture/Practicals/Challenge Sheet 3 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 22 Solution.md",
@@ -216,7 +212,6 @@
     "COMP10300 Functional Programming/desktop.ini",
     "COMP10070 Formal Foundations/desktop.ini",
     "COMP10330 Critical Thinking/Practicals/desktop.ini",
-    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "MATH10200 Matrix Algebra/Lectures/W3 Network Flow.pdf",
     "MATH10200 Matrix Algebra/Lectures/W2 Gauss Jordan Algorithm.pdf",
     "MATH10200 Matrix Algebra/MATH10200_Quiz_Solutions.md",
