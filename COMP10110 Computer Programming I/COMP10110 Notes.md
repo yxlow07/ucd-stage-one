@@ -364,6 +364,7 @@ printf("%d", *ptr) // Dereferencing, so it shows the value
 fun(&x); // Passing by reference
 ```
 Note: Passing an array to a function are **by reference** by default
+Functions **cannot** return a **fixed size array**
 ### Common Stupid Mistakes in Exam
 1. Adding semicolon after if statement `if (mark >= pass);` that means everything in the body will be executed
 2. Lazy evaluation in for loop conditions `for (i = 0; a[i] != -1 && i < N; ...)`
