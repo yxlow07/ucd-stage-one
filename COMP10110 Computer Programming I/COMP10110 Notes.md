@@ -23,6 +23,7 @@ Module Coordinator: Michael O'Mahony
 > **Bit:** Fundamental unit of data in computer
 > **Byte:** A set of 8 bits ${}2^8=256{}$ possible values
 > **Library**: A set of compiled object files that can be linked with other codes to create exe
+> **Pointers**: Variable that hold address of another variable
 
 ___
 ### Binary Numbers
@@ -353,6 +354,12 @@ int main(void) {
 	typeName a, b;
 	a.x = 1; b.y = 2;
 }
+```
+#### Pointers
+```c
+int *x, val = 1; // Declaration of pointers
+ptr = &val; // Address operator
+printf("%d", *ptr) // Dereferencing, so it shows the value
 ```
 ### Common Stupid Mistakes in Exam
 1. Adding semicolon after if statement `if (mark >= pass);` that means everything in the body will be executed
