@@ -20,25 +20,6 @@
             }
           },
           {
-            "id": "559e3ad8b869ce70",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10110 Computer Programming I/Lectures/W11 L15 More functions.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W11 L15 More functions"
-            }
-          }
-        ],
-        "currentTab": 1
-      },
-      {
-        "id": "8005717982445630",
-        "type": "tabs",
-        "children": [
-          {
             "id": "42d1b57a85e87b88",
             "type": "leaf",
             "state": {
@@ -52,7 +33,8 @@
               "title": "COMP10110 Notes"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -225,10 +207,11 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "559e3ad8b869ce70",
+  "active": "42d1b57a85e87b88",
   "lastOpenFiles": [
-    "COMP10110 Computer Programming I/COMP10110 Notes.md",
+    "COMP10110 Computer Programming I/Lectures/W12 L16 More functions, errors, etc.pdf",
     "COMP10110 Computer Programming I/Lectures/W11 L15 More functions.pdf",
+    "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10110 Computer Programming I/Lectures/W10 L14 More functions and pointers.pdf",
     "COMP10110 Computer Programming I/Lectures/W10 L13 Functions and Scopes.pdf",
     "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf",
