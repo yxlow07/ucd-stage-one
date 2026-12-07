@@ -315,6 +315,7 @@ int isupper(char c) // 1 if c is uppercase char
 int tolower(char c) // Returns lowercase c
 int toupper(char c) // Returns uppercase c
 ```
+
 ### Common Stupid Mistakes in Exam
 1. Adding semicolon after if statement `if (mark >= pass);` that means everything in the body will be executed
 2. Lazy evaluation in for loop conditions `for (i = 0; a[i] != -1 && i < N; ...)`
