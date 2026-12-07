@@ -344,7 +344,11 @@ int main(void) {
 }
 
 // Simplified usage
-typedef struct typeName typeName
+typedef struct typeName
+{
+	int x,y,z;
+} typeName;
+
 int main(void) {
 	typeName a, b;
 	a.x = 1; b.y = 2;
