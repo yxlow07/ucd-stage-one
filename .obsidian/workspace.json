@@ -25,10 +25,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "COMP10110 Computer Programming I/Lectures/W10 L13 Functions and Scopes.pdf"
+                "file": "COMP10110 Computer Programming I/Lectures/W10 L14 More functions and pointers.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W10 L13 Functions and Scopes"
+              "title": "W10 L14 More functions and pointers"
             }
           }
         ],
@@ -227,9 +227,10 @@
   },
   "active": "42d1b57a85e87b88",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/Lectures/W10 L14 More functions and pointers.pdf",
+    "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10110 Computer Programming I/Lectures/W10 L13 Functions and Scopes.pdf",
     "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf",
-    "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "MATH10200 Matrix Algebra/Lectures/W7 Inverse, Adjoint, Minors, Cofactors and Determinants.pdf",
     "MATH10200 Matrix Algebra/Lectures/W6 Inverse and Determinants.pdf",
     "MATH10200 Matrix Algebra/Lectures/W5 Transpose and Graph Theory.pdf",
@@ -250,8 +251,6 @@
     "COMP10040 Computer Architecture/Practicals/2 Bit Comparator.circ",
     "COMP10040 Computer Architecture/Comparator_2bit.circ",
     "COMP10040 Computer Architecture/Comparator_2bit.circ.crdownload",
-    "Societies/desktop.ini",
-    "COMP10300 Functional Programming/desktop.ini",
     "MATH10200 Matrix Algebra/MATH10200_Quiz_Solutions.md",
     "MATH10200 Matrix Algebra/MATH10200_Practice_Problems.md",
     "img/Pasted image 20261019140451.png",
