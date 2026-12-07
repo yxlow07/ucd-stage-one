@@ -358,9 +358,12 @@ int main(void) {
 #### Pointers
 ```c
 int *x, val = 1; // Declaration of pointers
-ptr = &val; // Address operator
+x = &val; // Address operator, x now has the address of val
 printf("%d", *ptr) // Dereferencing, so it shows the value
+*x = 2; // Set val = 2
+fun(&x); // Passing by reference
 ```
+
 ### Common Stupid Mistakes in Exam
 1. Adding semicolon after if statement `if (mark >= pass);` that means everything in the body will be executed
 2. Lazy evaluation in for loop conditions `for (i = 0; a[i] != -1 && i < N; ...)`

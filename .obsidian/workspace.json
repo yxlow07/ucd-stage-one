@@ -25,10 +25,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "COMP10110 Computer Programming I/Lectures/W10 L14 More functions and pointers.pdf"
+                "file": "COMP10110 Computer Programming I/Lectures/W11 L15 More functions.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W10 L14 More functions and pointers"
+              "title": "W11 L15 More functions"
             }
           }
         ],
@@ -227,6 +227,7 @@
   },
   "active": "42d1b57a85e87b88",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/Lectures/W11 L15 More functions.pdf",
     "COMP10110 Computer Programming I/Lectures/W10 L14 More functions and pointers.pdf",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10110 Computer Programming I/Lectures/W10 L13 Functions and Scopes.pdf",
