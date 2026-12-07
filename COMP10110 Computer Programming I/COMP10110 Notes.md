@@ -327,6 +327,9 @@ int main(void) {}
 void fun(args) {}
 ```
 Functions are also known as *subprograms*
+Arguments
+- Pass by value
+- Pass by reference
 ### Common Stupid Mistakes in Exam
 1. Adding semicolon after if statement `if (mark >= pass);` that means everything in the body will be executed
 2. Lazy evaluation in for loop conditions `for (i = 0; a[i] != -1 && i < N; ...)`
