@@ -376,4 +376,12 @@ Working:
 ### Finite State Automata
 > **Finite State Automata**
 > Computing device that receives a string of inputs, reads the string 1-by-1 and from left-to-right, after last symbol halts and either *accept* or *reject* the input
+> 
+> **Formal Definition**
+> A deterministic finite state automaton is a quintuple
+> ${}DFSA = <Q, \Sigma, \delta, q_{0}, F>{}$
+> - ${}Q: \text{A finite, nonempty set of states}{}$
+> - ${}\forall \Sigma: \text{A finite input alphabet}{}$
+> - ${}\forall \delta: \text{A mapping from }Q \times \Sigma \text{ into }Q{}$
+> - ${}q_{0} {}$
 
