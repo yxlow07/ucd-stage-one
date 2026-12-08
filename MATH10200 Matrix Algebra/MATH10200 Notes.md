@@ -1,4 +1,3 @@
-# Linear Algebra Notes
 ## 1. Systems of linear equations
 
 **Def (Solution).**
