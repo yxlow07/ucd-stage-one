@@ -385,7 +385,6 @@ ${}DFSA = <Q, \Sigma, \delta, q_{0}, F>{}$
 - ${}\forall \delta: \text{A mapping from }Q \times \Sigma \text{ into }Q{}$
 - ${}q_{0} \in Q: \text{The initial state}{}$
 - ${}F \subseteq Q: \text{The set of final states}{}$
-
 #### Transition Matrix
 Example:
 $$
@@ -399,7 +398,6 @@ $$
 \end{array}
 $$
 ![[Pasted image 20261208205541.png]]
-
 #### Non-deterministic Finite State Automata
 It has more than one possible next state, at some point in the machine.
 
@@ -424,5 +422,13 @@ Potential Problems for FSA
 - Unrealistic loops: Infinite loops that terminates eventually
 #### FSAs with Output
 Output may be associated with:
-- Transition: **Mealy machine**
-- State: **Moore machine**
+- Transition: **Mealy machine** (top)
+- State: **Moore machine** (bottom)
+![[Pasted image 20261208211948.png]]
+How to read the above state diagram:
+- Mealy machine: `a:d` is the transition, meaning if we read `a`, we output `d`
+- Moore machine: `d0` is the state, meaning if we reach `0`, we output `d`
+#### Finite State Transducers
+Finite machine which refers to two tapes
+- One input tape
+- One output tape
