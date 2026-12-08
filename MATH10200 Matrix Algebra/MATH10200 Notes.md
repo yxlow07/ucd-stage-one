@@ -1,7 +1,8 @@
 # Linear Algebra Notes
 ## 1. Systems of linear equations
 
-**Def (Solution).** $(x_0, y_0)$ is a solution iff it makes the equation true.
+**Def (Solution).**
+$(x_0, y_0)$ is a solution iff it makes the equation true.
 
 **Def (ERO: elementary row operations).**
 - Multiply a row by $\lambda \in \mathbb{R}\setminus\{0\}$
@@ -318,24 +319,24 @@ $$\begin{pmatrix}3&4&1\\5&2&2\end{pmatrix}\begin{pmatrix}10\\20\\30\end{pmatrix}
 
 ## Corrections made
 
-| Where | Board said | Now says |
-|---|---|---|
-| Sums and products | start at $i=0$ | start at $i=1$ |
-| Dot product | $x_n y_n$ inside the sum | $x_i y_i$ |
-| ERO | add rows together | add a multiple of one row to another |
-| REF | everything else 0 | 0s below each leading 1 |
-| $Av$ | rows up to $R_n$ | rows up to $R_m$ |
-| $(AB)^T$ proof | $(AB)_{ji}$ in the last sum line | entry $(i,j)$ of $B^TA^T$ |
-| Invertible | $AB = I$ | $AB = BA = I$ |
-| $(AB)^{-1}$ | proof same as for transpose | direct multiplication proof |
-| Determinant | $\det(kA) = k\det(A)$ | $\det(kA) = k^n\det(A)$ |
-| Determinant zero | not linearly dependent | linearly dependent |
-| LU | $A=LU$ implies $A^{-1}$ exists | removed ($U$ can have a zero on its diagonal) |
-| $Ly=b$ | back substitution | forward substitution |
-| LU example | $y_3 = b_3 - 4b_2 - 3b_1$ | $y_3 = b_3 - 4b_2 + 5b_1$ |
-| Homogeneous | $b \in \mathbb{R}^n$ (zero) | $b = 0 \in \mathbb{R}^m$ |
-| Nullspace | $x = y + x_0$ | $x = x_b + y$ |
-| Example 17 | $R_4 - \frac32 R_1$ after scaling $R_1$ | $R_4 - 6R_1$ |
-| Example 17 | $R_3 \to R_3 - 3R_2 - 3R_3$, and $-\frac15 R_5$ | applied to $R_4$ |
-| Example 18 | third column of final matrices $0, 1$ | $-1, -1$ |
-| Example 18 | scale $R_2$, then $R_3 - 2R_2$ | $R_3 - 2R_2$ first, then scale |
+| Where             | Board said                                      | Now says                                      |
+| ----------------- | ----------------------------------------------- | --------------------------------------------- |
+| Sums and products | start at $i=0$                                  | start at $i=1$                                |
+| Dot product       | $x_n y_n$ inside the sum                        | $x_i y_i$                                     |
+| ERO               | add rows together                               | add a multiple of one row to another          |
+| REF               | everything else 0                               | 0s below each leading 1                       |
+| $Av$              | rows up to $R_n$                                | rows up to $R_m$                              |
+| $(AB)^T$ proof    | $(AB)_{ji}$ in the last sum line                | entry $(i,j)$ of $B^TA^T$                     |
+| Invertible        | $AB = I$                                        | $AB = BA = I$                                 |
+| $(AB)^{-1}$       | proof same as for transpose                     | direct multiplication proof                   |
+| Determinant       | $\det(kA) = k\det(A)$                           | $\det(kA) = k^n\det(A)$                       |
+| Determinant zero  | not linearly dependent                          | linearly dependent                            |
+| LU                | $A=LU$ implies $A^{-1}$ exists                  | removed ($U$ can have a zero on its diagonal) |
+| $Ly=b$            | back substitution                               | forward substitution                          |
+| LU example        | $y_3 = b_3 - 4b_2 - 3b_1$                       | $y_3 = b_3 - 4b_2 + 5b_1$                     |
+| Homogeneous       | $b \in \mathbb{R}^n$ (zero)                     | $b = 0 \in \mathbb{R}^m$                      |
+| Nullspace         | $x = y + x_0$                                   | $x = x_b + y$                                 |
+| Example 17        | $R_4 - \frac32 R_1$ after scaling $R_1$         | $R_4 - 6R_1$                                  |
+| Example 17        | $R_3 \to R_3 - 3R_2 - 3R_3$, and $-\frac15 R_5$ | applied to $R_4$                              |
+| Example 18        | third column of final matrices $0, 1$           | $-1, -1$                                      |
+| Example 18        | scale $R_2$, then $R_3 - 2R_2$                  | $R_3 - 2R_2$ first, then scale                |
