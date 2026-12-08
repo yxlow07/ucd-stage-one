@@ -386,5 +386,19 @@ Working:
 > - ${}q_{0} \in Q: \text{The initial state}{}$
 > - ${}F \subseteq Q: \text{The set of final states}{}$
 
+#### Transition Matrix
+Example:
+$$
+\begin{array}{c|cc}
+ & a & b \\
+ \hline 
+0 & 1 \\
+1 &  & 2 \\
+2 & 3 & 2 \\
+3
+\end{array}
+$$
+![[Pasted image 20261208205541.png]]
 
-
+#### Non-deterministic Finite State Automata
+It has more than one possible next state, at some point in the machine.

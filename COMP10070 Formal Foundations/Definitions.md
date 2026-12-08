@@ -66,3 +66,5 @@ Free variable, the existential quantification of which yields a true formula
 
 **Finite State Automata**
 Computing device that receives a string of inputs, reads the string 1-by-1 and from left-to-right, after last symbol halts and either accept or reject the input
+
+**Non Deterministic Finite State Automata**
