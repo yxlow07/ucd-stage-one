@@ -83,7 +83,7 @@ $$(AB)_{ij} = \sum_{k=1}^{n} A_{ik} B_{kj}$$
 > $$\big((AB)^T\big)_{ij} = (AB)_{ji} = \sum_{k=1}^{n} A_{jk} B_{ki} = \sum_{k=1}^{n} (A^T)_{kj} (B^T)_{ik}$$
 > The order does not yet match the matrix multiplication formula, so swap the factors:
 > $$= \sum_{k=1}^{n} (B^T)_{ik} (A^T)_{kj} = (B^T A^T)_{ij}$$
-> By generalisation, $(AB)^T = B^T A^T$. $\blacksquare$
+> By generalisation, $(AB)^T = B^T A^T$
 
 ### More facts
 - **Columns:** $AB = [\,AB_1 \mid AB_2 \mid \dots \mid AB_p\,]$, where $B_j$ is the $j$th column of $B$
