@@ -46,8 +46,21 @@
               "icon": "lucide-file-text",
               "title": "W6 L10 File IO, Dowhile, Switch case"
             }
+          },
+          {
+            "id": "9ab6f8c5a0b9ebc9",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10110 Computer Programming I/Exams/Reference Problems and Solutions.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Reference Problems and Solutions"
+            }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -219,13 +232,14 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "c53a71c3fcbde28f",
+  "active": "9ab6f8c5a0b9ebc9",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/Exams/C Reference.pdf",
+    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "COMP10110 Computer Programming I/Exams/Reference Problems and Solutions.pdf",
     "COMP10110 Computer Programming I/Exams/off_by_one_c_lab_answers.pdf",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10110 Computer Programming I/Lectures/W6 L10 File IO, Dowhile, Switch case.pdf",
-    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "COMP10110 Computer Programming I/Practical/Practical 8/desktop.ini",
     "COMP10040 Computer Architecture/Practicals/img/desktop.ini",
     "COMP10070 Formal Foundations/Lectures/desktop.ini",
@@ -233,7 +247,6 @@
     "MATH10200 Matrix Algebra/Assignments/desktop.ini",
     "desktop.ini",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md.crdownload",
-    "MATH10200 Matrix Algebra/Lectures/W10 Cramers' Rule and SLEs.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10040 Computer Architecture/Practicals/Challenge Sheet 3 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 22 Solution.md",
