@@ -383,5 +383,8 @@ Working:
 > - ${}Q: \text{A finite, nonempty set of states}{}$
 > - ${}\forall \Sigma: \text{A finite input alphabet}{}$
 > - ${}\forall \delta: \text{A mapping from }Q \times \Sigma \text{ into }Q{}$
-> - ${}q_{0} {}$
+> - ${}q_{0} \in Q: \text{The initial state}{}$
+> - ${}F \subseteq Q: \text{The set of final states}{}$
+
+
 
