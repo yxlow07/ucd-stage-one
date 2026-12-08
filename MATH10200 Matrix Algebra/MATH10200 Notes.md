@@ -1,5 +1,6 @@
 ## 1. Systems of linear equations
 **Solution** $(x_0, y_0)$ is a solution $\Rightarrow$ it makes the equation true
+
 **ERO (elementary row operations)**
 - Multiply a row by $\lambda \in \mathbb{R}\setminus\{0\}$
 - Add a multiple of one row to another
