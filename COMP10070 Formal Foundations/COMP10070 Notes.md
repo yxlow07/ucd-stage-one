@@ -432,3 +432,16 @@ How to read the above state diagram:
 Finite machine which refers to two tapes
 - One input tape
 - One output tape
+**Formal Definition**
+A deterministic finite state transducer is a sextuple
+${}DFST= <Q, \Sigma, \Delta, \delta, q_{0}, F>{}$
+where
+- ${}Q: \text{A finite, nonempty set of states}{}$
+- ${}\Sigma, \text{A finite input alphabet}{}$
+- ${}\Delta: \text{A finite output alphabet}{}$
+- ${}\delta: \text{A mapping from }Q\times\Sigma \text{ into }Q\times\Delta^*{}$
+- ${}q_{0} \in Q : \text{The initial state}{}$
+- ${}F\subseteq Q: \text{The set of final states}{}$
+
+Only a ${}\delta{}$ is defined in this case, which scans symbols from ${}\Sigma{}$ and ${}\Delta{}$.
+However, we can separate ${}\delta \to \delta, \lambda{}$ where the former maps ${}Q\times\Sigma{}$ and the latter maps ${}Q\times\Delta{}$
