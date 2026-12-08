@@ -375,5 +375,5 @@ Working:
 3. Conclusion: Therefore by the 1st Principle of Mathematical Induction, the conjecture is true for all ${}n\geq 1{}$
 ### Finite State Automata
 > **Finite State Automata**
-> Computing device that receives a string of inputs, reads the string 1-by-1 and from left-to-right, after last symbol halts and either accept or reject the input
+> Computing device that receives a string of inputs, reads the string 1-by-1 and from left-to-right, after last symbol halts and either *accept* or *reject* the input
 
