@@ -34,8 +34,21 @@
               "icon": "lucide-file",
               "title": "COMP10110 Notes"
             }
+          },
+          {
+            "id": "3b104c4e6ff2a725",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10110 Computer Programming I/Lectures/W6 L10 File IO, Dowhile, Switch case.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W6 L10 File IO, Dowhile, Switch case"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -97,8 +110,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 339.5,
-    "collapsed": true
+    "width": 339.5
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -208,8 +220,11 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "c53a71c3fcbde28f",
+  "active": "42d1b57a85e87b88",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/Lectures/W6 L10 File IO, Dowhile, Switch case.pdf",
+    "COMP10110 Computer Programming I/COMP10110 Notes.md",
+    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "COMP10110 Computer Programming I/Practical/Practical 8/desktop.ini",
     "COMP10040 Computer Architecture/Practicals/img/desktop.ini",
     "COMP10070 Formal Foundations/Lectures/desktop.ini",
@@ -217,12 +232,9 @@
     "MATH10200 Matrix Algebra/Assignments/desktop.ini",
     "desktop.ini",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md.crdownload",
-    "COMP10110 Computer Programming I/COMP10110 Notes.md",
-    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "MATH10200 Matrix Algebra/Lectures/W10 Cramers' Rule and SLEs.pdf",
     "MATH10200 Matrix Algebra/Lectures/W9 LU Decomp, Elementary Matrices.pdf",
     "MATH10200 Matrix Algebra/Lectures/W8 Determinants, Triangular Matrix and Summary of Determinants.pdf",
-    "MATH10200 Matrix Algebra/Lectures/W7 Inverse, Adjoint, Minors, Cofactors and Determinants.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10040 Computer Architecture/Practicals/Challenge Sheet 3 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 22 Solution.md",
