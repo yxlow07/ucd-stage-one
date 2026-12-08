@@ -230,11 +230,11 @@ $$
 ### Determinant rules
 > [!todo] Prove these
 
-| Row operation $A \to B$ | Effect |
-|---|---|
-| $R_i \leftrightarrow R_j$ | $\det(B) = -\det(A)$ |
-| $R_i \to R_i + \lambda R_j \ (i \neq j)$ | $\det(B) = \det(A)$ |
-| $R_i \to \lambda R_i$ | $\det(B) = \lambda\det(A)$ |
+| Row operation $A \to B$                  | Effect                     |
+| ---------------------------------------- | -------------------------- |
+| $R_i \leftrightarrow R_j$                | $\det(B) = -\det(A)$       |
+| $R_i \to R_i + \lambda R_j \ (i \neq j)$ | $\det(B) = \det(A)$        |
+| $R_i \to \lambda R_i$                    | $\det(B) = \lambda\det(A)$ |
 ### ERO method for determinants
 1. Reduce to upper triangular form $U$ with EROs
 2. $\det(U) = \prod_{i=1}^{n} u_{ii}$
