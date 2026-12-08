@@ -13,44 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "COMP10070 Formal Foundations/COMP10070 Notes.md",
-                "mode": "source",
+                "file": "COMP10110 Computer Programming I/COMP10110 Notes.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "COMP10070 Notes"
-            }
-          }
-        ]
-      },
-      {
-        "id": "66abe1ca144f1410",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "76a003de7310157d",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W7 L10 Predicate Logic"
-            }
-          },
-          {
-            "id": "634ad11f6371259c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 19 Solution.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "W10 Tutorial 19 Solution"
+              "title": "COMP10110 Notes"
             }
           }
         ]
@@ -215,43 +183,51 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "279b6f03c79685b8",
+  "active": "f63ee17ccc7cc3ea",
   "lastOpenFiles": [
-    "COMP10110 Computer Programming I/Practical/Practical 10/main.c",
-    "COMP10330 Critical Thinking/Practicals/Practical 11.docx",
-    "COMP10330 Critical Thinking/Lectures/W11 L17 Complex systems failure and accountability.pdf",
-    "COMP10300 Functional Programming/Practice/COMP10300_practical_questions_with_answers.md",
-    "COMP10300 Functional Programming/Practice/COMP10300_practical_questions.md",
-    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 22.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 22 Solution.md",
-    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 21.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 21 Solution.md",
-    "COMP10070 Formal Foundations/Lectures/W12 L21 Regular Expressions.pdf",
-    "COMP10070 Formal Foundations/Lectures/W12 L20 Finite State Automata 2.pdf",
-    "COMP10070 Formal Foundations/Lectures/W11 L19 Finite State Automaton.pdf",
-    "COMP10110 Computer Programming I/Practical/Practical 10",
-    "COMP10070 Formal Foundations/Lectures/W7 L10 Predicate Logic.pdf",
-    "COMP10070 Formal Foundations/COMP10070 Notes.md",
-    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 19 Solution.md",
-    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 19.pdf",
-    "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 20 Solution.md",
-    "COMP10070 Formal Foundations/Tutorials/W10 Tutorial 18 Solution.md",
-    "COMP10110 Computer Programming I/COMP10110 Notes.md",
-    "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 17 Solution.md",
-    "COMP10040 Computer Architecture/Practicals/Challenge Sheet 2.md",
-    "COMP10070 Formal Foundations/Tutorials/W9 Tutorial 16 Solution.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_20_Solutions.pdf",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_20_Solutions.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_19_Solutions.pdf",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_19_Solutions.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_18_Solutions.pdf",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_18_Solutions.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_17_Solutions.pdf",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_17_Solutions.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_16_Solutions.pdf",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_16_Solutions.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_15_Solutions.pdf",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_15_Solutions.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_14_Solutions.pdf",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_14_Solutions.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_13_Solutions.pdf",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_13_Solutions.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_12_Solutions.pdf",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_12_Solutions.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_11_Solutions.pdf",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_11_Solutions.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_10_Solutions.pdf",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_10_Solutions.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_09_Solutions.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_08_Solutions.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_07_Solutions.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_06_Solutions.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_05_Solutions.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_04_Solutions.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_03_Solutions.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_02_Solutions.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Practice_Paper_01_Solutions.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/README.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Practice_Paper_20.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Practice_Paper_19.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Practice_Paper_18.md",
+    "MATH10200 Matrix Algebra/Exams/Practice/Practice_Paper_17.md",
+    "COMP10040 Computer Architecture/Practicals/img/circuit.png",
+    "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261203172316.png",
+    "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261203172301.png",
+    "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261203172238.png",
+    "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261203171629.png",
     "COMP10070 Formal Foundations/Logical Laws.jpg",
-    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
-    "COMP10110 Computer Programming I/Example Programs.md",
-    "Events Tracking.md",
     "COMP10110 Computer Programming I/img/Pasted image 20261029151606.png",
-    "COMP10070 Formal Foundations/Tutorials/W8 Tutorial 15 Solution.md",
-    "COMP10070 Formal Foundations/Definitions.md",
-    "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 13 Solution.md",
-    "COMP10070 Formal Foundations/Tutorials/W7 Tutorial 12 Solution.md",
-    "COMP10070 Formal Foundations/Tutorials/W4 Tutorial 5 Solution.md",
-    "MATH10200 Matrix Algebra/Assignments Solutions/Assignment 2.excalidraw.md",
-    "MATH10200 Matrix Algebra/Notes.md",
     "Untitled.canvas"
   ]
 }
