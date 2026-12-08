@@ -422,3 +422,7 @@ Potential Problems for FSA
 - State explosion: Too much details added
 - Uncertainty: Hard to model real life
 - Unrealistic loops: Infinite loops that terminates eventually
+#### FSAs with Output
+Output may be associated with:
+- Transition: **Mealy machine**
+- State: **Moore machine**
