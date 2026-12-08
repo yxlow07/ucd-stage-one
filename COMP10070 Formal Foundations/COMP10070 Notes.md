@@ -411,3 +411,14 @@ Where:
 - ${}\forall \delta: \text{A mapping from Q} \times \Sigma \text{ into } \wp(Q){}$
 - ${}q_{0}\in Q: \text{The initial state}{}$
 - ${}F \subseteq Q: \text{The set of final states}{}$
+
+Alternative notational models
+- Formal quintuple notation
+- State transition diagram
+- Transition table
+- Regular expression
+
+Potential Problems for FSA
+- State explosion: Too much details added
+- Uncertainty: Hard to model real life
+- Unrealistic loops: Infinite loops that terminates eventually
