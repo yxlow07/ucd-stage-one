@@ -376,15 +376,15 @@ Working:
 ### Finite State Automata
 > **Finite State Automata**
 > Computing device that receives a string of inputs, reads the string 1-by-1 and from left-to-right, after last symbol halts and either *accept* or *reject* the input
-> 
-> **Formal Definition**
-> A deterministic finite state automaton is a quintuple
-> ${}DFSA = <Q, \Sigma, \delta, q_{0}, F>{}$
-> - ${}Q: \text{A finite, nonempty set of states}{}$
-> - ${}\forall \Sigma: \text{A finite input alphabet}{}$
-> - ${}\forall \delta: \text{A mapping from }Q \times \Sigma \text{ into }Q{}$
-> - ${}q_{0} \in Q: \text{The initial state}{}$
-> - ${}F \subseteq Q: \text{The set of final states}{}$
+
+**Formal Definition**
+A deterministic finite state automaton is a quintuple
+${}DFSA = <Q, \Sigma, \delta, q_{0}, F>{}$
+- ${}Q: \text{A finite, nonempty set of states}{}$
+- ${}\forall \Sigma: \text{A finite input alphabet}{}$
+- ${}\forall \delta: \text{A mapping from }Q \times \Sigma \text{ into }Q{}$
+- ${}q_{0} \in Q: \text{The initial state}{}$
+- ${}F \subseteq Q: \text{The set of final states}{}$
 
 #### Transition Matrix
 Example:
@@ -402,3 +402,12 @@ $$
 
 #### Non-deterministic Finite State Automata
 It has more than one possible next state, at some point in the machine.
+
+A nondeterministic finite state automaton is a quintuple
+${}NDFSA = <Q, \Sigma, \delta, q_{0}, F>{}$
+Where:
+- ${}Q: \text{A finite, nonempty set of states}{}$
+- ${}\forall \Sigma: \text{A finite input alphabet}{}$
+- ${}\forall \delta: \text{A mapping from Q} \times \Sigma \text{ into } \wp(Q){}$
+- ${}q_{0}\in Q: \text{The initial state}{}$
+- ${}F \subseteq Q: \text{The set of final states}{}$
