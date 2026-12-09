@@ -406,3 +406,6 @@ x = {1, 2, 3, 4, 5}; // Throw an error
 17. `#define` should not end with `;`
 18. `fopen(fp, 'w'` erases file content immediately
 19. Remember to close with `fclose(fp)`
+20. It's always better to use `char var[size]` instead of `char *var` since we would need to malloc if different sizes.
+21. Cast `(int) strlen(str)` if comparing sizes
+22. `isspace()` from `ctype.h` is very useful to check whitespace
