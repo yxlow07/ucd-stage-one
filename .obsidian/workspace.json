@@ -6,6 +6,7 @@
       {
         "id": "53dab263d6e709be",
         "type": "tabs",
+        "dimension": 46.33413461538461,
         "children": [
           {
             "id": "c53a71c3fcbde28f",
@@ -53,6 +54,7 @@
       {
         "id": "eb13306b994d7a82",
         "type": "tabs",
+        "dimension": 53.66586538461539,
         "children": [
           {
             "id": "8a36fbded2eef19a",
@@ -282,13 +284,13 @@
   },
   "active": "3b104c4e6ff2a725",
   "lastOpenFiles": [
-    "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf",
-    "COMP10110 Computer Programming I/COMP10110 Notes.md",
-    "COMP10110 Computer Programming I/Exams/Practical Answers.pdf",
-    "COMP10110 Computer Programming I/Lectures/W6 L10 File IO, Dowhile, Switch case.pdf",
-    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Definitions.md",
+    "COMP10110 Computer Programming I/Exams/Practical Answers.pdf",
+    "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf",
+    "COMP10110 Computer Programming I/COMP10110 Notes.md",
+    "COMP10110 Computer Programming I/Lectures/W6 L10 File IO, Dowhile, Switch case.pdf",
+    "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "COMP10110 Computer Programming I/Exams/C Reference Simple.pdf",
     "COMP10070 Formal Foundations/Lectures/W12 L20 Finite State Automata 2.pdf",
     "COMP10110 Computer Programming I/Exams/C Reference Simple.pdf.crdownload",
