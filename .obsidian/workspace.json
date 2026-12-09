@@ -171,8 +171,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 339.5,
-    "collapsed": true
+    "width": 339.5
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -284,6 +283,7 @@
   },
   "active": "3b104c4e6ff2a725",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/Exams/main.c",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Definitions.md",
     "COMP10110 Computer Programming I/Exams/Practical Answers.pdf",
