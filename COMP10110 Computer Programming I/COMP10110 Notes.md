@@ -303,6 +303,9 @@ Practice problem:
 2. `fputs()`: Writes a string to a file
 3. `fgetc()`: Reads a character from a file
 4. `fputc()`: Writes a character to a file
+```c
+
+```
 #### Assertions
 `#include <assert.h>`
 Usage: `assert(cond);` 
