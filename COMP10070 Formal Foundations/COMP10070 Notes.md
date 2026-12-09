@@ -341,7 +341,8 @@ Always eliminate ${}\exists{}$ before ${}\forall{}$
 	\forall x \bullet p(x,y) & \text{Invalid Step}
 	\end{array}
 	$$ 
-5. Within scope of assumption, don't generalise on basis of the variable appearing in assumption	$$
+5. Within scope of assumption, don't generalise on basis of the variable appearing in assumption	
+$$
 	\begin{array}{l@{\qquad}r}
 	p(x) & \text{Assumption} \\
 	\forall y \bullet p(y) & \text{Invalid}
