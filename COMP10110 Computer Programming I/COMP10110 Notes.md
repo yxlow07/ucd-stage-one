@@ -304,7 +304,15 @@ Practice problem:
 3. `fgetc()`: Reads a character from a file
 4. `fputc()`: Writes a character to a file
 ```c
+// fgets read lines with spaces
+char msg[100];
+fgets(msg, 100-1, stdin) != NULL;
+fgets(msg, 100-1, fp);
+fputs(msg, fp);
 
+// Read character
+int ch = fgetc(fp);
+fputc(ch, fp);
 ```
 #### Assertions
 `#include <assert.h>`
@@ -397,3 +405,4 @@ x = {1, 2, 3, 4, 5}; // Throw an error
 16. By using width of printed variables, whitespace is added on the left.
 17. `#define` should not end with `;`
 18. `fopen(fp, 'w'` erases file content immediately
+19. Remember to close with `fclose(fp)`

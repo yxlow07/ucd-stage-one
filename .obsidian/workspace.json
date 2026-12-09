@@ -169,7 +169,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 339.5
+    "width": 339.5,
+    "collapsed": true
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -279,8 +280,9 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "3b104c4e6ff2a725",
+  "active": "42d1b57a85e87b88",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf",
     "COMP10110 Computer Programming I/Lectures/W6 L10 File IO, Dowhile, Switch case.pdf",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
