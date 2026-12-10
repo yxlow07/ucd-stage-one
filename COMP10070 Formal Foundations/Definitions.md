@@ -10,11 +10,11 @@ Sentence with one meaning but distinction between true and false is not clear (q
 **Argument**
 Relationship between statements, ordered in a way so that some sentences (*premises*) serve as basis to accept another statement (*conclusion*)
 
-**Proposition**
+**Proposition**/
 Underlying meaning of a declarative sentence, which is either true or false
 
-**Prime propositions**
-Most basic type of propositions, basic building blocks which are used to construct complex expressions
+**Prime propositions**/
+Most basic type of propositions, basic building blocks which are used to construct complex expressions known as compound propositions
 
 **Compound propositions**
 Complex expressions constructed using prime propositions
@@ -22,7 +22,7 @@ Complex expressions constructed using prime propositions
 **Language**
 A set (finite or infinite) of sentences, each finite in length and constructed out of a finite set of elements
 
-**Formula**
+**Formula**/
 Sentence (in this case, in propositional logic) written using the alphabet of the language (*symbols/identifiers*, *punctuation* and *propositional connectives*)
 
 **Well-formed Formula**
