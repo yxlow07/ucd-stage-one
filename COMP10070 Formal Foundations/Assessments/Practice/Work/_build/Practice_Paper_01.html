@@ -1,0 +1,161 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Practice Paper 01</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script>
+<style>
+@page { size: A4; margin: 18mm 18mm 20mm 18mm; }
+body { font-family: "Latin Modern Roman", "CMU Serif", Cambria, "Times New Roman", serif; font-size: 11.5pt; line-height: 1.45; color: #111; }
+h1 { text-align: center; font-size: 22pt; margin: 0 0 2mm 0; }
+h2 { text-align: center; font-size: 15pt; margin: 0 0 4mm 0; }
+h3 { font-size: 12.5pt; margin: 6mm 0 2mm 0; break-after: avoid; }
+p { margin: 1.5mm 0; }
+hr { border: 0; border-top: 1px solid #555; margin: 4mm 0; }
+blockquote { margin: 2mm 0 3mm 0; padding: 2mm 4mm; border-left: 3px solid #2a6; background: #f3faf5; }
+blockquote p { margin: 1mm 0; }
+table { border-collapse: collapse; margin: 2mm auto; }
+th, td { border: 1px solid #777; padding: 1mm 3mm; text-align: center; }
+code { font-family: Consolas, monospace; font-size: 10pt; }
+.space { border: 1px dashed #bbb; border-radius: 2mm; margin: 2mm 0 4mm 0; break-inside: avoid; }
+.pb { break-after: page; }
+.mermaid { text-align: center; margin: 2mm 0; }
+.q { break-inside: avoid; }
+.cover { text-align:center; margin-top: 30mm; }
+.katex-display { margin: 2mm 0; }
+</style></head><body>
+<h1>COMP 10070 Formal Foundations</h1>
+<h2>Practice Paper 01</h2>
+<p><em>Unofficial practice paper, written in the style of the COMP10070 final assessment. It covers Lectures 1–19: propositional logic, predicate logic, mathematical induction and finite state automata. Lectures 20 (FSA 2) and 21 (Regular Expressions) are not examined and are not included.</em></p>
+<p><strong>Time allowed:</strong> 2 hours (120 minutes)<br />
+<strong>Materials permitted:</strong> None<br />
+<strong>Instructions:</strong> Answer <strong>all</strong> questions. Annotate every proof step with the name of the Logical Law or Inference Rule used.<br />
+<strong>Name / student number:</strong> ______________________</p>
+<p>Symbols: $\neg\quad \land\quad \lor\quad \Rightarrow\quad \Leftrightarrow\quad \Longleftrightarrow\quad \forall\quad \exists\quad \bullet$</p>
+<hr />
+<div class="q"><h3>Question 1</h3>
+<p>Define a <em>tautology</em>, a <em>contradiction</em> and a <em>contingent proposition</em>.</p>
+<p><div class="space" style="height:3.5cm"></div></p>
+</div><div class="q"><h3>Question 2</h3>
+<p>For each of the following, state whether it is a proposition and, if so, whether it is true or false.</p>
+<p>(a) Paris is the capital of France.<br />
+(b) 7 is an even number.<br />
+(c) Close the door!<br />
+(d) $3 \times 4 + 2 = 14$.<br />
+(e) Is it raining in Belfield?<br />
+(f) $x + 1 = 5$.<br />
+(g) Dublin is in Ireland.<br />
+(h) Every prime number is odd.</p>
+<p><div class="space" style="height:4cm"></div></p>
+</div><div class="q"><h3>Question 3</h3>
+<p>What is meant by saying that two formulae are <em>logically equivalent</em>?</p>
+<p><div class="space" style="height:3cm"></div></p>
+</div><div class="q"><h3>Question 4</h3>
+<p>Using a truth table, determine whether the following is a tautology, a contradiction or a contingent proposition:</p>
+<p>$$((p \Rightarrow q) \land p) \Rightarrow q$$</p>
+<p><div class="space" style="height:6cm"></div></p>
+</div><div class="q"><h3>Question 5</h3>
+<p>Prove the following logical equivalence using a transformational (equivalence) proof. Annotate each step of the proof with the name of the law used in that step.</p>
+<p>$$\neg(p \lor (\neg p \land q)) \Longleftrightarrow \neg p \land \neg q$$</p>
+<p><div class="space" style="height:8cm"></div></p>
+</div><div class="q"><h3>Question 6</h3>
+<p>Using a truth table, demonstrate the validity of the following inference rule:</p>
+<p>$$\begin{array}{c} p \Rightarrow q \\ q \Rightarrow r \\ \hline p \Rightarrow r \end{array}$$</p>
+<p><div class="space" style="height:8cm"></div></p>
+</div><div class="q"><h3>Question 7</h3>
+<p>Fill in the missing lines in the following inference rules:</p>
+<p>(a) $\begin{array}{c} p \Rightarrow q \\ \dots \\ \hline \neg p \end{array}$ $\qquad$ (b) $\begin{array}{c} p \lor q \\ \dots \\ \hline p \end{array}$ $\qquad$ (c) $\begin{array}{c} p \\ \dots \\ \hline q \end{array}$ $\qquad$ (d) $\begin{array}{c} p \Rightarrow q \\ q \Rightarrow r \\ \hline \dots \end{array}$ $\qquad$ (e) $\begin{array}{c} p \Leftrightarrow q \\ \dots \\ \hline p \Leftrightarrow r \end{array}$</p>
+<p><div class="space" style="height:3cm"></div></p>
+</div><div class="q"><h3>Question 8</h3>
+<p>Consider the following argument:</p>
+<blockquote>
+<p>If it rains, then the match is cancelled. If the match is cancelled or the pitch is flooded, then the team trains indoors. If the team trains indoors, then the gym is booked. The gym is not booked. Therefore, it does not rain.</p>
+</blockquote>
+<p>(a) Identify the prime propositions in this argument.<br />
+(b) Formalise the argument in propositional logic.<br />
+(c) Using proof by contradiction, or another technique of your choice, prove that the argument is valid. Ensure that each step of the proof is annotated with the name of the Logical Law or Inference Rule used in that step.</p>
+<p><div class="space" style="height:16cm"></div></p>
+</div><div class="q"><h3>Question 9</h3>
+<p>What is a <em>quantifier</em>? Name the two quantifiers used in predicate logic and give the symbol for each.</p>
+<p><div class="space" style="height:3cm"></div></p>
+</div><div class="q"><h3>Question 10</h3>
+<p>What is an <em>n-ary predicate</em>? Give an example of a binary predicate.</p>
+<p><div class="space" style="height:3cm"></div></p>
+</div><div class="q"><h3>Question 11</h3>
+<p>Using appropriate predicates ($student(x)$, $clever(x)$, $lazy(x)$, $passes(x)$), express the following arguments in predicate logic:</p>
+<p>(a) All clever students pass. Mary is a clever student. Therefore, Mary passes.<br />
+(b) Some students are lazy. No lazy student passes. Therefore, some students do not pass.</p>
+<p><div class="space" style="height:6cm"></div></p>
+</div><div class="q"><h3>Question 12</h3>
+<p>Given the following premises, prove $\exists x \bullet furry(x) \land black(x)$:</p>
+<p>$\forall x \bullet cat(x) \Rightarrow mammal(x) \land furry(x)$<br />
+$\exists x \bullet \neg(cat(x) \Rightarrow \neg black(x))$</p>
+<p><div class="space" style="height:12cm"></div></p>
+</div><div class="q"><h3>Question 13</h3>
+<p>All programmers and testers in a software company are graduates. However, it is not the case that all employees of the company are graduates. Prove that there are some employees who are not programmers.</p>
+<p><div class="space" style="height:13cm"></div></p>
+</div><div class="q"><h3>Question 14</h3>
+<p>Establish the validity of the following argument:</p>
+<blockquote>
+<p>Every dog that is trained obeys its owner. Rex is a dog. Tom owns Rex. Rex does not obey Tom. Therefore, Rex is not trained.</p>
+</blockquote>
+<p>(Hint: use the predicates $dog(x)$, $trained(x)$, $owns(x, y)$ and $obeys(x, y)$ to express the argument in predicate logic. Then use an indirect proof (proof by contradiction), or another technique, to establish the validity of the argument.)</p>
+<p><div class="space" style="height:14cm"></div></p>
+</div><div class="q"><h3>Question 15</h3>
+<p>Prove the following by mathematical induction for all $n \in \mathcal{N}$:</p>
+<p>$$1 + 3 + 5 + \dots + (2n - 1) = n^2$$</p>
+<p><div class="space" style="height:9cm"></div></p>
+</div><div class="q"><h3>Question 16</h3>
+<p>Prove the following by mathematical induction for all $n \in \mathcal{N}$:</p>
+<p>$$\sum_{i=1}^{n} i(i+1) = \frac{n(n+1)(n+2)}{3}$$</p>
+<p><div class="space" style="height:10cm"></div></p>
+</div><div class="q"><h3>Question 17</h3>
+<p>A <strong>Deterministic Finite State Automaton</strong> can be formally defined as a quintuple:</p>
+<p>$$\text{DFSA} = \langle Q, \Sigma, \delta, q_0, F \rangle$$</p>
+<p>Define each of the components of the quintuple. What makes the automaton <em>deterministic</em>?</p>
+<p><div class="space" style="height:6cm"></div></p>
+</div><div class="q"><h3>Question 18</h3>
+<p>List all the strings accepted by the finite state automaton below (state 3 is the final state):</p>
+<p><div class="mermaid">flowchart LR
+  classDef hide fill:none,stroke:none
+  classDef fin stroke-width:3px
+  S[start]:::hide --&gt; q0((0))
+  q0 --&gt;|b| q1((1))
+  q0 --&gt;|c| q1
+  q0 --&gt;|h| q1
+  q1 --&gt;|a| q2((2))
+  q1 --&gt;|u| q2
+  q2 --&gt;|t| q3(((3))):::fin
+  q2 --&gt;|g| q3
+</div></p>
+<p><div class="space" style="height:4cm"></div></p>
+</div><div class="q"><h3>Question 19</h3>
+<p>Consider the following specification of a finite state automaton:</p>
+<p>$Q = \{0, 1, 2, 3, 4, 5\}$<br />
+$\Sigma = \{red, green, blue, yellow, white\}$<br />
+$q_0 = 0$<br />
+$F \subseteq Q = \{3, 5\}$<br />
+$\delta(0, red) = 1$, $\delta(0, blue) = 2$, $\delta(1, green) = 1$, $\delta(1, yellow) = 3$, $\delta(2, white) = 3$, $\delta(2, white) = 4$, $\delta(3, blue) = 5$, $\delta(4, green) = 4$, $\delta(4, red) = 5$</p>
+<p>(a) Draw the transition diagram for this automaton.<br />
+(b) Are the following sequences of colours accepted or rejected? In each case, give the sequence of states that the machine moves into.</p>
+<p>i. red yellow<br />
+ii. red green green yellow blue<br />
+iii. blue white<br />
+iv. blue white green red<br />
+v. red green<br />
+vi. blue white red<br />
+vii. red yellow blue blue<br />
+viii. blue</p>
+<p>(c) Is the automaton deterministic or non-deterministic? Give reason(s) for your answer.</p>
+<p><div class="space" style="height:17cm"></div></p>
+</div><div class="q"><h3>Question 20</h3>
+<p>Assuming the alphabet $\Sigma = \{a, b, c\}$, create a finite state automaton that accepts strings consisting of a single $b$, followed by any number (including zero) of $a$s, followed by either a single $c$ or the pair $bc$.</p>
+<p>(a) Draw the transition diagram for this automaton.<br />
+(b) Give the transition matrix for this automaton.<br />
+(c) Give the formal definition of this automaton.</p>
+<p><div class="space" style="height:17cm"></div></p>
+<hr />
+<p><strong>End of paper.</strong></p></div>
+<script>
+renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}], throwOnError:false});
+mermaid.initialize({startOnLoad:true, theme:'neutral', flowchart:{curve:'basis'}});
+</script></body></html>

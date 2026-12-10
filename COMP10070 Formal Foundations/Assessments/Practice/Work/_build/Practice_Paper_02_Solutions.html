@@ -1,0 +1,422 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Practice Paper 02 Solutions</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script>
+<style>
+@page { size: A4; margin: 18mm 18mm 20mm 18mm; }
+body { font-family: "Latin Modern Roman", "CMU Serif", Cambria, "Times New Roman", serif; font-size: 11.5pt; line-height: 1.45; color: #111; }
+h1 { text-align: center; font-size: 22pt; margin: 0 0 2mm 0; }
+h2 { text-align: center; font-size: 15pt; margin: 0 0 4mm 0; }
+h3 { font-size: 12.5pt; margin: 6mm 0 2mm 0; break-after: avoid; }
+p { margin: 1.5mm 0; }
+hr { border: 0; border-top: 1px solid #555; margin: 4mm 0; }
+blockquote { margin: 2mm 0 3mm 0; padding: 2mm 4mm; border-left: 3px solid #2a6; background: #f3faf5; }
+blockquote p { margin: 1mm 0; }
+table { border-collapse: collapse; margin: 2mm auto; }
+th, td { border: 1px solid #777; padding: 1mm 3mm; text-align: center; }
+code { font-family: Consolas, monospace; font-size: 10pt; }
+.space { border: 1px dashed #bbb; border-radius: 2mm; margin: 2mm 0 4mm 0; break-inside: avoid; }
+.pb { break-after: page; }
+.mermaid { text-align: center; margin: 2mm 0; }
+.q { break-inside: avoid; }
+.cover { text-align:center; margin-top: 30mm; }
+.katex-display { margin: 2mm 0; }
+</style></head><body>
+<h1>COMP 10070 Formal Foundations</h1>
+<h2>Practice Paper 02: Solutions</h2>
+<p><em>Worked solutions. Proofs show one valid route: any correct sequence of laws and rules earns full credit, provided every step is annotated. De Morgan's 1st Law $\neg(p\land q)\Longleftrightarrow\neg p\lor\neg q$; De Morgan's 2nd Law $\neg(p\lor q)\Longleftrightarrow\neg p\land\neg q$. Every truth table, trace and identity has been machine-checked.</em></p>
+<hr />
+<div class="q"><h3>Question 1</h3>
+<blockquote>
+<p><strong>Answer.</strong> An argument (premises $\to$ conclusion) is <strong>valid</strong> if whenever all of its premises are true, the conclusion is also true. Equivalently, the implication (premise$_1$ $\land \dots \land$ premise$_n$) $\Rightarrow$ conclusion is a tautology. Validity depends on the <em>form</em> of the argument, not on whether the premises are actually true.</p>
+</blockquote>
+</div><div class="q"><h3>Question 2</h3>
+<blockquote>
+<p>(a) Proposition, <strong>false</strong>.<br />
+(b) Proposition, <strong>false</strong> ($10 - 6 = 4$).<br />
+(c) Not a proposition (question).<br />
+(d) Not a proposition (request/command).<br />
+(e) Proposition, <strong>true</strong>.<br />
+(f) Proposition, <strong>false</strong>.<br />
+(g) Not a proposition (exclamation).<br />
+(h) Proposition, <strong>true</strong> (in Euclidean geometry).</p>
+</blockquote>
+</div><div class="q"><h3>Question 3</h3>
+<blockquote>
+<p><strong>Answer.</strong> An <strong>inference rule</strong> is a primitive valid argument form, used as a step in a deductive proof. Each rule enables the <em>introduction</em> (I) or <em>elimination</em> (E) of a logical connective. It has two parts separated by a horizontal line: <strong>above</strong> the line is a list of formula patterns (premises) that must already appear in the proof; <strong>below</strong> the line is the formula that may then be deduced. Each propositional variable may stand for an arbitrarily complex formula. E.g. Modus Ponens: $\dfrac{p \Rightarrow q \quad p}{q}$.</p>
+</blockquote>
+</div><div class="q"><h3>Question 4</h3>
+<p>$(p \land \neg q) \land (p \Rightarrow q)$</p>
+<blockquote>
+<table>
+<thead>
+<tr>
+<th>$p$</th>
+<th>$q$</th>
+<th>$\neg q$</th>
+<th>$p \land \neg q$</th>
+<th>$p \Rightarrow q$</th>
+<th>whole</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td><strong>F</strong></td>
+</tr>
+<tr>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td><strong>F</strong></td>
+</tr>
+<tr>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td><strong>F</strong></td>
+</tr>
+<tr>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td><strong>F</strong></td>
+</tr>
+</tbody>
+</table>
+<p>All F, so the formula is a <strong>contradiction</strong>. (Note $p \land \neg q \Longleftrightarrow \neg(p \Rightarrow q)$, so it has the form $\neg A \land A$.)</p>
+</blockquote>
+</div><div class="q"><h3>Question 5</h3>
+<p>$(p \Rightarrow q) \land (p \Rightarrow r) \Longleftrightarrow p \Rightarrow (q \land r)$</p>
+<blockquote>
+<p>$(p \Rightarrow q) \land (p \Rightarrow r)$<br />
+$\Longleftrightarrow (\neg p \lor q) \land (p \Rightarrow r)$ … <em>Law of Implication</em><br />
+$\Longleftrightarrow (\neg p \lor q) \land (\neg p \lor r)$ … <em>Law of Implication</em><br />
+$\Longleftrightarrow \neg p \lor (q \land r)$ … <em>Distributive Law ($\lor$ over $\land$)</em><br />
+$\Longleftrightarrow p \Rightarrow (q \land r)$ … <em>Law of Implication</em></p>
+</blockquote>
+</div><div class="q"><h3>Question 6</h3>
+<blockquote>
+<table>
+<thead>
+<tr>
+<th>$p$</th>
+<th>$q$</th>
+<th>$p \lor q$</th>
+<th>$\neg p$</th>
+<th>$q$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+</tr>
+<tr>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+</tr>
+<tr>
+<td>F</td>
+<td>T</td>
+<td><strong>T</strong></td>
+<td><strong>T</strong></td>
+<td><strong>T</strong> ✓</td>
+</tr>
+<tr>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+</tr>
+</tbody>
+</table>
+<p>Only row 3 has both premises true, and there the conclusion $q$ is true. So Disjunctive Syllogism is <strong>valid</strong>.</p>
+</blockquote>
+</div><div class="q"><h3>Question 7</h3>
+<blockquote>
+<p>(a) $p \land q$ (Conjunction, $\land$I).<br />
+(b) $p$ (Modus Ponens).<br />
+(c) $p$ (or $q$) (Addition, $\lor$I).<br />
+(d) $p$ (Double Negation, $\neg$E).<br />
+(e) $p \lor r$ (Constructive Dilemma).</p>
+</blockquote>
+</div><div class="q"><h3>Question 8</h3>
+<blockquote>
+<p><strong>(a)</strong> $s$: Aoife studies; $p$: she passes the exam; $r$: she is granted a repeat; $g$: she progresses to Stage 2; $c$: she celebrates.</p>
+<p><strong>(b)</strong> Premises $s \Rightarrow p$, $(p \lor r) \Rightarrow g$, $g \Rightarrow c$, $s$. Conclusion $c$.</p>
+<p><strong>(c)</strong> Direct proof:</p>
+<ol>
+<li>$s \Rightarrow p$ … Premise  </li>
+<li>$(p \lor r) \Rightarrow g$ … Premise  </li>
+<li>$g \Rightarrow c$ … Premise  </li>
+<li>$s$ … Premise  </li>
+<li>$p$ … From 1, 4, Modus Ponens  </li>
+<li>$p \lor r$ … From 5, Addition  </li>
+<li>$g$ … From 2, 6, Modus Ponens  </li>
+<li>$c$ … From 3, 7, Modus Ponens</li>
+</ol>
+<p><em>By contradiction:</em> assume $\neg c$; then $\neg g$ (3, MT), $\neg(p \lor r)$ (2, MT), $\neg p \land \neg r$ (De Morgan's 2nd), $\neg p$ (Simplification), $\neg s$ (1, MT), and $s \land \neg s \Longleftrightarrow false$ (Law of Contradiction). So $c$ (Reductio ad absurdum, Law of Negation). <strong>Valid.</strong></p>
+</blockquote>
+</div><div class="q"><h3>Question 9</h3>
+<blockquote>
+<p><strong>Answer.</strong> The <strong>scope</strong> of a quantifier is the extent of the formula over which the quantifier applies (the part in which its variable is bound). By convention it extends to the end of the line; brackets are used to enforce any other scoping. E.g. in $(\forall x \bullet bear(x) \land ferocious(x)) \Rightarrow \exists y \bullet fears(y, x)$ the last $x$ is outside the scope of $\forall x$.</p>
+</blockquote>
+</div><div class="q"><h3>Question 10</h3>
+<blockquote>
+<p><strong>Answer.</strong> A <strong>bound variable</strong> is an occurrence of a variable that is introduced by a quantifier in the formula and lies within that quantifier's scope. A <strong>free variable</strong> is an occurrence not in the scope of any quantifier that introduces it.</p>
+<p>In $\forall x \bullet teaches(x, y) \land \exists z \bullet likes(z, x)$: $x$ is <strong>bound</strong> (both occurrences, as the scope of $\forall x$ runs to the end of the line), $z$ is <strong>bound</strong> (by $\exists z$), and $y$ is <strong>free</strong>.</p>
+</blockquote>
+</div><div class="q"><h3>Question 11</h3>
+<blockquote>
+<p><strong>(a)</strong> $\forall x \bullet penguin(x) \Rightarrow bird(x) \land \neg flies(x)$<br />
+$penguin(pingu)$<br />
+$\therefore\ bird(pingu) \land \neg flies(pingu)$</p>
+<p><strong>(b)</strong> $\exists x \bullet bird(x) \land swims(x)$<br />
+$\forall x \bullet swims(x) \Rightarrow wet(x)$<br />
+$\therefore\ \exists x \bullet bird(x) \land wet(x)$</p>
+</blockquote>
+</div><div class="q"><h3>Question 12</h3>
+<blockquote>
+<ol>
+<li>$\forall x \bullet student(x) \Rightarrow (studies(x) \Rightarrow passes(x))$ … Premise  </li>
+<li>$\exists x \bullet student(x) \land studies(x)$ … Premise  </li>
+<li>$student(y) \land studies(y)$ … From 2, $\exists$E ($y$ an unknown)  </li>
+<li>$student(y)$ … From 3, Simplification  </li>
+<li>$studies(y)$ … From 3, Simplification  </li>
+<li>$student(y) \Rightarrow (studies(y) \Rightarrow passes(y))$ … From 1, $\forall$E  </li>
+<li>$studies(y) \Rightarrow passes(y)$ … From 6, 4, Modus Ponens  </li>
+<li>$passes(y)$ … From 7, 5, Modus Ponens  </li>
+<li>$\exists x \bullet passes(x)$ … From 8, $\exists$I</li>
+</ol>
+</blockquote>
+</div><div class="q"><h3>Question 13</h3>
+<blockquote>
+<p>Predicates (domain: club members): $swimmer(x)$, $runner(x)$, $fit(x)$.</p>
+<ol>
+<li>$\forall x \bullet swimmer(x) \lor runner(x)$ … Premise  </li>
+<li>$\forall x \bullet swimmer(x) \Rightarrow fit(x)$ … Premise  </li>
+<li>$\exists x \bullet \neg fit(x)$ … Premise<br />
+<strong>Prove:</strong> $\exists x \bullet runner(x)$  </li>
+<li>$\neg fit(y)$ … From 3, $\exists$E  </li>
+<li>$swimmer(y) \Rightarrow fit(y)$ … From 2, $\forall$E  </li>
+<li>$\neg swimmer(y)$ … From 5, 4, Modus Tollens  </li>
+<li>$swimmer(y) \lor runner(y)$ … From 1, $\forall$E  </li>
+<li>$runner(y)$ … From 7, 6, Disjunctive Syllogism  </li>
+<li>$\exists x \bullet runner(x)$ … From 8, $\exists$I</li>
+</ol>
+<p>(If the premise is written $\neg\forall x \bullet fit(x)$, first apply Theorem 4 to get line 3.)</p>
+</blockquote>
+</div><div class="q"><h3>Question 14</h3>
+<blockquote>
+<p><strong>Formalisation.</strong><br />
+1. $\forall x \bullet \forall y \bullet chef(x) \land cooks(x, y) \Rightarrow likes(x, y)$ … Premise<br />
+2. $cooks(anna, curry)$ … Premise<br />
+3. $\forall y \bullet spicy(y) \Rightarrow \neg likes(anna, y)$ … Premise<br />
+4. $spicy(curry)$ … Premise<br />
+<strong>Prove:</strong> $\neg chef(anna)$</p>
+<p><strong>Proof by contradiction.</strong><br />
+5. $chef(anna)$ … Assumption<br />
+6. $chef(anna) \land cooks(anna, curry) \Rightarrow likes(anna, curry)$ … From 1, $\forall$E ($x := anna$, $y := curry$)<br />
+7. $chef(anna) \land cooks(anna, curry)$ … From 5, 2, Conjunction<br />
+8. $likes(anna, curry)$ … From 6, 7, Modus Ponens<br />
+9. $spicy(curry) \Rightarrow \neg likes(anna, curry)$ … From 3, $\forall$E<br />
+10. $\neg likes(anna, curry)$ … From 9, 4, Modus Ponens<br />
+11. $likes(anna, curry) \land \neg likes(anna, curry) \Longleftrightarrow false$ … From 8, 10, Conjunction; Law of Contradiction<br />
+12. $\neg chef(anna)$ … From 5–11, Reductio ad absurdum</p>
+</blockquote>
+</div><div class="q"><h3>Question 15</h3>
+<p>$3 + 7 + 11 + \dots + (4n - 1) = n(2n + 1)$</p>
+<blockquote>
+<p><strong>Base case</strong> $n = 1$: LHS $= 3$; RHS $= 1 \cdot 3 = 3$. True.</p>
+<p><strong>Inductive hypothesis:</strong> $3 + 7 + \dots + (4k - 1) = k(2k + 1)$.</p>
+<p><strong>Inductive step:</strong>
+$$3 + \dots + (4k - 1) + (4(k+1) - 1) = k(2k+1) + 4k + 3 = 2k^2 + 5k + 3 = (k+1)(2k+3) = (k+1)(2(k+1) + 1).$$</p>
+<p>Hence true for all $n \in \mathcal{N}$ by the First Principle of Mathematical Induction.</p>
+</blockquote>
+</div><div class="q"><h3>Question 16</h3>
+<p>$\sum_{i=1}^{n} i^2 = \dfrac{n(n+1)(2n+1)}{6}$</p>
+<blockquote>
+<p><strong>Base case</strong> $n = 1$: LHS $= 1$; RHS $= \frac{1 \cdot 2 \cdot 3}{6} = 1$. True.</p>
+<p><strong>Inductive hypothesis:</strong> $\sum_{i=1}^{k} i^2 = \frac{k(k+1)(2k+1)}{6}$.</p>
+<p><strong>Inductive step:</strong>
+$$\sum_{i=1}^{k+1} i^2 = \frac{k(k+1)(2k+1)}{6} + (k+1)^2 = \frac{(k+1)\left[k(2k+1) + 6(k+1)\right]}{6} = \frac{(k+1)(2k^2 + 7k + 6)}{6} = \frac{(k+1)(k+2)(2k+3)}{6},$$
+which is the RHS with $n = k + 1$ (since $2(k+1) + 1 = 2k + 3$). True for all $n \in \mathcal{N}$ by induction.</p>
+</blockquote>
+</div><div class="q"><h3>Question 17</h3>
+<blockquote>
+<ul>
+<li>$Q$: a finite, non-empty set of states.  </li>
+<li>$\Sigma$: a finite input alphabet.  </li>
+<li>$\delta$: a mapping from $Q \times \Sigma$ into $\mathcal{P}(Q)$, the <strong>set of subsets</strong> of $Q$.  </li>
+<li>$q_0 \in Q$: the initial state.  </li>
+<li>$F \subseteq Q$: the set of final states.</li>
+</ul>
+<p><strong>Difference:</strong> in a DFSA, $\delta$ maps $Q \times \Sigma$ into $Q$, giving at most one next state. In an NDFSA a state/symbol pair may have <strong>several possible next states</strong>, so its behaviour is not completely determined by the current state and input symbol. (For every NDFSA there is a DFSA accepting the same language.)</p>
+<p>An <strong>$\varepsilon$-transition</strong> is a transition that uses no input: the automaton changes state without reading a symbol. Every automaton with $\varepsilon$-transitions has an equivalent one without them.</p>
+</blockquote>
+</div><div class="q"><h3>Question 18</h3>
+<blockquote>
+<p>Paths to state 4: $s\,t\,o\,\{p, n\}$ and $t\,o\,\{p, n\}$.</p>
+<p><strong>stop, ston, top, ton</strong> (4 strings).</p>
+</blockquote>
+</div><div class="q"><h3>Question 19</h3>
+<blockquote>
+<p><strong>(a)</strong></p>
+<p><div class="mermaid">flowchart LR
+  classDef hide fill:none,stroke:none
+  classDef fin stroke-width:3px
+  S[start]:::hide --&gt; q0((0))
+  q0 --&gt;|cat| q1((1))
+  q0 --&gt;|cat| q2((2))
+  q1 --&gt;|dog| q3((3))
+  q2 --&gt;|cow| q2
+  q2 --&gt;|pig| q4(((4))):::fin
+  q3 --&gt;|hen| q4
+  q3 --&gt;|hen| q5((5))
+  q5 --&gt;|dog| q4
+</div></p>
+<p><strong>(b)</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Sequence</th>
+<th>States</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>i</td>
+<td>cat dog hen</td>
+<td>0 → 1 → 3 → 4 (also 0 → 1 → 3 → 5)</td>
+<td><strong>accepted</strong></td>
+</tr>
+<tr>
+<td>ii</td>
+<td>cat pig</td>
+<td>0 → 2 → 4 (path via 1 blocks on <em>pig</em>)</td>
+<td><strong>accepted</strong></td>
+</tr>
+<tr>
+<td>iii</td>
+<td>cat cow cow pig</td>
+<td>0 → 2 → 2 → 2 → 4</td>
+<td><strong>accepted</strong></td>
+</tr>
+<tr>
+<td>iv</td>
+<td>cat dog hen dog</td>
+<td>0 → 1 → 3 → 5 → 4 (path via 4 blocks: no <em>dog</em> from 4)</td>
+<td><strong>accepted</strong></td>
+</tr>
+<tr>
+<td>v</td>
+<td>cat dog</td>
+<td>0 → 1 → 3</td>
+<td><strong>rejected</strong> (3 ∉ F)</td>
+</tr>
+<tr>
+<td>vi</td>
+<td>dog</td>
+<td>no transition from 0 on <em>dog</em></td>
+<td><strong>rejected</strong></td>
+</tr>
+<tr>
+<td>vii</td>
+<td>cat cow</td>
+<td>0 → 2 → 2</td>
+<td><strong>rejected</strong> (2 ∉ F)</td>
+</tr>
+<tr>
+<td>viii</td>
+<td>cat dog pig</td>
+<td>0 → 1 → 3, no transition on <em>pig</em></td>
+<td><strong>rejected</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(c)</strong> <strong>Non-deterministic</strong>: $\delta(0, cat) \in \{1, 2\}$ and $\delta(3, hen) \in \{4, 5\}$, so some state/symbol pairs have more than one next state.</p>
+</blockquote>
+</div><div class="q"><h3>Question 20</h3>
+<blockquote>
+<p>Language: $x\,x\,y^{+}(z \mid \varepsilon)$, i.e. $xxyy^{*}$ optionally followed by $z$.</p>
+<p><strong>(a)</strong></p>
+<p><div class="mermaid">flowchart LR
+  classDef hide fill:none,stroke:none
+  classDef fin stroke-width:3px
+  S[start]:::hide --&gt; q0((0))
+  q0 --&gt;|x| q1((1))
+  q1 --&gt;|x| q2((2))
+  q2 --&gt;|y| q3(((3))):::fin
+  q3 --&gt;|y| q3
+  q3 --&gt;|z| q4(((4))):::fin
+</div></p>
+<p><strong>(b)</strong></p>
+<table>
+<thead>
+<tr>
+<th>$\delta$</th>
+<th>x</th>
+<th>y</th>
+<th>z</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>→0</td>
+<td>1</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>1</td>
+<td>2</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>2</td>
+<td>–</td>
+<td>3</td>
+<td>–</td>
+</tr>
+<tr>
+<td>3*</td>
+<td>–</td>
+<td>3</td>
+<td>4</td>
+</tr>
+<tr>
+<td>4*</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<p><strong>(c)</strong> $Q = \{0, 1, 2, 3, 4\}$, $\Sigma = \{x, y, z\}$, $q_0 = 0$, $F = \{3, 4\}$, $\delta(0, x) = 1$, $\delta(1, x) = 2$, $\delta(2, y) = 3$, $\delta(3, y) = 3$, $\delta(3, z) = 4$.</p>
+</blockquote></div>
+<script>
+renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}], throwOnError:false});
+mermaid.initialize({startOnLoad:true, theme:'neutral', flowchart:{curve:'basis'}});
+</script></body></html>
