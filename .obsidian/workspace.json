@@ -71,18 +71,6 @@
             }
           },
           {
-            "id": "3b104c4e6ff2a725",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10110 Computer Programming I/Exams/Practical Answers.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Practical Answers"
-            }
-          },
-          {
             "id": "53e262314abc53a3",
             "type": "leaf",
             "state": {
@@ -171,7 +159,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 339.5
+    "width": 339.5,
+    "collapsed": true
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -281,13 +270,14 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "fe99b494f8e2b07d",
+  "active": "42d1b57a85e87b88",
   "lastOpenFiles": [
+    "COMP10110 Computer Programming I/Exams/Reference Problems and Solutions.pdf",
+    "COMP10110 Computer Programming I/Exams/Practical Answers.pdf",
     "COMP10110 Computer Programming I/Exams/main.exe",
     "COMP10110 Computer Programming I/Exams/main.c",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
     "COMP10070 Formal Foundations/Definitions.md",
-    "COMP10110 Computer Programming I/Exams/Practical Answers.pdf",
     "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10110 Computer Programming I/Lectures/W6 L10 File IO, Dowhile, Switch case.pdf",
@@ -299,7 +289,6 @@
     "COMP10070 Formal Foundations/Lectures/W11 L19 Finite State Automaton.pdf",
     "COMP10070 Formal Foundations/img/Pasted image 20261208205541.png",
     "COMP10070 Formal Foundations/img",
-    "COMP10070 Formal Foundations/Lectures/W11 L18 Tutorial Sheet 17 Solution.pdf",
     "COMP10040 Computer Architecture/Practicals/Challenge Sheet 3 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 22 Solution.md",
     "COMP10070 Formal Foundations/Tutorials/W11 Tutorial 21 Solution.md",
