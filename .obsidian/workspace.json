@@ -22,6 +22,18 @@
             }
           },
           {
+            "id": "166aac27b89362b4",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "COMP10070 Formal Foundations/Lectures/W12 L20 Finite State Automata 2.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "W12 L20 Finite State Automata 2"
+            }
+          },
+          {
             "id": "53e262314abc53a3",
             "type": "leaf",
             "state": {
@@ -98,8 +110,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 339.5,
-    "collapsed": true
+    "width": 339.5
   },
   "right": {
     "id": "8dd583ab131fb7b5",
@@ -209,16 +220,16 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "53e262314abc53a3",
+  "active": "166aac27b89362b4",
   "lastOpenFiles": [
-    "COMP10110 Computer Programming I/Exams/C Reference Simple.pdf",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
+    "COMP10070 Formal Foundations/Definitions.md",
+    "COMP10110 Computer Programming I/Exams/C Reference Simple.pdf",
     "COMP10110 Computer Programming I/COMP10110 Notes.md",
     "COMP10110 Computer Programming I/Exams/Reference Problems and Solutions.pdf",
     "COMP10110 Computer Programming I/Exams/Practical Answers.pdf",
     "COMP10110 Computer Programming I/Exams/main.exe",
     "COMP10110 Computer Programming I/Exams/main.c",
-    "COMP10070 Formal Foundations/Definitions.md",
     "COMP10110 Computer Programming I/Lectures/W7 L12 String library and asserts.pdf",
     "COMP10110 Computer Programming I/Lectures/W6 L10 File IO, Dowhile, Switch case.pdf",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
