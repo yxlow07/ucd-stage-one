@@ -399,6 +399,8 @@ $$
 \end{array}
 $$
 ![[Pasted image 20261208205541.png]]
+#### Accepted Strings
+For the above diagram, the FSA accepts ${}ab^+a{}$, where ${}^+{}$ means Kleene ${}^+{}$ where it means it accepts 1-n iterations of b. We can also write it as ${}abb^*a{}$ where ${}^*{}$ mean Kleene ${}^*{}$ and it means it accepts 0-n iterations of b.
 #### Non-deterministic Finite State Automata
 It has more than one possible next state, at some point in the machine.
 
