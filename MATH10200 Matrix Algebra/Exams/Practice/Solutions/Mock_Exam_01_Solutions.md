@@ -227,7 +227,7 @@ $$
 
 <div class="sol">
 
-Expanding along row 1, with cofactors from the minors below:
+Expanding along row 1, with cofactors $C_{1j}=(-1)^{1+j}M_{1j}$:
 
 $$
 \det A=(3)(-1) + (1)(-2) + (2)(1)=-3.

@@ -240,7 +240,7 @@ $$
 \xrightarrow{\;R_3 \to R_3 - R_2\;}\quad\left(\begin{array}{ccc|c}1 & 0 & 1 & 2 \\ 0 & 1 & 2 & 1 \\ 0 & 0 & h^{2} - 4 & h + 2\end{array}\right)
 $$
 
-The last row says $(\left(h - 2\right) \left(h + 2\right))\,z=h + 2$.
+The last row says $\left(h - 2\right) \left(h + 2\right)z=h + 2$.
 
 - If $\left(h - 2\right) \left(h + 2\right)\neq0$: $z=\dfrac{h + 2}{\left(h - 2\right) \left(h + 2\right)}$ and back substitution gives the **unique** solution $(x, y, z)=\left(\frac{2 h - 5}{h - 2}, \frac{h - 4}{h - 2}, \frac{1}{h - 2}\right)$.
 - If $h=2$: the last row becomes $0=4$, so there is **no solution**.
@@ -302,7 +302,11 @@ The left block is $I$, so $C$ is invertible and $C^{-1}=\begin{pmatrix}- \frac{1
 
 <div class="sol">
 
-Expanding, or tracking the row operations above, gives $\det C=3$.
+Expanding along row 1:
+
+$$
+\det C=(0)(-1) + (1)(1) + (2)(1)=3.
+$$
 
 </div>
 

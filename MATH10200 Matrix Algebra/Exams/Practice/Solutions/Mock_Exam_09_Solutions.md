@@ -311,7 +311,7 @@ $$
 Let
 
 $$
-A=\begin{pmatrix}1 & 0 & 2 & 0 & 1 \\ 0 & 1 & -1 & 0 & 2 \\ 0 & 0 & 0 & 1 & 1\end{pmatrix},\qquad B=\begin{pmatrix}1 & 1 & 1 & 0 & 3 \\ 2 & 0 & 4 & 1 & 3\end{pmatrix}.
+A=\begin{pmatrix}1 & 0 & 2 & 0 & 1 \\ 0 & 1 & -1 & 0 & 2 \\ 0 & 0 & 0 & 1 & 1\end{pmatrix},\qquad B=\begin{pmatrix}1 & 1 & 1 & 0 & 3 \\ 2 & 0 & 4 & 1 & 3 \\ 3 & 1 & 5 & 1 & 6\end{pmatrix}.
 $$
 
 </div>
@@ -320,7 +320,7 @@ $$
 
 <div class="sol">
 
-**$A$:**
+**$A$:** $A$ is already in RREF.
 
 $$
 \begin{pmatrix}1 & 0 & 2 & 0 & 1 \\ 0 & 1 & -1 & 0 & 2 \\ 0 & 0 & 0 & 1 & 1\end{pmatrix}
@@ -329,15 +329,15 @@ $$
 **$B$:**
 
 $$
-\begin{pmatrix}1 & 1 & 1 & 0 & 3 \\ 2 & 0 & 4 & 1 & 3\end{pmatrix}
+\begin{pmatrix}1 & 1 & 1 & 0 & 3 \\ 2 & 0 & 4 & 1 & 3 \\ 3 & 1 & 5 & 1 & 6\end{pmatrix}
 $$
 
 $$
-\xrightarrow{\;R_2 \to R_2 - 2R_1\;}\quad\begin{pmatrix}1 & 1 & 1 & 0 & 3 \\ 0 & -2 & 2 & 1 & -3\end{pmatrix}
+\xrightarrow{\;R_2 \to R_2 - 2R_1,\ R_3 \to R_3 - 3R_1\;}\quad\begin{pmatrix}1 & 1 & 1 & 0 & 3 \\ 0 & -2 & 2 & 1 & -3 \\ 0 & -2 & 2 & 1 & -3\end{pmatrix}
 $$
 
 $$
-\xrightarrow{\;R_2 \to -\tfrac{1}{2}R_2,\ R_1 \to R_1 - R_2\;}\quad\begin{pmatrix}1 & 0 & 2 & \frac{1}{2} & \frac{3}{2} \\ 0 & 1 & -1 & - \frac{1}{2} & \frac{3}{2}\end{pmatrix}
+\xrightarrow{\;R_2 \to -\tfrac{1}{2}R_2,\ R_1 \to R_1 - R_2,\ R_3 \to R_3 + 2R_2\;}\quad\begin{pmatrix}1 & 0 & 2 & \frac{1}{2} & \frac{3}{2} \\ 0 & 1 & -1 & - \frac{1}{2} & \frac{3}{2} \\ 0 & 0 & 0 & 0 & 0\end{pmatrix}
 $$
 
 The RREFs differ, and the RREF of a matrix is unique, so $A$ and $B$ are **not** row-equivalent.

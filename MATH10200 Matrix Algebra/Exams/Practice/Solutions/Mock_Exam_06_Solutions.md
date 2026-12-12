@@ -40,6 +40,10 @@ $$
 \xrightarrow{\;R_2 \to -\tfrac{1}{3}R_2,\ R_1 \to R_1 - 2R_2,\ R_3 \to R_3 + 3R_2\;}\quad\left(\begin{array}{ccc|c}1 & 0 & 1 & 3 \\ 0 & 1 & -1 & -1 \\ 0 & 0 & 0 & -3\end{array}\right)
 $$
 
+$$
+\xrightarrow{\;R_3 \to -\tfrac{1}{3}R_3,\ R_1 \to R_1 - 3R_3,\ R_2 \to R_2 + R_3\;}\quad\left(\begin{array}{ccc|c}1 & 0 & 1 & 0 \\ 0 & 1 & -1 & 0 \\ 0 & 0 & 0 & 1\end{array}\right)
+$$
+
 </div>
 
 <span class="lb">(c)</span> Identify the free variables and the leading variables of this system.
@@ -54,7 +58,7 @@ Leading: $x$, $y$. Free: $z$.
 
 <div class="sol">
 
-A row reads $0=c$ with $c\neq0$, so the system is **inconsistent**: the solution set is $\varnothing$.
+The last non-zero row reads $0=1$, so the system is **inconsistent**: the solution set is $\varnothing$.
 
 </div>
 
@@ -254,7 +258,7 @@ $$
 \text{Minors: }\begin{pmatrix}2 & 3 & 1 \\ 3 & 6 & 2 \\ 1 & 2 & 1\end{pmatrix}
 $$
 
-Expanding along row 1, with cofactors from the minors below:
+Expanding along row 1, with cofactors $C_{1j}=(-1)^{1+j}M_{1j}$:
 
 $$
 \det A=(2)(2) + (1)(-3) + (0)(1)=1.

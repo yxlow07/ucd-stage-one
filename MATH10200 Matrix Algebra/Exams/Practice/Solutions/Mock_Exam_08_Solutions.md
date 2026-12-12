@@ -228,9 +228,9 @@ $$
 \xrightarrow{\;R_3 \to R_3 + R_2\;}\quad\left(\begin{array}{ccc|c}1 & 1 & h & 1 \\ 0 & h - 1 & 1 - h & 0 \\ 0 & 0 & - h^{2} - h + 2 & 1 - h\end{array}\right)
 $$
 
-The last row says $(- \left(h - 1\right) \left(h + 2\right))\,z=1 - h$.
+The last row says $-\left(h - 1\right) \left(h + 2\right)z=1 - h$.
 
-- If $- \left(h - 1\right) \left(h + 2\right)\neq0$: $z=\dfrac{1 - h}{- \left(h - 1\right) \left(h + 2\right)}$ and back substitution gives the **unique** solution $(x, y, z)=\left(\frac{1}{h + 2}, \frac{1}{h + 2}, \frac{1}{h + 2}\right)$.
+- If $\left(h - 1\right) \left(h + 2\right)\neq0$: $z=\dfrac{1 - h}{- \left(h - 1\right) \left(h + 2\right)}$ and back substitution gives the **unique** solution $(x, y, z)=\left(\frac{1}{h + 2}, \frac{1}{h + 2}, \frac{1}{h + 2}\right)$.
 - If $h=1$: the last row is $0=0$, so there are **infinitely many** solutions, $\lbrace (1 - s - t, s, t) : s, t \in \mathbb{R} \rbrace$.
 - If $h=-2$: the last row becomes $0=3$, so there is **no solution**.
 

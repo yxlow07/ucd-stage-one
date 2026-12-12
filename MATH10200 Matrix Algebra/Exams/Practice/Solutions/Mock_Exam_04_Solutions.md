@@ -290,7 +290,7 @@ $$
 
 <div class="sol">
 
-$\det C=\det L\det U=1\cdot-10=-10$.
+$\det C=\det L\det U=1\cdot(-10)=-10$.
 
 </div>
 

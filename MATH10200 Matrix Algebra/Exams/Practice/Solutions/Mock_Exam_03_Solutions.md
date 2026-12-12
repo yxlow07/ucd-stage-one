@@ -100,7 +100,7 @@ $$
 \xrightarrow{\;R_3 \to R_3 - R_2\;}\quad\left(\begin{array}{ccc|c}1 & 0 & h & 1 \\ 0 & 1 & h + 1 & 2 \\ 0 & 0 & h^{2} - h & h - 1\end{array}\right)
 $$
 
-The last row says $(h \left(h - 1\right))\,z=h - 1$.
+The last row says $h \left(h - 1\right)z=h - 1$.
 
 - If $h \left(h - 1\right)\neq0$: $z=\dfrac{h - 1}{h \left(h - 1\right)}$ and back substitution gives the **unique** solution $(x, y, z)=\left(0, \frac{h - 1}{h}, \frac{1}{h}\right)$.
 - If $h=0$: the last row becomes $0=-1$, so there is **no solution**.
@@ -210,7 +210,11 @@ The left block is $I$, so $C$ is invertible and $C^{-1}=\begin{pmatrix}\frac{2}{
 
 <div class="sol">
 
-Expanding, or tracking the row operations above, gives $\det C=3$.
+Expanding along row 1:
+
+$$
+\det C=(1)(2) + (2)(1) + (1)(-1)=3.
+$$
 
 </div>
 
@@ -260,7 +264,7 @@ $(G^3)_{11}=2$. The walks are $1\to2\to3\to1$ and $1\to2\to4\to1$.
 
 </div>
 
-<span class="lb">(d)</span> Find all $2\times2$ matrices which commute with $\begin{pmatrix}1 & 1 \\ 0 & 1\end{pmatrix}$.
+<span class="lb">(d)</span> Find all $2\times2$ matrices which commute with $P=\begin{pmatrix}1 & 1 \\ 0 & 1\end{pmatrix}$.
 
 <div class="sol">
 

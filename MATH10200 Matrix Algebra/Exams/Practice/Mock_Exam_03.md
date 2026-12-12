@@ -64,7 +64,7 @@ Answer either Question 5 **or** Question 6.
 
 **(c)** How many walks of length $3$ are there from vertex $1$ to vertex $1$? List them.
 
-**(d)** Find all $2\times2$ matrices which commute with $\begin{pmatrix}1 & 1 \\ 0 & 1\end{pmatrix}$.
+**(d)** Find all $2\times2$ matrices which commute with $P=\begin{pmatrix}1 & 1 \\ 0 & 1\end{pmatrix}$.
 
 **6.** Let
 

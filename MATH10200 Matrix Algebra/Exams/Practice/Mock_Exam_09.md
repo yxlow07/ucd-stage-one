@@ -67,7 +67,7 @@ $$
 **6.** Let
 
 $$
-A=\begin{pmatrix}1 & 0 & 2 & 0 & 1 \\ 0 & 1 & -1 & 0 & 2 \\ 0 & 0 & 0 & 1 & 1\end{pmatrix},\qquad B=\begin{pmatrix}1 & 1 & 1 & 0 & 3 \\ 2 & 0 & 4 & 1 & 3\end{pmatrix}.
+A=\begin{pmatrix}1 & 0 & 2 & 0 & 1 \\ 0 & 1 & -1 & 0 & 2 \\ 0 & 0 & 0 & 1 & 1\end{pmatrix},\qquad B=\begin{pmatrix}1 & 1 & 1 & 0 & 3 \\ 2 & 0 & 4 & 1 & 3 \\ 3 & 1 & 5 & 1 & 6\end{pmatrix}.
 $$
 
 **(a)** Determine whether or not $A$ and $B$ are row-equivalent.
