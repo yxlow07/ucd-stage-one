@@ -1,0 +1,413 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Practice Paper 03 Solutions</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script>
+<style>
+@page { size: A4; margin: 18mm 18mm 20mm 18mm; }
+body { font-family: "Latin Modern Roman", "CMU Serif", Cambria, "Times New Roman", serif; font-size: 11.5pt; line-height: 1.45; color: #111; }
+h1 { text-align: center; font-size: 22pt; margin: 0 0 2mm 0; }
+h2 { text-align: center; font-size: 15pt; margin: 0 0 4mm 0; }
+h3 { font-size: 12.5pt; margin: 6mm 0 2mm 0; break-after: avoid; }
+p { margin: 1.5mm 0; }
+hr { border: 0; border-top: 1px solid #555; margin: 4mm 0; }
+blockquote { margin: 2mm 0 3mm 0; padding: 2mm 4mm; border-left: 3px solid #2a6; background: #f3faf5; }
+blockquote p { margin: 1mm 0; }
+table { border-collapse: collapse; margin: 2mm auto; }
+th, td { border: 1px solid #777; padding: 1mm 3mm; text-align: center; }
+code { font-family: Consolas, monospace; font-size: 10pt; }
+.space { border: 1px dashed #bbb; border-radius: 2mm; margin: 2mm 0 4mm 0; break-inside: avoid; }
+.pb { break-after: page; }
+.mermaid { text-align: center; margin: 2mm 0; }
+.q { break-inside: avoid; }
+.cover { text-align:center; margin-top: 30mm; }
+.katex-display { margin: 2mm 0; }
+</style></head><body>
+<h1>COMP 10070 Formal Foundations</h1>
+<h2>Practice Paper 03: Solutions</h2>
+<p><em>Worked solutions. Proofs show one valid route: any correct sequence of laws and rules earns full credit, provided every step is annotated. De Morgan's 1st Law $\neg(p\land q)\Longleftrightarrow\neg p\lor\neg q$; De Morgan's 2nd Law $\neg(p\lor q)\Longleftrightarrow\neg p\land\neg q$. Every truth table, trace and identity has been machine-checked.</em></p>
+<hr />
+<div class="q"><h3>Question 1</h3>
+<blockquote>
+<p><strong>Answer.</strong> A <strong>proposition</strong> is the underlying meaning of a declarative sentence: a sentence that is either true or false. Its truth or falsehood is given by one of two truth values, T (true) or F (false).</p>
+</blockquote>
+</div><div class="q"><h3>Question 2</h3>
+<blockquote>
+<p>(a) Proposition, <strong>true</strong>.<br />
+(b) Proposition, <strong>false</strong> ($(2+3) \times 4 = 20$).<br />
+(c) Not a proposition (command).<br />
+(d) Proposition, <strong>true</strong> (count: <em>This / sentence / contains / exactly / six / words</em> = 6).<br />
+(e) Not a proposition (question).<br />
+(f) Not a proposition: $y$ is free, so it has no truth value until $y$ is given a value (a predicate).<br />
+(g) Proposition, <strong>true</strong>.<br />
+(h) Proposition, <strong>true</strong>.</p>
+</blockquote>
+</div><div class="q"><h3>Question 3</h3>
+<blockquote>
+<p><strong>Answer.</strong> $p$ <strong>logically implies</strong> $q$ if and only if the implication $p \Rightarrow q$ is a <strong>tautology</strong>: whenever $p$ is true, $q$ is true. Most inference rules are logical implications, whereas the logical laws are logical equivalences.</p>
+</blockquote>
+</div><div class="q"><h3>Question 4</h3>
+<p>$(p \lor q) \Rightarrow (p \land q)$</p>
+<blockquote>
+<table>
+<thead>
+<tr>
+<th>$p$</th>
+<th>$q$</th>
+<th>$p \lor q$</th>
+<th>$p \land q$</th>
+<th>whole</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td><strong>T</strong></td>
+</tr>
+<tr>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td><strong>F</strong></td>
+</tr>
+<tr>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td><strong>F</strong></td>
+</tr>
+<tr>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td><strong>T</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Both T and F appear, so the formula is <strong>contingent</strong>.</p>
+</blockquote>
+</div><div class="q"><h3>Question 5</h3>
+<p>$(p \land q) \Rightarrow r \Longleftrightarrow p \Rightarrow (q \Rightarrow r)$</p>
+<blockquote>
+<p>$(p \land q) \Rightarrow r$<br />
+$\Longleftrightarrow \neg(p \land q) \lor r$ … <em>Law of Implication</em><br />
+$\Longleftrightarrow (\neg p \lor \neg q) \lor r$ … <em>De Morgan's 1st Law</em><br />
+$\Longleftrightarrow \neg p \lor (\neg q \lor r)$ … <em>Associative Law</em><br />
+$\Longleftrightarrow \neg p \lor (q \Rightarrow r)$ … <em>Law of Implication</em><br />
+$\Longleftrightarrow p \Rightarrow (q \Rightarrow r)$ … <em>Law of Implication</em></p>
+</blockquote>
+</div><div class="q"><h3>Question 6</h3>
+<blockquote>
+<table>
+<thead>
+<tr>
+<th>$p$</th>
+<th>$q$</th>
+<th>$p \Rightarrow q$</th>
+<th>$\neg q$</th>
+<th>$\neg p$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+</tr>
+<tr>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+</tr>
+<tr>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+</tr>
+<tr>
+<td>F</td>
+<td>F</td>
+<td><strong>T</strong></td>
+<td><strong>T</strong></td>
+<td><strong>T</strong> ✓</td>
+</tr>
+</tbody>
+</table>
+<p>Only row 4 has both premises true, and there $\neg p$ is true. So Modus Tollens is <strong>valid</strong>.</p>
+</blockquote>
+</div><div class="q"><h3>Question 7</h3>
+<blockquote>
+<p>(a) $p$ (or $q$) (Simplification, $\land$E).<br />
+(b) $p \Rightarrow q$ (or $q \Rightarrow p$) (Laws of Equivalence, $\Leftrightarrow$E).<br />
+(c) $p$ (Disjunctive Syllogism).<br />
+(d) $\neg q$ (Modus Tollens).<br />
+(e) $q$ (Conjunction).</p>
+</blockquote>
+</div><div class="q"><h3>Question 8</h3>
+<blockquote>
+<p><strong>(a)</strong> $d$: the server is down; $n$: the network is slow; $u$: users complain; $m$: the manager is unhappy.</p>
+<p><strong>(b)</strong> Premises $d \lor n$, $n \Rightarrow u$, $u \Rightarrow m$, $\neg m$. Conclusion $d$.</p>
+<p><strong>(c)</strong> Proof by contradiction:</p>
+<ol>
+<li>$d \lor n$ … Premise  </li>
+<li>$n \Rightarrow u$ … Premise  </li>
+<li>$u \Rightarrow m$ … Premise  </li>
+<li>$\neg m$ … Premise  </li>
+<li>$\neg d$ … Assumption (negation of the conclusion)  </li>
+<li>$n$ … From 1, 5, Disjunctive Syllogism  </li>
+<li>$u$ … From 2, 6, Modus Ponens  </li>
+<li>$m$ … From 3, 7, Modus Ponens  </li>
+<li>$m \land \neg m \Longleftrightarrow false$ … From 8, 4, Conjunction; Law of Contradiction  </li>
+<li>$\neg\neg d$ … From 5–9, Reductio ad absurdum  </li>
+<li>$d$ … From 10, Law of Negation</li>
+</ol>
+<p><em>Direct alternative:</em> $\neg u$ (3, 4, MT); $\neg n$ (2, MT); $n \lor d$ (1, Commutative Law); $d$ (Disjunctive Syllogism). <strong>Valid.</strong></p>
+</blockquote>
+</div><div class="q"><h3>Question 9</h3>
+<blockquote>
+<p><strong>Answer.</strong> A <strong>unary predicate</strong> expresses a property of a single object, $P(x)$. E.g. $teacher(x)$ for "$x$ is a teacher", so $teacher(mary)$ means "Mary is a teacher".</p>
+</blockquote>
+</div><div class="q"><h3>Question 10</h3>
+<blockquote>
+<p><strong>Answer.</strong> A <strong>binary predicate</strong> expresses a relationship between two objects, $P(x, y)$. E.g. $likes(x, y)$: "$x$ likes $y$".</p>
+<p>"Every student likes some lecturer": $\forall x \bullet student(x) \Rightarrow \exists y \bullet lecturer(y) \land likes(x, y)$.</p>
+</blockquote>
+</div><div class="q"><h3>Question 11</h3>
+<blockquote>
+<p><strong>(a)</strong> $\forall x \bullet car(x) \land electric(x) \Rightarrow quiet(x)$<br />
+$\exists x \bullet car(x) \land fast(x) \land electric(x)$<br />
+$\therefore\ \exists x \bullet car(x) \land fast(x) \land quiet(x)$</p>
+<p><strong>(b)</strong> $\forall x \bullet car(x) \land fast(x) \Rightarrow expensive(x)$<br />
+$car(fiat) \land \neg expensive(fiat)$<br />
+$\therefore\ \neg fast(fiat)$</p>
+</blockquote>
+</div><div class="q"><h3>Question 12</h3>
+<blockquote>
+<ol>
+<li>$\forall x \bullet \neg(rich(x) \land \neg happy(x))$ … Premise  </li>
+<li>$\exists x \bullet rich(x) \land famous(x)$ … Premise  </li>
+<li>$rich(y) \land famous(y)$ … From 2, $\exists$E ($y$ an unknown)  </li>
+<li>$rich(y)$ … From 3, Simplification  </li>
+<li>$famous(y)$ … From 3, Simplification  </li>
+<li>$\neg(rich(y) \land \neg happy(y))$ … From 1, $\forall$E  </li>
+<li>$\neg rich(y) \lor \neg\neg happy(y)$ … From 6, De Morgan's 1st Law  </li>
+<li>$\neg rich(y) \lor happy(y)$ … From 7, Law of Negation  </li>
+<li>$rich(y) \Rightarrow happy(y)$ … From 8, Law of Implication  </li>
+<li>$happy(y)$ … From 9, 4, Modus Ponens  </li>
+<li>$happy(y) \land famous(y)$ … From 10, 5, Conjunction  </li>
+<li>$\exists x \bullet happy(x) \land famous(x)$ … From 11, $\exists$I</li>
+</ol>
+</blockquote>
+</div><div class="q"><h3>Question 13</h3>
+<blockquote>
+<p>Predicates (domain: people in the hospital): $doctor(x)$, $nurse(x)$, $visitor(x)$, $first\_aid(x)$.</p>
+<ol>
+<li>$\forall x \bullet doctor(x) \lor nurse(x) \Rightarrow first\_aid(x)$ … Premise  </li>
+<li>$\neg\forall x \bullet visitor(x) \lor \neg nurse(x)$ … Premise<br />
+<strong>Prove:</strong> $\exists x \bullet first\_aid(x)$  </li>
+<li>$\exists x \bullet \neg(visitor(x) \lor \neg nurse(x))$ … From 2, Theorem 4  </li>
+<li>$\neg(visitor(y) \lor \neg nurse(y))$ … From 3, $\exists$E  </li>
+<li>$\neg visitor(y) \land \neg\neg nurse(y)$ … From 4, De Morgan's 2nd Law  </li>
+<li>$\neg\neg nurse(y)$ … From 5, Simplification  </li>
+<li>$nurse(y)$ … From 6, Law of Negation  </li>
+<li>$nurse(y) \lor doctor(y)$ … From 7, Addition  </li>
+<li>$doctor(y) \lor nurse(y)$ … From 8, Commutative Law  </li>
+<li>$doctor(y) \lor nurse(y) \Rightarrow first\_aid(y)$ … From 1, $\forall$E  </li>
+<li>$first\_aid(y)$ … From 10, 9, Modus Ponens  </li>
+<li>$\exists x \bullet first\_aid(x)$ … From 11, $\exists$I</li>
+</ol>
+</blockquote>
+</div><div class="q"><h3>Question 14</h3>
+<blockquote>
+<p><strong>Formalisation.</strong><br />
+1. $\forall x \bullet \forall y \bullet lecturer(x) \land student(y) \land works\_hard(y) \Rightarrow respects(x, y)$ … Premise<br />
+2. $\neg respects(byrne, sam)$ … Premise<br />
+3. $student(sam)$ … Premise<br />
+<strong>Prove:</strong> $\neg lecturer(byrne) \lor \neg works\_hard(sam)$</p>
+<p><strong>Proof by contradiction.</strong><br />
+4. $\neg(\neg lecturer(byrne) \lor \neg works\_hard(sam))$ … Assumption (negated conclusion)<br />
+5. $\neg\neg lecturer(byrne) \land \neg\neg works\_hard(sam)$ … From 4, De Morgan's 2nd Law<br />
+6. $lecturer(byrne) \land works\_hard(sam)$ … From 5, Law of Negation<br />
+7. $lecturer(byrne)$, $works\_hard(sam)$ … From 6, Simplification<br />
+8. $lecturer(byrne) \land student(sam) \land works\_hard(sam) \Rightarrow respects(byrne, sam)$ … From 1, $\forall$E ($x := byrne$, $y := sam$)<br />
+9. $lecturer(byrne) \land student(sam) \land works\_hard(sam)$ … From 7, 3, Conjunction<br />
+10. $respects(byrne, sam)$ … From 8, 9, Modus Ponens<br />
+11. $respects(byrne, sam) \land \neg respects(byrne, sam) \Longleftrightarrow false$ … From 10, 2, Conjunction; Law of Contradiction<br />
+12. $\neg lecturer(byrne) \lor \neg works\_hard(sam)$ … From 4–11, Reductio ad absurdum (and Law of Negation)</p>
+</blockquote>
+</div><div class="q"><h3>Question 15</h3>
+<p>$1 + 2 + 4 + \dots + 2^{n-1} = 2^n - 1$</p>
+<blockquote>
+<p><strong>Base case</strong> $n = 1$: LHS $= 2^0 = 1$; RHS $= 2^1 - 1 = 1$. True.</p>
+<p><strong>Inductive hypothesis:</strong> $1 + 2 + \dots + 2^{k-1} = 2^k - 1$.</p>
+<p><strong>Inductive step:</strong>
+$$1 + 2 + \dots + 2^{k-1} + 2^{k} = (2^k - 1) + 2^k = 2 \cdot 2^k - 1 = 2^{k+1} - 1.$$</p>
+<p>Hence true for all $n \in \mathcal{N}$ by the First Principle of Mathematical Induction.</p>
+</blockquote>
+</div><div class="q"><h3>Question 16</h3>
+<p>$\sum_{i=1}^{n} \dfrac{1}{i(i+1)} = \dfrac{n}{n+1}$</p>
+<blockquote>
+<p><strong>Base case</strong> $n = 1$: LHS $= \frac{1}{1 \cdot 2} = \frac12$; RHS $= \frac{1}{2}$. True.</p>
+<p><strong>Inductive hypothesis:</strong> $\sum_{i=1}^{k} \frac{1}{i(i+1)} = \frac{k}{k+1}$.</p>
+<p><strong>Inductive step:</strong>
+$$\sum_{i=1}^{k+1} \frac{1}{i(i+1)} = \frac{k}{k+1} + \frac{1}{(k+1)(k+2)} = \frac{k(k+2) + 1}{(k+1)(k+2)} = \frac{(k+1)^2}{(k+1)(k+2)} = \frac{k+1}{k+2}.$$</p>
+<p>Hence true for all $n \in \mathcal{N}$ by induction.</p>
+</blockquote>
+</div><div class="q"><h3>Question 17</h3>
+<blockquote>
+<p><strong>Difference.</strong> A FSA is <strong>deterministic</strong> if, during recognition, its behaviour is completely determined by the state it is in and the symbol it is reading: there is only one possible next state. A <strong>nondeterministic</strong> FSA may have <strong>several possible next moves</strong> for the same state and symbol.</p>
+<p><strong>NDFSA</strong> $= \langle Q, \Sigma, \delta, q_0, F \rangle$: $Q$ a finite non-empty set of states; $\Sigma$ a finite input alphabet; $\delta$ a mapping from $Q \times \Sigma$ into $\mathcal{P}(Q)$ (subsets of $Q$); $q_0 \in Q$ the initial state; $F \subseteq Q$ the set of final states.</p>
+<p><strong>Result:</strong> for every NDFSA there exists a DFSA that accepts the same language. (Also: for every FSA with $\varepsilon$-transitions there is an equivalent one without them.)</p>
+</blockquote>
+</div><div class="q"><h3>Question 18</h3>
+<blockquote>
+<p>Paths: $\{r, s\}\,\{u, a\}\,n$ ends in 3 (final), optionally followed by $s$ to 4 (final).</p>
+<p><strong>run, runs, ran, rans, sun, suns, san, sans</strong> (8 strings).</p>
+</blockquote>
+</div><div class="q"><h3>Question 19</h3>
+<blockquote>
+<p><strong>(a)</strong></p>
+<p><div class="mermaid">flowchart LR
+  classDef hide fill:none,stroke:none
+  classDef fin stroke-width:3px
+  S[start]:::hide --&gt; q0((0))
+  q0 --&gt;|tea| q1((1))
+  q0 --&gt;|coffee| q3((3))
+  q1 --&gt;|sugar| q1
+  q1 --&gt;|milk| q2(((2))):::fin
+  q2 --&gt;|sugar| q4(((4))):::fin
+  q3 --&gt;|milk| q3
+  q3 --&gt;|sugar| q4
+</div></p>
+<p><strong>(b)</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Sequence</th>
+<th>States</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>i</td>
+<td>tea milk</td>
+<td>0 → 1 → 2</td>
+<td><strong>accepted</strong></td>
+</tr>
+<tr>
+<td>ii</td>
+<td>tea sugar sugar milk sugar</td>
+<td>0 → 1 → 1 → 1 → 2 → 4</td>
+<td><strong>accepted</strong></td>
+</tr>
+<tr>
+<td>iii</td>
+<td>coffee milk milk</td>
+<td>0 → 3 → 3 → 3</td>
+<td><strong>rejected</strong> (3 ∉ F)</td>
+</tr>
+<tr>
+<td>iv</td>
+<td>coffee sugar</td>
+<td>0 → 3 → 4</td>
+<td><strong>accepted</strong></td>
+</tr>
+<tr>
+<td>v</td>
+<td>tea</td>
+<td>0 → 1</td>
+<td><strong>rejected</strong> (1 ∉ F)</td>
+</tr>
+<tr>
+<td>vi</td>
+<td>coffee milk sugar</td>
+<td>0 → 3 → 3 → 4</td>
+<td><strong>accepted</strong></td>
+</tr>
+<tr>
+<td>vii</td>
+<td>tea milk milk</td>
+<td>0 → 1 → 2, no transition from 2 on <em>milk</em></td>
+<td><strong>rejected</strong></td>
+</tr>
+<tr>
+<td>viii</td>
+<td>milk tea</td>
+<td>no transition from 0 on <em>milk</em></td>
+<td><strong>rejected</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(c)</strong> <strong>Deterministic</strong>: every (state, symbol) pair has at most one next state; no pair appears twice in $\delta$, and there are no $\varepsilon$-transitions. (Some pairs are undefined, and the machine then rejects; that does not make it non-deterministic.)</p>
+</blockquote>
+</div><div class="q"><h3>Question 20</h3>
+<blockquote>
+<p>Language: $r\,p^{*}q \;\mid\; q^{+}$.</p>
+<p><strong>(a)</strong></p>
+<p><div class="mermaid">flowchart LR
+  classDef hide fill:none,stroke:none
+  classDef fin stroke-width:3px
+  S[start]:::hide --&gt; q0((0))
+  q0 --&gt;|r| q1((1))
+  q1 --&gt;|p| q1
+  q1 --&gt;|q| q2(((2))):::fin
+  q0 --&gt;|q| q3(((3))):::fin
+  q3 --&gt;|q| q3
+</div></p>
+<p><strong>(b)</strong></p>
+<table>
+<thead>
+<tr>
+<th>$\delta$</th>
+<th>p</th>
+<th>q</th>
+<th>r</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>→0</td>
+<td>–</td>
+<td>3</td>
+<td>1</td>
+</tr>
+<tr>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>–</td>
+</tr>
+<tr>
+<td>2*</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>3*</td>
+<td>–</td>
+<td>3</td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<p><strong>(c)</strong> $Q = \{0, 1, 2, 3\}$, $\Sigma = \{p, q, r\}$, $q_0 = 0$, $F = \{2, 3\}$, $\delta(0, r) = 1$, $\delta(0, q) = 3$, $\delta(1, p) = 1$, $\delta(1, q) = 2$, $\delta(3, q) = 3$.</p>
+</blockquote></div>
+<script>
+renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}], throwOnError:false});
+mermaid.initialize({startOnLoad:true, theme:'neutral', flowchart:{curve:'basis'}});
+</script></body></html>

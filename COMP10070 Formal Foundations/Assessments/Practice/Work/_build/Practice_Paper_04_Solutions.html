@@ -1,0 +1,546 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Practice Paper 04 Solutions</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script>
+<style>
+@page { size: A4; margin: 18mm 18mm 20mm 18mm; }
+body { font-family: "Latin Modern Roman", "CMU Serif", Cambria, "Times New Roman", serif; font-size: 11.5pt; line-height: 1.45; color: #111; }
+h1 { text-align: center; font-size: 22pt; margin: 0 0 2mm 0; }
+h2 { text-align: center; font-size: 15pt; margin: 0 0 4mm 0; }
+h3 { font-size: 12.5pt; margin: 6mm 0 2mm 0; break-after: avoid; }
+p { margin: 1.5mm 0; }
+hr { border: 0; border-top: 1px solid #555; margin: 4mm 0; }
+blockquote { margin: 2mm 0 3mm 0; padding: 2mm 4mm; border-left: 3px solid #2a6; background: #f3faf5; }
+blockquote p { margin: 1mm 0; }
+table { border-collapse: collapse; margin: 2mm auto; }
+th, td { border: 1px solid #777; padding: 1mm 3mm; text-align: center; }
+code { font-family: Consolas, monospace; font-size: 10pt; }
+.space { border: 1px dashed #bbb; border-radius: 2mm; margin: 2mm 0 4mm 0; break-inside: avoid; }
+.pb { break-after: page; }
+.mermaid { text-align: center; margin: 2mm 0; }
+.q { break-inside: avoid; }
+.cover { text-align:center; margin-top: 30mm; }
+.katex-display { margin: 2mm 0; }
+</style></head><body>
+<h1>COMP 10070 Formal Foundations</h1>
+<h2>Practice Paper 04: Solutions</h2>
+<p><em>Worked solutions. Proofs show one valid route: any correct sequence of laws and rules earns full credit, provided every step is annotated. De Morgan's 1st Law $\neg(p\land q)\Longleftrightarrow\neg p\lor\neg q$; De Morgan's 2nd Law $\neg(p\lor q)\Longleftrightarrow\neg p\land\neg q$. Every truth table, trace and identity has been machine-checked.</em></p>
+<hr />
+<div class="q"><h3>Question 1</h3>
+<blockquote>
+<p><strong>Answer.</strong> <strong>Well-formed formulae (wffs)</strong> are formulae that contain only symbols of the agreed alphabet (propositional variables, connectives, brackets) and obey the grammatical rules of the syntax. This parallels grammatical sentences in natural language.</p>
+<p>Well-formed: $(p \land q) \Rightarrow \neg r$. Not well-formed: $p \land \Rightarrow q\,)$ (a connective missing an operand, and an unmatched bracket).</p>
+</blockquote>
+</div><div class="q"><h3>Question 2</h3>
+<blockquote>
+<p>(a) Proposition, <strong>false</strong> (Dublin is the capital).<br />
+(b) Proposition, <strong>true</strong>.<br />
+(c) Not a proposition (exclamation).<br />
+(d) Proposition, <strong>true</strong>.<br />
+(e) Not a proposition (question).<br />
+(f) Proposition, <strong>true</strong> (2).<br />
+(g) Not a proposition (suggestion/command).<br />
+(h) Proposition, <strong>false</strong>.</p>
+</blockquote>
+</div><div class="q"><h3>Question 3</h3>
+<blockquote>
+<p><strong>Rule of Substitution:</strong> a logically equivalent formula may always be substituted for a sub-formula embedded in a larger formula without changing its meaning.</p>
+<p><strong>Rule of Transitivity:</strong> if $p \Longleftrightarrow q$ and $q \Longleftrightarrow r$, then $p \Longleftrightarrow r$. This is what lets a chain of equivalence steps prove the first formula equivalent to the last.</p>
+</blockquote>
+</div><div class="q"><h3>Question 4</h3>
+<p>$((p \Rightarrow q) \land (q \Rightarrow r)) \Rightarrow (p \Rightarrow r)$</p>
+<blockquote>
+<table>
+<thead>
+<tr>
+<th>$p$</th>
+<th>$q$</th>
+<th>$r$</th>
+<th>$p \Rightarrow q$</th>
+<th>$q \Rightarrow r$</th>
+<th>$(p \Rightarrow q) \land (q \Rightarrow r)$</th>
+<th>$p \Rightarrow r$</th>
+<th>whole</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td><strong>T</strong></td>
+</tr>
+<tr>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td><strong>T</strong></td>
+</tr>
+<tr>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td><strong>T</strong></td>
+</tr>
+<tr>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td><strong>T</strong></td>
+</tr>
+<tr>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td><strong>T</strong></td>
+</tr>
+<tr>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td><strong>T</strong></td>
+</tr>
+<tr>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td><strong>T</strong></td>
+</tr>
+<tr>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td><strong>T</strong></td>
+</tr>
+</tbody>
+</table>
+<p>All T: a <strong>tautology</strong>.</p>
+</blockquote>
+</div><div class="q"><h3>Question 5</h3>
+<p>$\neg(p \Rightarrow q) \lor (p \land q) \Longleftrightarrow p$</p>
+<blockquote>
+<p>$\neg(p \Rightarrow q) \lor (p \land q)$<br />
+$\Longleftrightarrow \neg(\neg p \lor q) \lor (p \land q)$ … <em>Law of Implication</em><br />
+$\Longleftrightarrow (\neg\neg p \land \neg q) \lor (p \land q)$ … <em>De Morgan's 2nd Law</em><br />
+$\Longleftrightarrow (p \land \neg q) \lor (p \land q)$ … <em>Law of Negation</em><br />
+$\Longleftrightarrow p \land (\neg q \lor q)$ … <em>Distributive Law</em><br />
+$\Longleftrightarrow p \land (q \lor \neg q)$ … <em>Commutative Law</em><br />
+$\Longleftrightarrow p \land true$ … <em>Law of Excluded Middle</em><br />
+$\Longleftrightarrow p$ … <em>Law of Simplification I</em></p>
+</blockquote>
+</div><div class="q"><h3>Question 6</h3>
+<blockquote>
+<table>
+<thead>
+<tr>
+<th>$p$</th>
+<th>$q$</th>
+<th>$r$</th>
+<th>$p \Rightarrow q$</th>
+<th>$r \Rightarrow q$</th>
+<th>$p \lor r$</th>
+<th>$q$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T</td>
+<td>T</td>
+<td>T</td>
+<td><strong>T</strong></td>
+<td><strong>T</strong></td>
+<td><strong>T</strong></td>
+<td><strong>T</strong> ✓</td>
+</tr>
+<tr>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td><strong>T</strong></td>
+<td><strong>T</strong></td>
+<td><strong>T</strong></td>
+<td><strong>T</strong> ✓</td>
+</tr>
+<tr>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+</tr>
+<tr>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+</tr>
+<tr>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td><strong>T</strong></td>
+<td><strong>T</strong></td>
+<td><strong>T</strong></td>
+<td><strong>T</strong> ✓</td>
+</tr>
+<tr>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+</tr>
+<tr>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td>T</td>
+<td>F</td>
+</tr>
+<tr>
+<td>F</td>
+<td>F</td>
+<td>F</td>
+<td>T</td>
+<td>T</td>
+<td>F</td>
+<td>F</td>
+</tr>
+</tbody>
+</table>
+<p>In every row where all three premises are true (rows 1, 2, 5) the conclusion $q$ is true. So the rule is <strong>valid</strong>.</p>
+</blockquote>
+</div><div class="q"><h3>Question 7</h3>
+<blockquote>
+<p>(a) $q$ (Modus Ponens).<br />
+(b) $\neg p$ (Disjunctive Syllogism).<br />
+(c) $q$, i.e. <strong>any</strong> formula (Contradiction, $\neg$E).<br />
+(d) $q \Rightarrow r$ (Hypothetical Syllogism).<br />
+(e) $r \Rightarrow s$ (Constructive Dilemma).</p>
+</blockquote>
+</div><div class="q"><h3>Question 8</h3>
+<blockquote>
+<p><strong>(a)</strong> $a$: the alarm sounds; $f$: there is a fire; $t$: there is a fire drill; $e$: the building is evacuated.</p>
+<p><strong>(b)</strong> Premises $a \Rightarrow (f \lor t)$, $f \Rightarrow e$, $\neg t$, $a$. Conclusion $e$.</p>
+<p><strong>(c)</strong> Direct proof:</p>
+<ol>
+<li>$a \Rightarrow (f \lor t)$ … Premise  </li>
+<li>$f \Rightarrow e$ … Premise  </li>
+<li>$\neg t$ … Premise  </li>
+<li>$a$ … Premise  </li>
+<li>$f \lor t$ … From 1, 4, Modus Ponens  </li>
+<li>$t \lor f$ … From 5, Commutative Law  </li>
+<li>$f$ … From 6, 3, Disjunctive Syllogism  </li>
+<li>$e$ … From 2, 7, Modus Ponens</li>
+</ol>
+<p><em>By contradiction:</em> assume $\neg e$; then $\neg f$ (2, MT); with $\neg t$, Conjunction gives $\neg f \land \neg t$, i.e. $\neg(f \lor t)$ (De Morgan's 2nd); then $\neg a$ (1, MT), which contradicts $a$. <strong>Valid.</strong></p>
+</blockquote>
+</div><div class="q"><h3>Question 9</h3>
+<blockquote>
+<p><strong>Answer.</strong> A <strong>predicate</strong> is a property of an object, or a relationship among objects, that becomes a proposition (true or false) once its variables are replaced by particular objects. E.g. $athlete(x)$; $athlete(mary)$ is then a proposition. A predicate over $n$ objects is $n$-ary.</p>
+</blockquote>
+</div><div class="q"><h3>Question 10</h3>
+<blockquote>
+<p><strong>Answer.</strong> Both are free variables. A <strong>genuine variable</strong> is a free variable whose <em>universal</em> quantification yields a true formula. An <strong>unknown</strong> is a free variable whose <em>existential</em> quantification yields a true formula.</p>
+<p>(i) $x + x = 2x$: $\forall x \bullet x + x = 2x$ is true, so $x$ is a <strong>genuine variable</strong>.<br />
+(ii) $x + 5 = 9$: only $\exists x \bullet x + 5 = 9$ is true ($x = 4$), so $x$ is an <strong>unknown</strong>.</p>
+</blockquote>
+</div><div class="q"><h3>Question 11</h3>
+<blockquote>
+<p><strong>(a)</strong> $\forall x \bullet fruit(x) \land sour(x) \Rightarrow \neg ripe(x)$ $\quad$ (or $\neg\exists x \bullet fruit(x) \land sour(x) \land ripe(x)$)<br />
+$fruit(lemon) \land sour(lemon)$<br />
+$\therefore\ \neg ripe(lemon)$</p>
+<p><strong>(b)</strong> $\exists x \bullet fruit(x) \land green(x) \land sweet(x)$<br />
+$\forall x \bullet fruit(x) \land sweet(x) \Rightarrow ripe(x)$<br />
+$\therefore\ \exists x \bullet fruit(x) \land green(x) \land ripe(x)$</p>
+</blockquote>
+</div><div class="q"><h3>Question 12</h3>
+<blockquote>
+<ol>
+<li>$\forall x \bullet writer(x) \Rightarrow reader(x)$ … Premise  </li>
+<li>$\neg\exists x \bullet reader(x) \land \neg curious(x)$ … Premise  </li>
+<li>$\exists x \bullet writer(x)$ … Premise  </li>
+<li>$\forall x \bullet \neg(reader(x) \land \neg curious(x))$ … From 2, Theorem 3  </li>
+<li>$writer(y)$ … From 3, $\exists$E ($y$ an unknown)  </li>
+<li>$writer(y) \Rightarrow reader(y)$ … From 1, $\forall$E  </li>
+<li>$reader(y)$ … From 6, 5, Modus Ponens  </li>
+<li>$\neg(reader(y) \land \neg curious(y))$ … From 4, $\forall$E  </li>
+<li>$\neg reader(y) \lor \neg\neg curious(y)$ … From 8, De Morgan's 1st Law  </li>
+<li>$\neg reader(y) \lor curious(y)$ … From 9, Law of Negation  </li>
+<li>$reader(y) \Rightarrow curious(y)$ … From 10, Law of Implication  </li>
+<li>$curious(y)$ … From 11, 7, Modus Ponens  </li>
+<li>$\exists x \bullet curious(x)$ … From 12, $\exists$I</li>
+</ol>
+</blockquote>
+</div><div class="q"><h3>Question 13</h3>
+<blockquote>
+<p>Predicates (domain: people at the beach): $lifeguard(x)$, $swims(x)$, $afraid(x)$.</p>
+<ol>
+<li>$\forall x \bullet lifeguard(x) \Rightarrow swims(x)$ … Premise  </li>
+<li>$\neg\exists x \bullet swims(x) \land afraid(x)$ … Premise  </li>
+<li>$\exists x \bullet afraid(x)$ … Premise<br />
+<strong>Prove:</strong> $\exists x \bullet \neg lifeguard(x)$  </li>
+<li>$\forall x \bullet \neg(swims(x) \land afraid(x))$ … From 2, Theorem 3  </li>
+<li>$afraid(y)$ … From 3, $\exists$E  </li>
+<li>$\neg(swims(y) \land afraid(y))$ … From 4, $\forall$E  </li>
+<li>$\neg swims(y) \lor \neg afraid(y)$ … From 6, De Morgan's 1st Law  </li>
+<li>$\neg afraid(y) \lor \neg swims(y)$ … From 7, Commutative Law  </li>
+<li>$\neg\neg afraid(y)$ … From 5, Law of Negation  </li>
+<li>$\neg swims(y)$ … From 8, 9, Disjunctive Syllogism  </li>
+<li>$lifeguard(y) \Rightarrow swims(y)$ … From 1, $\forall$E  </li>
+<li>$\neg lifeguard(y)$ … From 11, 10, Modus Tollens  </li>
+<li>$\exists x \bullet \neg lifeguard(x)$ … From 12, $\exists$I</li>
+</ol>
+</blockquote>
+</div><div class="q"><h3>Question 14</h3>
+<blockquote>
+<p><strong>Formalisation.</strong><br />
+1. $\forall x \bullet \forall y \bullet detective(x) \land trusts(x, y) \Rightarrow honest(y)$ … Premise<br />
+2. $trusts(holmes, watson) \land trusts(holmes, moriarty)$ … Premise<br />
+3. $honest(watson) \land \neg honest(moriarty)$ … Premise<br />
+<strong>Prove:</strong> $\neg detective(holmes)$</p>
+<p><strong>Proof by contradiction.</strong><br />
+4. $detective(holmes)$ … Assumption<br />
+5. $trusts(holmes, moriarty)$ … From 2, Simplification<br />
+6. $\neg honest(moriarty)$ … From 3, Simplification<br />
+7. $detective(holmes) \land trusts(holmes, moriarty) \Rightarrow honest(moriarty)$ … From 1, $\forall$E ($x := holmes$, $y := moriarty$)<br />
+8. $detective(holmes) \land trusts(holmes, moriarty)$ … From 4, 5, Conjunction<br />
+9. $honest(moriarty)$ … From 7, 8, Modus Ponens<br />
+10. $honest(moriarty) \land \neg honest(moriarty) \Longleftrightarrow false$ … From 9, 6, Conjunction; Law of Contradiction<br />
+11. $\neg detective(holmes)$ … From 4–10, Reductio ad absurdum</p>
+<p>(Watson is a distractor: the premises about Watson are not needed.)</p>
+</blockquote>
+</div><div class="q"><h3>Question 15</h3>
+<p>$5 + 9 + 13 + \dots + (4n + 1) = n(2n + 3)$</p>
+<blockquote>
+<p><strong>Base case</strong> $n = 1$: LHS $= 5$; RHS $= 1 \cdot 5 = 5$. True.</p>
+<p><strong>Inductive hypothesis:</strong> $5 + 9 + \dots + (4k + 1) = k(2k + 3)$.</p>
+<p><strong>Inductive step:</strong>
+$$5 + \dots + (4k+1) + (4(k+1) + 1) = k(2k+3) + 4k + 5 = 2k^2 + 7k + 5 = (k+1)(2k+5) = (k+1)(2(k+1) + 3).$$</p>
+<p>Hence true for all $n \in \mathcal{N}$ by the First Principle of Mathematical Induction.</p>
+</blockquote>
+</div><div class="q"><h3>Question 16</h3>
+<p>$\sum_{i=1}^{n} (2i - 1)^2 = \dfrac{n(2n - 1)(2n + 1)}{3}$</p>
+<blockquote>
+<p><strong>Base case</strong> $n = 1$: LHS $= 1$; RHS $= \frac{1 \cdot 1 \cdot 3}{3} = 1$. True.</p>
+<p><strong>Inductive hypothesis:</strong> $\sum_{i=1}^{k} (2i-1)^2 = \frac{k(2k-1)(2k+1)}{3}$.</p>
+<p><strong>Inductive step:</strong> the new term is $(2(k+1) - 1)^2 = (2k+1)^2$.
+$$\frac{k(2k-1)(2k+1)}{3} + (2k+1)^2 = \frac{(2k+1)\left[k(2k-1) + 3(2k+1)\right]}{3} = \frac{(2k+1)(2k^2 + 5k + 3)}{3} = \frac{(k+1)(2k+1)(2k+3)}{3},$$
+which is $\frac{n(2n-1)(2n+1)}{3}$ with $n = k + 1$. True for all $n \in \mathcal{N}$ by induction.</p>
+</blockquote>
+</div><div class="q"><h3>Question 17</h3>
+<blockquote>
+<p><strong>Informal definition:</strong> an abstract computing device that receives a string of symbols as input, reads it one symbol at a time from left to right, and after reading the last symbol halts and signifies either <strong>acceptance</strong> or <strong>rejection</strong> of the input. (Hopcroft &amp; Ullman: a mathematical model of a system with discrete inputs and outputs, which can be in any one of a finite number of internal states.)</p>
+<ul>
+<li>$Q$: a finite, non-empty set of states.  </li>
+<li>$\Sigma$: a finite input alphabet.  </li>
+<li>$\delta$: a mapping from $Q \times \Sigma$ into $Q$ (the transition function).  </li>
+<li>$q_0 \in Q$: the initial state.  </li>
+<li>$F \subseteq Q$: the set of final states.</li>
+</ul>
+</blockquote>
+</div><div class="q"><h3>Question 18</h3>
+<blockquote>
+<p>$\{c, m\}\,o\,\{d, l\}$ reaches final state 3, optionally followed by $e$ to final state 4.</p>
+<p><strong>cod, code, col, cole, mod, mode, mol, mole</strong> (8 strings).</p>
+</blockquote>
+</div><div class="q"><h3>Question 19</h3>
+<blockquote>
+<p><strong>(a)</strong></p>
+<p><div class="mermaid">flowchart LR
+  classDef hide fill:none,stroke:none
+  classDef fin stroke-width:3px
+  S[start]:::hide --&gt; q0((0))
+  q0 --&gt;|walk| q0
+  q0 --&gt;|bus| q1((1))
+  q0 --&gt;|bus| q2((2))
+  q1 --&gt;|train| q3(((3))):::fin
+  q2 --&gt;|walk| q2
+  q2 --&gt;|taxi| q4(((4))):::fin
+  q3 --&gt;|cycle| q5((5))
+  q5 --&gt;|walk| q3
+</div></p>
+<p><strong>(b)</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Sequence</th>
+<th>States</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>i</td>
+<td>bus train</td>
+<td>0 → 1 → 3 (path via 2 blocks on <em>train</em>)</td>
+<td><strong>accepted</strong></td>
+</tr>
+<tr>
+<td>ii</td>
+<td>walk walk bus taxi</td>
+<td>0 → 0 → 0 → 2 → 4</td>
+<td><strong>accepted</strong></td>
+</tr>
+<tr>
+<td>iii</td>
+<td>bus walk walk taxi</td>
+<td>0 → 2 → 2 → 2 → 4</td>
+<td><strong>accepted</strong></td>
+</tr>
+<tr>
+<td>iv</td>
+<td>bus train cycle</td>
+<td>0 → 1 → 3 → 5</td>
+<td><strong>rejected</strong> (5 ∉ F)</td>
+</tr>
+<tr>
+<td>v</td>
+<td>bus train cycle walk</td>
+<td>0 → 1 → 3 → 5 → 3</td>
+<td><strong>accepted</strong></td>
+</tr>
+<tr>
+<td>vi</td>
+<td>bus</td>
+<td>0 → 1 or 0 → 2</td>
+<td><strong>rejected</strong> (neither is final)</td>
+</tr>
+<tr>
+<td>vii</td>
+<td>walk train</td>
+<td>0 → 0, no transition from 0 on <em>train</em></td>
+<td><strong>rejected</strong></td>
+</tr>
+<tr>
+<td>viii</td>
+<td>bus taxi</td>
+<td>0 → 2 → 4</td>
+<td><strong>accepted</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(c)</strong> <strong>Non-deterministic</strong>: $\delta(0, bus) = 1$ and $\delta(0, bus) = 2$, two possible next states for the same state and symbol.</p>
+</blockquote>
+</div><div class="q"><h3>Question 20</h3>
+<blockquote>
+<p>Language: $d^{+}(abc \mid cb)\,d^{*}$.</p>
+<p><strong>(a)</strong></p>
+<p><div class="mermaid">flowchart LR
+  classDef hide fill:none,stroke:none
+  classDef fin stroke-width:3px
+  S[start]:::hide --&gt; q0((0))
+  q0 --&gt;|d| q1((1))
+  q1 --&gt;|d| q1
+  q1 --&gt;|a| q2((2))
+  q2 --&gt;|b| q3((3))
+  q3 --&gt;|c| q4(((4))):::fin
+  q1 --&gt;|c| q5((5))
+  q5 --&gt;|b| q4
+  q4 --&gt;|d| q4
+</div></p>
+<p><strong>(b)</strong></p>
+<table>
+<thead>
+<tr>
+<th>$\delta$</th>
+<th>a</th>
+<th>b</th>
+<th>c</th>
+<th>d</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>→0</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>1</td>
+</tr>
+<tr>
+<td>1</td>
+<td>2</td>
+<td>–</td>
+<td>5</td>
+<td>1</td>
+</tr>
+<tr>
+<td>2</td>
+<td>–</td>
+<td>3</td>
+<td>–</td>
+<td>–</td>
+</tr>
+<tr>
+<td>3</td>
+<td>–</td>
+<td>–</td>
+<td>4</td>
+<td>–</td>
+</tr>
+<tr>
+<td>4*</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>4</td>
+</tr>
+<tr>
+<td>5</td>
+<td>–</td>
+<td>4</td>
+<td>–</td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<p><strong>(c)</strong> $Q = \{0, 1, 2, 3, 4, 5\}$, $\Sigma = \{a, b, c, d\}$, $q_0 = 0$, $F = \{4\}$, $\delta(0, d) = 1$, $\delta(1, d) = 1$, $\delta(1, a) = 2$, $\delta(2, b) = 3$, $\delta(3, c) = 4$, $\delta(1, c) = 5$, $\delta(5, b) = 4$, $\delta(4, d) = 4$.</p>
+</blockquote></div>
+<script>
+renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}], throwOnError:false});
+mermaid.initialize({startOnLoad:true, theme:'neutral', flowchart:{curve:'basis'}});
+</script></body></html>

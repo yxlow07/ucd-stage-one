@@ -1,0 +1,161 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Practice Paper 05</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script>
+<style>
+@page { size: A4; margin: 18mm 18mm 20mm 18mm; }
+body { font-family: "Latin Modern Roman", "CMU Serif", Cambria, "Times New Roman", serif; font-size: 11.5pt; line-height: 1.45; color: #111; }
+h1 { text-align: center; font-size: 22pt; margin: 0 0 2mm 0; }
+h2 { text-align: center; font-size: 15pt; margin: 0 0 4mm 0; }
+h3 { font-size: 12.5pt; margin: 6mm 0 2mm 0; break-after: avoid; }
+p { margin: 1.5mm 0; }
+hr { border: 0; border-top: 1px solid #555; margin: 4mm 0; }
+blockquote { margin: 2mm 0 3mm 0; padding: 2mm 4mm; border-left: 3px solid #2a6; background: #f3faf5; }
+blockquote p { margin: 1mm 0; }
+table { border-collapse: collapse; margin: 2mm auto; }
+th, td { border: 1px solid #777; padding: 1mm 3mm; text-align: center; }
+code { font-family: Consolas, monospace; font-size: 10pt; }
+.space { border: 1px dashed #bbb; border-radius: 2mm; margin: 2mm 0 4mm 0; break-inside: avoid; }
+.pb { break-after: page; }
+.mermaid { text-align: center; margin: 2mm 0; }
+.q { break-inside: avoid; }
+.cover { text-align:center; margin-top: 30mm; }
+.katex-display { margin: 2mm 0; }
+</style></head><body>
+<h1>COMP 10070 Formal Foundations</h1>
+<h2>Practice Paper 05</h2>
+<p><em>Unofficial practice paper, written in the style of the COMP10070 final assessment. It covers Lectures 1–19: propositional logic, predicate logic, mathematical induction and finite state automata. Lectures 20 (FSA 2) and 21 (Regular Expressions) are not examined and are not included.</em></p>
+<p><strong>Time allowed:</strong> 2 hours (120 minutes)<br />
+<strong>Materials permitted:</strong> None<br />
+<strong>Instructions:</strong> Answer <strong>all</strong> questions. Annotate every proof step with the name of the Logical Law or Inference Rule used.<br />
+<strong>Name / student number:</strong> ______________________</p>
+<p>Symbols: $\neg\quad \land\quad \lor\quad \Rightarrow\quad \Leftrightarrow\quad \Longleftrightarrow\quad \forall\quad \exists\quad \bullet$</p>
+<hr />
+<div class="q"><h3>Question 1</h3>
+<p>What is the difference between a <em>prime</em> (atomic) proposition and a <em>compound</em> proposition? Give an example of each.</p>
+<p><div class="space" style="height:3.5cm"></div></p>
+</div><div class="q"><h3>Question 2</h3>
+<p>For each of the following, state whether it is a proposition and, if so, whether it is true or false.</p>
+<p>(a) Rome is in Italy.<br />
+(b) 9 is a prime number.<br />
+(c) Sit down, please.<br />
+(d) $6 \div 2 \times 3 = 9$.<br />
+(e) Did you study for the exam?<br />
+(f) $n$ is a multiple of 3.<br />
+(g) Tokyo is the capital of China.<br />
+(h) The square of any real number is non-negative.</p>
+<p><div class="space" style="height:4cm"></div></p>
+</div><div class="q"><h3>Question 3</h3>
+<p>What is a <em>deductive proof</em>? How does it differ from a <em>transformational</em> proof?</p>
+<p><div class="space" style="height:3.5cm"></div></p>
+</div><div class="q"><h3>Question 4</h3>
+<p>Using a truth table, determine whether the following is a tautology, a contradiction or a contingent proposition:</p>
+<p>$$(p \Rightarrow q) \Leftrightarrow (q \Rightarrow p)$$</p>
+<p><div class="space" style="height:6cm"></div></p>
+</div><div class="q"><h3>Question 5</h3>
+<p>Prove the following logical equivalence using a transformational (equivalence) proof. Annotate each step of the proof with the name of the law used in that step.</p>
+<p>$$(p \lor q) \land \neg(\neg p \land q) \Longleftrightarrow p$$</p>
+<p><div class="space" style="height:8cm"></div></p>
+</div><div class="q"><h3>Question 6</h3>
+<p>Using a truth table, demonstrate the validity of the following inference rule:</p>
+<p>$$\begin{array}{c} p \Rightarrow q \\ p \Rightarrow \neg q \\ \hline \neg p \end{array}$$</p>
+<p><div class="space" style="height:6cm"></div></p>
+</div><div class="q"><h3>Question 7</h3>
+<p>Fill in the missing lines in the following inference rules:</p>
+<p>(a) $\begin{array}{c} p \Rightarrow q \\ \neg q \\ \hline \dots \end{array}$ $\qquad$ (b) $\begin{array}{c} p \\ \hline \dots \end{array}$ $\qquad$ (c) $\begin{array}{c} p \Leftrightarrow q \\ q \Leftrightarrow r \\ \hline \dots \end{array}$ $\qquad$ (d) $\begin{array}{c} \dots \\ q \\ \hline p \land q \end{array}$ $\qquad$ (e) $\begin{array}{c} p \Rightarrow q \\ r \Rightarrow s \\ p \lor r \\ \hline \dots \end{array}$</p>
+<p><div class="space" style="height:3cm"></div></p>
+</div><div class="q"><h3>Question 8</h3>
+<p>Consider the following argument:</p>
+<blockquote>
+<p>If you train hard and you eat well, then you will win the race. If you win the race, then you will be selected for the team. You are not selected for the team. You train hard. Therefore, you do not eat well.</p>
+</blockquote>
+<p>(a) Identify the prime propositions in this argument.<br />
+(b) Formalise the argument in propositional logic.<br />
+(c) Using proof by contradiction, or another technique of your choice, prove that the argument is valid. Ensure that each step of the proof is annotated with the name of the Logical Law or Inference Rule used in that step.</p>
+<p><div class="space" style="height:16cm"></div></p>
+</div><div class="q"><h3>Question 9</h3>
+<p>What is a <em>predicate</em>? Explain how a predicate becomes a proposition.</p>
+<p><div class="space" style="height:3cm"></div></p>
+</div><div class="q"><h3>Question 10</h3>
+<p>Identify the bound and free variables in each of the following formulae:</p>
+<p>(i) $\forall x \bullet likes(x, y)$<br />
+(ii) $\exists x \bullet \forall y \bullet knows(x, y) \land helps(y, z)$</p>
+<p><div class="space" style="height:3.5cm"></div></p>
+</div><div class="q"><h3>Question 11</h3>
+<p>Using appropriate predicates ($dog(x)$, $cat(x)$, $barks(x)$, $pet(x)$, $animal(x)$), express the following arguments in predicate logic:</p>
+<p>(a) Every dog barks. Felix does not bark. Therefore, Felix is not a dog.<br />
+(b) Some pets are cats. All cats are animals. Therefore, some pets are animals.</p>
+<p><div class="space" style="height:6cm"></div></p>
+</div><div class="q"><h3>Question 12</h3>
+<p>Given the following premises, prove $\exists x \bullet player(x)$:</p>
+<p>$\forall x \bullet tall(x) \Rightarrow player(x) \lor coach(x)$<br />
+$\exists x \bullet tall(x) \land \neg coach(x)$</p>
+<p><div class="space" style="height:12cm"></div></p>
+</div><div class="q"><h3>Question 13</h3>
+<p>Nobody in a class who studies logic fails. Everybody in the class studies logic or studies algebra. Some people in the class fail. Prove that some people in the class study algebra.</p>
+<p><div class="space" style="height:13cm"></div></p>
+</div><div class="q"><h3>Question 14</h3>
+<p>Establish the validity of the following argument:</p>
+<blockquote>
+<p>Gardeners water every plant that they own. Ella owns the rose and the cactus. Ella does not water the cactus. Therefore, Ella is not a gardener.</p>
+</blockquote>
+<p>(Hint: use the predicates $gardener(x)$, $owns(x, y)$ and $waters(x, y)$ to express the argument in predicate logic. Then use an indirect proof (proof by contradiction), or another technique, to establish the validity of the argument.)</p>
+<p><div class="space" style="height:14cm"></div></p>
+</div><div class="q"><h3>Question 15</h3>
+<p>Prove the following by mathematical induction for all $n \in \mathcal{N}$:</p>
+<p>$$1 + 4 + 7 + \dots + (3n - 2) = \frac{n(3n - 1)}{2}$$</p>
+<p><div class="space" style="height:9cm"></div></p>
+</div><div class="q"><h3>Question 16</h3>
+<p>Prove the following by mathematical induction for all $n \in \mathcal{N}$:</p>
+<p>$$\sum_{i=1}^{n} (3i^2 - 3i + 1) = n^3$$</p>
+<p><div class="space" style="height:10cm"></div></p>
+</div><div class="q"><h3>Question 17</h3>
+<p>A <strong>Nondeterministic Finite State Automaton</strong> can be formally defined as a quintuple $\text{NDFSA} = \langle Q, \Sigma, \delta, q_0, F \rangle$. Define each of the components. State two properties of finite state automata given in lectures.</p>
+<p><div class="space" style="height:6cm"></div></p>
+</div><div class="q"><h3>Question 18</h3>
+<p>List all the strings accepted by the finite state automaton below (state 4 is the final state):</p>
+<p><div class="mermaid">flowchart LR
+  classDef hide fill:none,stroke:none
+  classDef fin stroke-width:3px
+  S[start]:::hide --&gt; q0((0))
+  q0 --&gt;|b| q1((1))
+  q0 --&gt;|l| q1
+  q1 --&gt;|e| q2((2))
+  q1 --&gt;|o| q2
+  q2 --&gt;|a| q3((3))
+  q2 --&gt;|n| q4(((4))):::fin
+  q3 --&gt;|d| q4
+</div></p>
+<p><div class="space" style="height:4cm"></div></p>
+</div><div class="q"><h3>Question 19</h3>
+<p>Consider the following specification of a finite state automaton:</p>
+<p>$Q = \{0, 1, 2, 3, 4, 5\}$<br />
+$\Sigma = \{sun, rain, wind, snow, fog\}$<br />
+$q_0 = 0$<br />
+$F \subseteq Q = \{2, 5\}$<br />
+$\delta(0, sun) = 1$, $\delta(0, fog) = 3$, $\delta(1, rain) = 1$, $\delta(1, wind) = 2$, $\delta(2, sun) = 5$, $\delta(3, snow) = 4$, $\delta(3, snow) = 5$, $\delta(4, wind) = 4$, $\delta(4, rain) = 2$</p>
+<p>(a) Draw the transition diagram for this automaton.<br />
+(b) Are the following sequences of weather accepted or rejected? In each case, give the sequence of states that the machine moves into.</p>
+<p>i. sun wind<br />
+ii. sun rain rain wind sun<br />
+iii. fog snow<br />
+iv. fog snow wind rain<br />
+v. fog snow rain sun<br />
+vi. sun<br />
+vii. fog wind<br />
+viii. sun wind sun sun</p>
+<p>(c) Is the automaton deterministic or non-deterministic? Give reason(s) for your answer.</p>
+<p><div class="space" style="height:17cm"></div></p>
+</div><div class="q"><h3>Question 20</h3>
+<p>Assuming the alphabet $\Sigma = \{a, b, c\}$, create a finite state automaton that accepts strings consisting of an $a$, followed by any number (including zero) of $b$s, followed by an $a$, optionally followed by a single $c$.</p>
+<p>(a) Draw the transition diagram for this automaton.<br />
+(b) Give the transition matrix for this automaton.<br />
+(c) Give the formal definition of this automaton.</p>
+<p><div class="space" style="height:17cm"></div></p>
+<hr />
+<p><strong>End of paper.</strong></p></div>
+<script>
+renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}], throwOnError:false});
+mermaid.initialize({startOnLoad:true, theme:'neutral', flowchart:{curve:'basis'}});
+</script></body></html>
