@@ -2,7 +2,9 @@
 
 *Unofficial practice. Show every step, and say which fact you use at each step.*
 
-## 1. **Systems of linear equations.** Throughout, $A$ is an $m\times n$ matrix and $\mathbf b\in\mathbb R^m$.
+## 1. **Systems of linear equations.**
+
+Throughout, $A$ is an $m\times n$ matrix and $\mathbf b\in\mathbb R^m$.
 
 **(a)** Show that if $\mathbf u$ and $\mathbf v$ are solutions of $A\mathbf x=\mathbf b$, then $\mathbf u-\mathbf v$ is a solution of $A\mathbf x=\mathbf 0$.
 
@@ -16,7 +18,7 @@
 
 **(f)** True or false? If $m<n$, then $A\mathbf x=\mathbf 0$ has a solution $\mathbf x\neq\mathbf 0$.
 
-## 2. **Matrix algebra and transpose.** 
+## 2. **Matrix algebra and transpose.**
 
 **(a)** Let $A$ be $m\times n$ and $B$ be $n\times p$. Show that $(AB)^T=B^TA^T$.
 
@@ -30,7 +32,9 @@
 
 **(f)** True or false? If $AB=0$ for square matrices $A,B$, then $BA=0$.
 
-## 3. **Inverses.** All matrices here are $n\times n$.
+## 3. **Inverses.**
+
+All matrices here are $n\times n$.
 
 **(a)** Show that a matrix has at most one inverse.
 
@@ -48,11 +52,11 @@
 
 **(h)** Show by induction that if $A$ is invertible then $(A^k)^{-1}=(A^{-1})^k$ for all $k\ge1$.
 
-**(i)** True or false? If $AB$ is invertible, then both $A$ and $B$ are invertible.
+**(i)** True or false? If $AB$ is invertible, then both $A$ and $B$ are invertible. (You may use $\det(AB)=\det A\det B$, and that $M$ is invertible exactly when $\det M\neq0$.)
 
 **(j)** True or false? If $A$ and $B$ are invertible, then $A+B$ is invertible.
 
-## 4. **Elementary matrices, row-equivalence and rank.** 
+## 4. **Elementary matrices, row-equivalence and rank.**
 
 **(a)** Show that every elementary matrix is invertible and that its inverse is elementary.
 
@@ -66,7 +70,9 @@
 
 **(f)** True or false? If $A$ is $n\times n$ with $\operatorname{rank}(A)=n$, then $A$ is invertible.
 
-## 5. **Determinants.** All matrices here are $n\times n$.
+## 5. **Determinants.**
+
+All matrices here are $n\times n$.
 
 **(a)** Show that if $A$ is invertible, then $\det A\neq0$ and $\det(A^{-1})=\dfrac1{\det A}$.
 
@@ -82,7 +88,9 @@
 
 **(g)** True or false? $\det(A+B)=\det A+\det B$.
 
-## 6. **Adjoint, triangular matrices and LU.** You may use $A\operatorname{adj}A=(\det A)I$.
+## 6. **Adjoint, triangular matrices and LU.**
+
+You may use $A\operatorname{adj}A=(\operatorname{adj}A)A=(\det A)I$.
 
 **(a)** Show that if $\det A\neq0$, then $A$ is invertible with $A^{-1}=\dfrac{1}{\det A}\operatorname{adj}A$.
 
@@ -96,7 +104,7 @@
 
 **(f)** Show that $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ has no $LU$-decomposition.
 
-## 7. **Induction and graphs.** 
+## 7. **Induction and graphs.**
 
 **(a)** Show by induction that $\begin{pmatrix}1&1\\0&1\end{pmatrix}^n=\begin{pmatrix}1&n\\0&1\end{pmatrix}$ for all $n\ge1$.
 
@@ -106,7 +114,9 @@
 
 **(d)** Show that if $G$ is symmetric, then $G^k$ is symmetric for every $k\ge1$.
 
-## 8. **True or false (as in the final exam question).** Decide whether each statement is true or false. Give a proof if it is true and a counterexample if it is false.
+## 8. **True or false (as in the final exam question).**
+
+Decide whether each statement is true or false. Give a proof if it is true and a counterexample if it is false.
 
 **(a)** A square matrix with a row of zeros is not invertible.
 

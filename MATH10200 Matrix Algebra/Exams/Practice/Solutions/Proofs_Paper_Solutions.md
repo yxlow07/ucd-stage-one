@@ -16,7 +16,9 @@
 | For all $n$ | Induction: $n=1$, assume $n$, prove $n+1$ |
 | True or false | Test small matrices ($I$, $0$, one non-zero entry) before trying to prove |
 
-## 1. **Systems of linear equations.** Throughout, $A$ is an $m\times n$ matrix and $\mathbf b\in\mathbb R^m$.
+## 1. **Systems of linear equations.**
+
+Throughout, $A$ is an $m\times n$ matrix and $\mathbf b\in\mathbb R^m$.
 
 **(a)** Show that if $\mathbf u$ and $\mathbf v$ are solutions of $A\mathbf x=\mathbf b$, then $\mathbf u-\mathbf v$ is a solution of $A\mathbf x=\mathbf 0$.
 
@@ -56,7 +58,7 @@ $A(s\mathbf u+t\mathbf v)=sA\mathbf u+tA\mathbf v=s\mathbf 0+t\mathbf 0=\mathbf 
 
 **TRUE.** The RREF of $A$ has at most one leading 1 per row, so at most $m<n$ leading variables. So at least one variable is free. Setting it equal to $1$ gives a solution that is not $\mathbf 0$.
 
-## 2. **Matrix algebra and transpose.** 
+## 2. **Matrix algebra and transpose.**
 
 **(a)** Let $A$ be $m\times n$ and $B$ be $n\times p$. Show that $(AB)^T=B^TA^T$.
 
@@ -102,7 +104,9 @@ $AB^2=(AB)B=(BA)B=B(AB)=B(BA)=B^2A$. Then $A^2B^2=A(AB^2)=A(B^2A)=(AB^2)A=(B^2A)
 
 **FALSE.** $A=\begin{pmatrix}0&1\\0&0\end{pmatrix}$, $B=\begin{pmatrix}1&0\\0&0\end{pmatrix}$ give $AB=0$ but $BA=\begin{pmatrix}0&1\\0&0\end{pmatrix}\neq0$.
 
-## 3. **Inverses.** All matrices here are $n\times n$.
+## 3. **Inverses.**
+
+All matrices here are $n\times n$.
 
 **(a)** Show that a matrix has at most one inverse.
 
@@ -152,7 +156,7 @@ $3A-A^2=I$, so $A(3I-A)=I$ and also $(3I-A)A=I$. Hence $A$ is invertible with $A
 
 $k=1$ is clear. Assume $(A^k)^{-1}=(A^{-1})^k$. Then $(A^{k+1})^{-1}=(A^kA)^{-1}=A^{-1}(A^k)^{-1}=A^{-1}(A^{-1})^k=(A^{-1})^{k+1}$.
 
-**(i)** True or false? If $AB$ is invertible, then both $A$ and $B$ are invertible.
+**(i)** True or false? If $AB$ is invertible, then both $A$ and $B$ are invertible. (You may use $\det(AB)=\det A\det B$, and that $M$ is invertible exactly when $\det M\neq0$.)
 
 *How to start:* A product statement about invertibility: determinants turn it into a statement about numbers.
 
@@ -164,7 +168,7 @@ $k=1$ is clear. Assume $(A^k)^{-1}=(A^{-1})^k$. Then $(A^{k+1})^{-1}=(A^kA)^{-1}
 
 **FALSE.** $A=I$ and $B=-I$ are invertible, but $A+B=0$ is not.
 
-## 4. **Elementary matrices, row-equivalence and rank.** 
+## 4. **Elementary matrices, row-equivalence and rank.**
 
 **(a)** Show that every elementary matrix is invertible and that its inverse is elementary.
 
@@ -204,7 +208,9 @@ $B=E_k\cdots E_1A=PA$ where $P$ is invertible. If $A\mathbf x=\mathbf 0$ then $B
 
 **TRUE.** Rank $n$ means the RREF has a leading 1 in every row and every column, so it is $I$. Then $E_k\cdots E_1A=I$, and $A=E_1^{-1}\cdots E_k^{-1}$ is invertible.
 
-## 5. **Determinants.** All matrices here are $n\times n$.
+## 5. **Determinants.**
+
+All matrices here are $n\times n$.
 
 **(a)** Show that if $A$ is invertible, then $\det A\neq0$ and $\det(A^{-1})=\dfrac1{\det A}$.
 
@@ -248,13 +254,15 @@ $\det A=\det(A^T)=\det(-A)=(-1)^n\det A=-\det A$ since $n$ is odd. So $\det A=0$
 
 **FALSE.** For $A=B=I_2$: $\det(2I)=4$ but $\det I+\det I=2$.
 
-## 6. **Adjoint, triangular matrices and LU.** You may use $A\operatorname{adj}A=(\det A)I$.
+## 6. **Adjoint, triangular matrices and LU.**
+
+You may use $A\operatorname{adj}A=(\operatorname{adj}A)A=(\det A)I$.
 
 **(a)** Show that if $\det A\neq0$, then $A$ is invertible with $A^{-1}=\dfrac{1}{\det A}\operatorname{adj}A$.
 
 *How to start:* Divide the given identity by the number $\det A$.
 
-$A\left(\frac1{\det A}\operatorname{adj}A\right)=\frac1{\det A}(\det A)I=I$. For square matrices a one-sided inverse is the inverse, so $A^{-1}=\frac1{\det A}\operatorname{adj}A$.
+$A\left(\frac1{\det A}\operatorname{adj}A\right)=\frac1{\det A}(\det A)I=I$. In the same way $\left(\frac1{\det A}\operatorname{adj}A\right)A=I$, so $A^{-1}=\frac1{\det A}\operatorname{adj}A$.
 
 **(b)** Show that if $A$ is $n\times n$ and invertible, then $\det(\operatorname{adj}A)=(\det A)^{n-1}$.
 
@@ -286,7 +294,7 @@ $\det A=\det L\det U$. A triangular determinant is the product of the diagonal, 
 
 Suppose $\begin{pmatrix}l_1&0\\l_2&l_3\end{pmatrix}\begin{pmatrix}u_1&u_2\\0&u_3\end{pmatrix}=\begin{pmatrix}0&1\\1&0\end{pmatrix}$. Comparing entries: $l_1u_1=0$, $l_1u_2=1$, $l_2u_1=1$. The second gives $l_1\neq0$, so the first gives $u_1=0$. Then $l_2u_1=0\neq1$. Contradiction.
 
-## 7. **Induction and graphs.** 
+## 7. **Induction and graphs.**
 
 **(a)** Show by induction that $\begin{pmatrix}1&1\\0&1\end{pmatrix}^n=\begin{pmatrix}1&n\\0&1\end{pmatrix}$ for all $n\ge1$.
 
@@ -320,7 +328,9 @@ $(G^2)_{ij}=\sum_kG_{ik}G_{kj}$. A term is $1$ exactly when both edges $i\to k$ 
 
 $(G^k)^T=(GG\cdots G)^T=G^TG^T\cdots G^T=(G^T)^k=G^k$.
 
-## 8. **True or false (as in the final exam question).** Decide whether each statement is true or false. Give a proof if it is true and a counterexample if it is false.
+## 8. **True or false (as in the final exam question).**
+
+Decide whether each statement is true or false. Give a proof if it is true and a counterexample if it is false.
 
 **(a)** A square matrix with a row of zeros is not invertible.
 
@@ -342,9 +352,9 @@ $(G^k)^T=(GG\cdots G)^T=G^TG^T\cdots G^T=(G^T)^k=G^k$.
 
 **(d)** If $\det A=\det B$, then $A$ and $B$ are row-equivalent.
 
-*How to start:* When both determinants are $0$ the RREFs can be anything with a zero row.
+*How to start:* Two matrices with determinant $0$ can still have different ranks.
 
-**FALSE.** $A=\begin{pmatrix}1&0\\0&0\end{pmatrix}$ and $B=\begin{pmatrix}0&1\\0&0\end{pmatrix}$ both have determinant $0$, but they are different RREFs, so they are not row-equivalent.
+**FALSE.** $A=0$ (the $2\times2$ zero matrix) and $B=\begin{pmatrix}1&0\\0&0\end{pmatrix}$ both have determinant $0$. But $\operatorname{rank}A=0$ and $\operatorname{rank}B=1$, so they are not row-equivalent.
 
 **(e)** If $A$ is $n\times n$ and $A\mathbf x=\mathbf b$ is consistent for **every** $\mathbf b\in\mathbb R^n$, then $A$ is invertible.
 
