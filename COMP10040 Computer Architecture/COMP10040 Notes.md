@@ -15,3 +15,5 @@ Digital Computer: Uses binary
 
 The Jacquard Weaving Loom: Punch Card Programming
 Charles Babbage:
+- Difference Engine (1820): Calculator
+- Analytical Engine (1837)
