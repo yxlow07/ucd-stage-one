@@ -13,20 +13,22 @@ Digital Computer: Uses binary
 - ENIAC
 - PC, Phones
 
-The Jacquard Weaving Loom: Punch Card Programming
+**The Jacquard Weaving Loom**: Punch Card Programming
 
-Charles Babbage:
+**Charles Babbage**:
 - Difference Engine (1820): Calculator
 - Analytical Engine (1837): GP Computing Machine (maths)
 - The above 2 are mechanical devices, analogue machines
 
-Ada Lovelace: First Programmer
+**Babbage Computing Model**: $\text{Problem} \to \text{Program (Algorithm)} \to \text{Mill (CPU)} \to \text{Output (Printer)}$
+
+**Ada Lovelace**: First Programmer
 - Algorithms
 	1. Each line is a single instruction
 	2. Each line is executed one at a time
 	3. Each line is a basic math operation
 	4. Each line has an input variable, working variable, output variable
 
-Babbage Computing Model: $\text{Problem} \to \text{Program (Algorithm)} \to \text{Mill (CPU)} \to \text{Output (Printer)}$
+**George Boole**: Invented boolean algebra, basic operations: AND, OR, NOT
 
-George Boole: Invented boolean algebra
+**IBM**: Renamed from CTR, made machines for U.S. Census 1890
