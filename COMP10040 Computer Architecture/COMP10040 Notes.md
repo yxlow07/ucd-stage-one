@@ -32,3 +32,10 @@ Digital Computer: Uses binary
 **George Boole**: Invented boolean algebra, basic operations: AND, OR, NOT
 
 **IBM**: Renamed from CTR, made machines for U.S. Census 1890
+
+**19th Century Computing**
+- Cost and technology, hard to mass produce and use steam tech
+- Foundation: CPU, Program Instruction, Output
+- Basic components: Mill (CPU), Store (Memory), Reader&Printer (I/O)
+- Legacy: IPO
+- 
