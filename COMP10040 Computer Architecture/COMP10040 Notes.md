@@ -22,4 +22,8 @@ Charles Babbage:
 
 Ada Lovelace: First Programmer
 - Algorithms
-	1. Each 
+	1. Each line is a single instruction
+	2. Each line is executed one at a time
+	3. Each line is a basic math operation
+	4. Each line has an input variable, working variable, output variable
+
