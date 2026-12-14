@@ -5,4 +5,11 @@
 ### Definitions
 1. Computer: Any machine or device that takes input and outputs info
 
-Analogue Computer: Takes in a physical
+Analogue Computer: Takes in a physical input and produces output
+- Sundial
+- Thermometer
+- Clock
+Digital Computer: Uses binary
+- ENIAC
+- PC, Phones
+
