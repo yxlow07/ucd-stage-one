@@ -27,6 +27,4 @@ Ada Lovelace: First Programmer
 	3. Each line is a basic math operation
 	4. Each line has an input variable, working variable, output variable
 
-Babbage Computing Model:
-$
-\text{Problem } \to \text{Program} \to \text{Mill (CPU)} \to \text{Output (Printer)}
+Babbage Computing Model: $\text{Problem } \to \text{Program (Algorithm)} \to \text{Mill (CPU)} \to \text{Output (Printer)}$
