@@ -5,7 +5,7 @@
 ### Definitions
 1. Computer: Any machine or device that takes input and outputs info
 
-Analogue Computer: Takes in a physical input and produces output
+Analogue Computer: Takes in a continuous physical quantity as input and produces continous
 - Sundial
 - Thermometer
 - Clock
