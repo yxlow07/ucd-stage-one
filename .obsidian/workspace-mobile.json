@@ -18,6 +18,16 @@
               "icon": "lucide-file-text",
               "title": "W1 Evolution_of_Computing_Part_1"
             }
+          },
+          {
+            "id": "62a15b060e94d27c",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
         ]
       },
@@ -201,10 +211,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f63ee17ccc7cc3ea",
+  "active": "5e7c61621d1daecc",
   "lastOpenFiles": [
-    "COMP10040 Computer Architecture/COMP10040 Notes.md",
     "COMP10040 Computer Architecture/Lectures/W1 Evolution_of_Computing_Part_1.pdf",
+    "COMP10040 Computer Architecture/COMP10040 Notes.md",
     "MATH10200 Matrix Algebra/MATH10200_Quiz_Solutions.md",
     "COMP10070 Formal Foundations/Definitions.md",
     "COMP10070 Formal Foundations/COMP10070 Notes.md",
