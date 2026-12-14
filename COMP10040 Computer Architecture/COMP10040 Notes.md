@@ -5,7 +5,7 @@
 ### Definitions
 1. Computer: Any machine or device that takes input and outputs info
 
-Analogue Computer: Takes in a continuous physical quantity as input and produces continous
+Analogue Computer: Takes in a continuous physical quantity as input and produces continuous output
 - Sundial
 - Thermometer
 - Clock
@@ -13,4 +13,5 @@ Digital Computer: Uses binary
 - ENIAC
 - PC, Phones
 
-The Jacquard Weaving Loom
+The Jacquard Weaving Loom: Punch Card Programming
+Charles Babbage:
