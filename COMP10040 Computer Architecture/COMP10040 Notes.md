@@ -14,8 +14,11 @@ Digital Computer: Uses binary
 - PC, Phones
 
 The Jacquard Weaving Loom: Punch Card Programming
+
 Charles Babbage:
 - Difference Engine (1820): Calculator
 - Analytical Engine (1837): GP Computing Machine (maths)
 - The above 2 are mechanical devices, analogue machines
+
 Ada Lovelace: First Programmer
+- 
