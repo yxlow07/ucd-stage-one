@@ -21,4 +21,5 @@ Charles Babbage:
 - The above 2 are mechanical devices, analogue machines
 
 Ada Lovelace: First Programmer
-- 
+- Algorithms
+	1. Each 
