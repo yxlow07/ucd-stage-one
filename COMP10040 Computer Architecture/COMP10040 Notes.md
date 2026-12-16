@@ -484,4 +484,4 @@ Stack is basically just an RAM area
 	- Contain where to jump to at the end
 Stack Holdings
 - SP should be given value below vector table but far from the code
-- 
+- BSR stores the low byte then the high byte, so when the it is pulled from the stack, the sequence is right
