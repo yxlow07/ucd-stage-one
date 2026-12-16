@@ -2,17 +2,17 @@
 - 90% End of Term Exam
 - 10% Module Engagement
 ### Notes
-- [ ] Babbage Machine
-- [ ] Ada Lovelace
-- [ ] Analytical Engine
-- [ ] Von Neuman Architecture
+- [x] Babbage Machine
+- [x] Ada Lovelace
+- [x] Analytical Engine
+- [x] Von Neuman Architecture
 - [ ] Transistor Diagram
 - [ ] AND/OR Gate Diagrams
 - [ ] Logic Gates
 - [ ] 6800
 - [ ] Semiconductors and Dopants
 - [ ] Transistor definition and how it works
-- [ ] Moore's Law
+- [x] Moore's Law
 - [ ] Writing Equations of Digital Circuits
 - [ ] Direct Mapping and Associative Mapping
 - [ ] Stack
@@ -162,6 +162,45 @@ Jacquard Weaving Loom - Babbage Machine - Ada Lovelace - George Bool - IBM - WW2
 	- Holds address target, used by by address bus
 - Memory Data Register (MDR)
 	- Holds the actual data needed
+**Read Cycle** 
+1. MAR ← Target Address 
+2. Control line R/W = 1 (Read) 
+3. RAM drives Data Bus → MDR 
+
+**Write Cycle**
+1. MAR ← Address, MDR ← Data 
+2. Control line R/W = 0 (Write) 
+3. RAM cell updated
+### Instruction Execution & 6800
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### Sustainable Development
 **Carbon Footprint**

@@ -14,10 +14,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "COMP10040 Computer Architecture/Lectures/W3 Data and Memory.pdf"
+                "file": "COMP10040 Computer Architecture/Lectures/W4 Instruction Execution.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W3 Data and Memory"
+              "title": "W4 Instruction Execution"
             }
           }
         ]
@@ -216,6 +216,7 @@
   },
   "active": "1fb4631a0b8987c7",
   "lastOpenFiles": [
+    "COMP10040 Computer Architecture/Lectures/W4 Instruction Execution.pdf",
     "COMP10040 Computer Architecture/Lectures/W3 Data and Memory.pdf",
     "COMP10040 Computer Architecture/COMP10040 Notes.md",
     "COMP10040 Computer Architecture/img/Pasted image 20261216042007.png",
