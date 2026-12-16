@@ -6,7 +6,7 @@
       {
         "id": "cf3160bfe69ba66b",
         "type": "tabs",
-        "dimension": 66.82692307692307,
+        "dimension": 66.82692307692308,
         "children": [
           {
             "id": "77d5e67df67da1ca",
@@ -18,18 +18,6 @@
               },
               "icon": "lucide-file-text",
               "title": "W8_Memory_Systems"
-            }
-          },
-          {
-            "id": "747a37afc4222c36",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10040 Computer Architecture/Lectures/W9_Transistors_and_Silicon_Chips.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W9_Transistors_and_Silicon_Chips"
             }
           },
           {
@@ -62,7 +50,7 @@
       {
         "id": "4e5d0ea3ae402c2f",
         "type": "tabs",
-        "dimension": 33.17307692307692,
+        "dimension": 33.17307692307693,
         "children": [
           {
             "id": "1fb4631a0b8987c7",

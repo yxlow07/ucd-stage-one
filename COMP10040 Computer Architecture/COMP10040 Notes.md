@@ -295,14 +295,14 @@ P-Type (Doped with boron, aluminium)
 	- A thin layer between source and drain becomes n-type
 Photolithography
 - Photomask defines the layer
-- UV passes the mask and change the resist
+- UV passes the mask and change the resist, negative resist - hardens and stays, positive resist - softens and washes away
 - Unhardened part is washed away
 - Wafer goes into p/n-type gas and absorb the dopant atoms
 - Remaining resist is removed
 - Coat-Exposure-Development-Transfer (etch)-Strip
 CMOS
 - Made from NMOS, CMOS
-- Only consume power when they're switched
+- Only consume power when they're switched because in each pair, one transistor is always OFF, so no 5V-0V path
 - NOT gate
 	- Made with 1 NMOS, 1 CMOS in series
 - AND gate
