@@ -93,3 +93,17 @@
 - Carbon footprint: How much ${}CO_{2}{}$ used
 - Carbon intensity: ${}\frac{\text{carbon footprint (kg)}}{\text{energy used (kWh)}}{}$
 - Low Carbon Footprint: **France**, High Carbon Footprint: **Poland**
+
+**Thermodynamic Driving Mechanism**
+- Every ${}1^oC{}$ increase in temperature holds roughly ~7% more water vapor 
+- Extreme weather tail-events increase exponentially with temperature
+- Example:
+	- Wildfires, heatwaves
+	- Flashfloods
+	- Glacial lake melting floods, coastal erosion...
+- Anthropogenic Forcing: Human activity causing greenhouse effect
+	- Fossil carbon influx
+	- Radiative imbalance (Sun energy being absorbed)
+	- Atmospheric blanket
+- Greenhouse gases
+	- ${}CO_{2}{}$: 1 Global Warming Potential (GWP)
