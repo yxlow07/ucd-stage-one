@@ -356,7 +356,8 @@ Associative Mapping
 	2. Hit! Block is in the table, so it uses to offset to access data
 	3. Miss! Evict, using the replacement strategy
 	4. Miss! Load, new block is written in Cache and update the table
-
+- Cache Block Table is searched randomly to find if it is resident, unless special Associative Memory is used, which makes lookup time fixed
+- 
 ### Transistors and Silicon
 V=IR
 Value ranges from 0-undefined-1 for noise margins, roughly ${}0.74\leq?\leq 3.8{}$
