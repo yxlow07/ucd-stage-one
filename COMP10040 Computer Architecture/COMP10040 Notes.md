@@ -71,3 +71,5 @@
 - The memory is shared on a single bus system
 - Consists of CPU, Memory and I/O devices
 - **von Neumann Bottleneck**: Speed of computation is limited since instructions are stored and need to be retrieved in the same channel as memory
+
+**Enigma Machine**: Encrypted German communications, broken by Turing at Bletchley Park
