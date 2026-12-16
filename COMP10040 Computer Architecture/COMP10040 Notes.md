@@ -308,9 +308,15 @@ CMOS
 - AND gate
 	- Two NMOS in series (only conducts if both equal)
 	- Two PMOS in parallel (conducts when input 0)
-
-
-
+- NAND gate
+	- Same as AND gate, inverted
+Moore's Law
+${}N_{t}=N_{0}\times 2^{\frac{T}{2}}{}$
+${}N_{0}{}$: Transistor density now
+T: Years that pass
+${}N_{T}{}$: Density after T years
+Modern Transistors
+<4nm technology
 
 
 
