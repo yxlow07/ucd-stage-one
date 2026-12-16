@@ -31,6 +31,7 @@
 4. von Neumann Bottleneck: Speed of computation is limited since instructions are stored and need to be retrieved in the same channel as memory
 5. Integrated circuit: A semiconductor chip containing circuit built with billions of transistors
 6. Server: High performance computer with 4-128 processors with memory
+7. Transistors: Two state switch, enough to build logic gates
 
 ### Ancient Computing
 **Progress**
