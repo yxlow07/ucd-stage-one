@@ -203,8 +203,10 @@ Instruction Cycle: Fetch - Decode - Execute
 	- 4 clock cycles (1+2+1 reads)
 - Indexed
 	- LDA A 6,X (Load acc A with number 6 address away from X)
+	- 5 cycles
 - Relative
 	- BEQ, BRA
+	- 4 cycles
 Assembly Syntax
 ```asm
 INC A ; Increment acc a
