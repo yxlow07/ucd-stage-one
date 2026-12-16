@@ -29,6 +29,7 @@
 	- ENIAC
 	- PC, Phones
 4. von Neumann Bottleneck: Speed of computation is limited since instructions are stored and need to be retrieved in the same channel as memory
+5. Integrated circuit: A semiconductor chip containing circuit built with billions of transistors
 
 ### Ancient Computing
 **The Jacquard Weaving Loom**: Punch Card Programming
@@ -84,5 +85,5 @@
 - Invented in Bell (AT&T) Laboratories
 - Act as signal amplifier or switch
 - Mechanically, it's a switch, controlled by 5V (1) or 0V (0)
-- Texas Instruments have made the first commercially viable transistor
+- Texas Instruments have made the first commercially viable transistor (Integrated circuits, transistors wired together)
 - Wired together to make logic gates
