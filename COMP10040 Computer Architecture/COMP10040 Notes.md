@@ -325,6 +325,30 @@ Hit and Miss
 	- ${}T_{MM}{}$=Main RAM access time
 	- ${}T_{\text{Cache}}{}$=Cache access time
 	- H=Hit ration, fraction of access found in cache
+- Each level moves different sized chunks
+	- Cache: Block (100 bytes)
+	- RAM: Page (4KB)
+	- CPU: Bytes
+
+Caches (Locality of Reference)
+- Principle of locality tell us that once a byte is accessed, its likely that nearby data element would be needed too
+	- Temporal Locality: For loops, reuse recent accessed data
+	- Spatial locality: Clustered accesses
+	- Sequential locality: Instruction reads
+- Block size is trade off, basically if one miss brings in more neighbours but unused, it wastes time transferring
+- Replacement Policy
+	- Least recently used (LRU)
+		- Require tracking of age
+	- FIFO
+		- Simple queue, may accidentally evict block in use
+	- Random
+		- Close to LRU on large caches
+- Write policies: Rewrite updates back to memory
+	- Write through: Update every time, but slow
+	- Write back: Only update when evicted memory is dirty, need 1 bit to keep track of whether it is modified or not
+
+Associative Mapping
+- 
 ### Transistors and Silicon
 V=IR
 Value ranges from 0-undefined-1 for noise margins, roughly ${}0.74\leq?\leq 3.8{}$
