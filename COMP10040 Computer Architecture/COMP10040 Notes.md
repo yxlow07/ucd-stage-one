@@ -55,4 +55,3 @@
 - Foundation: CPU, Program Instruction, Output
 - Basic components: Mill (CPU), Store (Memory), Reader&Printer (I/O)
 - Legacy: IPO
-- 
