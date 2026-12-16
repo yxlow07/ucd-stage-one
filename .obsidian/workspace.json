@@ -9,18 +9,6 @@
         "dimension": 66.82692307692308,
         "children": [
           {
-            "id": "77d5e67df67da1ca",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10040 Computer Architecture/Lectures/W8_Memory_Systems.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W8_Memory_Systems"
-            }
-          },
-          {
             "id": "7236d013ca93b1a4",
             "type": "leaf",
             "state": {
@@ -30,18 +18,6 @@
               },
               "icon": "lucide-file-text",
               "title": "W10_Bootstrapping_and_Subroutines"
-            }
-          },
-          {
-            "id": "0b54e3102f23b39f",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10040 Computer Architecture/Lectures/W2 Climate Crisis.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W2 Climate Crisis"
             }
           }
         ]
@@ -240,18 +216,18 @@
   },
   "active": "1fb4631a0b8987c7",
   "lastOpenFiles": [
+    "COMP10040 Computer Architecture/Lectures/W10_Bootstrapping_and_Subroutines.pdf",
+    "COMP10040 Computer Architecture/Lectures/W2 Climate Crisis.pdf",
+    "COMP10040 Computer Architecture/COMP10040 Notes.md",
     "COMP10040 Computer Architecture/img/Pasted image 20261216185434.png",
     "COMP10040 Computer Architecture/Lectures/W8_Memory_Systems.pdf",
-    "COMP10040 Computer Architecture/COMP10040 Notes.md",
     "COMP10110 Computer Programming I/Practical/Practical 7/desktop.ini",
     "COMP10040 Computer Architecture/Lectures/desktop.ini",
     "COMP10070 Formal Foundations/Tutorials/desktop.ini",
     "COMP10330 Critical Thinking/Practicals/desktop.ini",
     "desktop.ini",
     "COMP10040 Computer Architecture/Lectures/W9_Transistors_and_Silicon_Chips.pdf",
-    "COMP10040 Computer Architecture/Lectures/W10_Bootstrapping_and_Subroutines.pdf",
     "COMP10040 Computer Architecture/Exams/~$mp10040 Exam 2025 Answers.docx",
-    "COMP10040 Computer Architecture/Lectures/W7_6800_Example_Programs.pdf",
     "COMP10040 Computer Architecture/img/Pasted image 20261216065529.png",
     "COMP10040 Computer Architecture/img/Pasted image 20261216062436.png",
     "COMP10040 Computer Architecture/img/Pasted image 20261216062337.png",
@@ -284,7 +260,6 @@
     "COMP10070 Formal Foundations/img/Pasted image 20261208205541.png",
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261203172316.png",
     "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261203172301.png",
-    "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261203172238.png",
-    "COMP10040 Computer Architecture/Practicals/img/circuit.png"
+    "COMP10040 Computer Architecture/Practicals/img/Pasted image 20261203172238.png"
   ]
 }

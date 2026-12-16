@@ -425,20 +425,18 @@ T: Years that pass
 ${}N_{T}{}$: Density after T years
 Modern Transistors
 <4nm technology
-
-
-
-
-
-
-
-
+### Bootstrapping and Subroutines
+Reset/Bootstrapping
+- 
 ### Sustainable Development
 **Carbon Footprint**
 - Energy used: ${}W\times h{}$
 - Carbon footprint: How much ${}CO_{2}{}$ used
 - Carbon intensity: ${}\frac{\text{carbon footprint (kg)}}{\text{energy used (kWh)}}{}$
 - Low Carbon Footprint: **France**, High Carbon Footprint: **Poland**
+- Embodied Carbon & E-waste
+	- Most servers are decommissioned after some time, meaning most of its carbon emissions are from manufacturing not usage
+	- Also, extraction footprints for rare earth metals
 
 **Data Centers**
 - Cooling takes 30-40% total energy of the data center. 55% by the IT equipment itself
