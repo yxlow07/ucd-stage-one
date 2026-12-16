@@ -229,8 +229,15 @@ INX
 ```
 \*No instructions can add 2 memories together, results always in accumulator!
 Total Execution Time = (Total Fetch Cycles + Operand Read/Write Cycles) × (1 / Clock Frequency)
-
-
+### Signed Numbers
+Sign Magnitude
+- MSB used for sign: ${}(-2^{n-1}-1,2^{n-1}-1){}$
+- Cannot work with subtraction / addition with different signs
+- Two representations of 0
+1's Complement
+- Invert all the bits to get the negative number: ${}(-2^{n-1}-1,2^{n-1}-1){}$
+- 2 representations of 0
+- 
 
 
 
