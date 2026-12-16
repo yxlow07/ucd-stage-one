@@ -217,6 +217,7 @@ CMP B $2F1D ; Compares acc b to value at $2F1D, sets Z=1 if equal
 BEQ ; Branch if Z=1
 BNE ; Branch if Z=0
 BRA ; Always branch, used at the ends of branches to make it go back to top
+AND A #%11111110 ; AND the acc a with the binary value
 
 ; IX instructions
 LDX
