@@ -210,9 +210,10 @@ Assembly Syntax
 INC A ; Increment acc a
 DEC A ; Decrement acc a
 CLR A ; Set acc a to 0
-ADD A #
+ADD A #$3C ; Adds 3C to acc a, $ just means its hex
+SUB A #$3C ; Subtract 3C from acc a
 ```
-
+\*No instructions can add 2 memories together, results always in accumulator!
 
 
 
