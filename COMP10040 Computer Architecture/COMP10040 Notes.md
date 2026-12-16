@@ -265,6 +265,7 @@ Canonical Sum of Products
 Critical Path
 - Longest path in time from input to output, output cannot be assumed valid until critical path time has elapsed
 - Signal flows through hierarchy of gates, delays add up because gates has a finite propagation delay
+XOR: A′·B + A·B′
 
 
 
