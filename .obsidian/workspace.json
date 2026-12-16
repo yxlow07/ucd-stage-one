@@ -4,28 +4,8 @@
     "type": "split",
     "children": [
       {
-        "id": "cf3160bfe69ba66b",
-        "type": "tabs",
-        "dimension": 66.82692307692308,
-        "children": [
-          {
-            "id": "7236d013ca93b1a4",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10040 Computer Architecture/Lectures/W10_Bootstrapping_and_Subroutines.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W10_Bootstrapping_and_Subroutines"
-            }
-          }
-        ]
-      },
-      {
         "id": "4e5d0ea3ae402c2f",
         "type": "tabs",
-        "dimension": 33.17307692307693,
         "children": [
           {
             "id": "1fb4631a0b8987c7",
@@ -216,6 +196,7 @@
   },
   "active": "1fb4631a0b8987c7",
   "lastOpenFiles": [
+    "COMP10040 Computer Architecture/Exams/Work/Comp10040 Exam 2025 Paper Final.pdf",
     "COMP10040 Computer Architecture/Lectures/W10_Bootstrapping_and_Subroutines.pdf",
     "COMP10040 Computer Architecture/COMP10040 Notes.md",
     "COMP10040 Computer Architecture/Practicals/~$allenge Sheet 1.docx",
