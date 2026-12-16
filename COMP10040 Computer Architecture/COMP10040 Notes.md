@@ -14,11 +14,11 @@
 - [x] Transistor definition and how it works
 - [x] Moore's Law
 - [x] Writing Equations of Digital Circuits
-- [ ] Direct Mapping and Associative Mapping
+- [x] Direct Mapping and Associative Mapping
 - [ ] Stack
 - [x] Two's Complement
 - [x] R/W Ops in Assembly (Fetch, Decode, Execute)
-- [ ] Effective Access Time Formula
+- [x] Effective Access Time Formula
 ### Definitions
 1. Computer: Any machine or device that takes data as input and generates outputs
 2. Analogue Computer: Takes in a continuous valued physical quantity as input and produces continuous output
@@ -376,11 +376,15 @@ Calculations
 
 Direct Mapping
 - ${}\text{BlkNo}_{Cache} = \text{BlkNo}_{\text{Primary Memory }} MOD \text{ }N{}$
+	- N is number of cache blocks
 - Basically, multiple primary memory maps into the same cache block, with a tag to keep track of which memory block is in the cache
 - Address Format: Tag, Cache Blk No, Offset
 - Tag = Blocks per cache block = PM Blocks / Cache Blocks
 - To get the original position of the cache block in pm, join the tag and cache and conv to hex
 - May cause busy and idle blocks to swap constantly
+
+Set Associative Mapping
+- 
 ### Transistors and Silicon
 V=IR
 Value ranges from 0-undefined-1 for noise margins, roughly ${}0.74\leq?\leq 3.8{}$
