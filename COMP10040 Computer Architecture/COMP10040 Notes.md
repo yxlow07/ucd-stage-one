@@ -68,4 +68,6 @@
 #### Von Neumann & Stored Program Concept
 - Both data and program instructions are stored in memory
 - CPU fetches both instruction and data
+- The memory is shared on a single bus system
+- Consists of CPU, Memory and I/O devices
 - **von Neumann Bottleneck**: Speed of computation is limited since instructions are stored and need to be retrieved in the same channel as memory
