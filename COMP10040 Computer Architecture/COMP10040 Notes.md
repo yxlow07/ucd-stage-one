@@ -197,10 +197,10 @@ Instruction Cycle: Fetch - Decode - Execute
 	- LDA A #$20
 - Direct (Page 0), Access memory from `0000` to `00FF`
 	- LDA A $20
-	- 3 clock cycles (2 reads)
+	- 3 clock cycles (2+1 reads)
 - Extended, Access all memory
 	- LDA A $2000
-	- 4 clock cycles (1+2 reads)
+	- 4 clock cycles (1+2+1 reads)
 - Indexed
 	- LDA A 6,X (Load acc A with number 6 address away from X)
 - Relative
@@ -213,6 +213,8 @@ CLR A ; Set acc a to 0
 ADD A #$3C ; Adds 3C to acc a, $ just means its hex
 SUB A #$3C ; Subtract 3C from acc a
 STA A $1065 ; Stores result from acc a into $1065
+CMP B $2F1D ; Compares acc b to value at $2F1D, sets Z=1 if equal
+BEQ 
 ```
 \*No instructions can add 2 memories together, results always in accumulator!
 
