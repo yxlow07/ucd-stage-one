@@ -9,18 +9,6 @@
         "dimension": 56.18990384615385,
         "children": [
           {
-            "id": "b85d84123a32df33",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "COMP10040 Computer Architecture/Lectures/W5_Data Representation_Negative Numbers.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "W5_Data Representation_Negative Numbers"
-            }
-          },
-          {
             "id": "98c7f5800d9fd273",
             "type": "leaf",
             "state": {

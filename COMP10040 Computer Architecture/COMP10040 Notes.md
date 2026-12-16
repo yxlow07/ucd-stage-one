@@ -243,7 +243,8 @@ Sign Magnitude
 - Invert all the bits and add 1, -x is stored as 256-x
 - ${}(-2^{n-1},2^{n-1}-1){}$
 - +ve have 0 in the msb, -ve have 1 in msb
-- 
+### Boolean Algebra
+AND OR NOT
 
 
 
