@@ -128,8 +128,30 @@ Jacquard Weaving Loom - Babbage Machine - Ada Lovelace - George Bool - IBM - WW2
 - Memory has no type markers, so depending on where the data is at, it is treated as code (CPU) or data (ALU)
 ###### Von Neumann System
 ![[Pasted image 20261216042007.png]]
-
-**CPU**:
+**CPU**
+- Registers
+	- Fastest storage, hold temp ops (Program Counter, Instruction Register, MAR, MDR)
+- ALU
+	- Perform math ops: Arithmetic, logic, bit shifts
+	- Set condition flags
+- Control Unit
+	- Sync processors and memory and devices
+	- Load instr, data
+	- Controls PC, buses
+**Busses**
+- Address Bus (CPU -> Memory)
+	- Uni direction bus carries address
+	- Bus with k lines carries ${}2^k{}$ unique bytes
+- Data Bus (CPU <-> Memory)
+	- Bidirectional carries contents
+	- Carries data per cycle
+- Control Bus (Mixed)
+	- Transmit pulses, clock, resets, etc.
+**Memory Buffer Register (MAR, MDR)** \*Ops Skipped
+- Memory Address Register (MAR)
+	- Holds address target, used by by address bus
+- Memory Data Register (MDR)
+	- Holds the actual data needed
 
 ### Sustainable Development
 **Carbon Footprint**
