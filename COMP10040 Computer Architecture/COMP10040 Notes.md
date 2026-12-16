@@ -316,6 +316,15 @@ Non-volatile Memory (I/O Subsystem)
 	- Floating gate transistors (MOS+Insulated gate)
 - SSD
 	- Flash memory + RAM
+
+Hit and Miss
+- To access data, CPU requests from cache, if its there (hit), read it
+- If not there, (miss), query from next hierarchy and copy the block (page) into RAM - Cache
+- ${}T_{av}=(1-H)\cdot T_{MM}+T_{\text{Cache}}{}$
+	- ${}T_{av}{}$=Average memory access time
+	- ${}T_{MM}{}$=Main RAM access time
+	- ${}T_{\text{Cache}}{}$=Cache access time
+	- H=Hit ration, fraction of access found in cache
 ### Transistors and Silicon
 V=IR
 Value ranges from 0-undefined-1 for noise margins, roughly ${}0.74\leq?\leq 3.8{}$
