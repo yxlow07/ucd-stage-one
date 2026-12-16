@@ -260,6 +260,8 @@ Laws
 	- Proof: ${}A+(A\cdot B)=A\cdot 1+A\cdot B=A(1+ B)=A(1)=A{}$
 - Common Identity: A·(A′ + B) = A·B, A + A′·B = A + B
 
+Canonical Sum of Products
+- Write function from sum of products, basically AND every single input and OR all the 1s
 
 
 
