@@ -15,7 +15,7 @@
 - [x] Moore's Law
 - [x] Writing Equations of Digital Circuits
 - [x] Direct Mapping and Associative Mapping
-- [ ] Stack
+- [x] Stack
 - [x] Two's Complement
 - [x] R/W Ops in Assembly (Fetch, Decode, Execute)
 - [x] Effective Access Time Formula
@@ -458,7 +458,7 @@ T: Years that pass
 ${}N_{T}{}$: Density after T years
 Modern Transistors
 <4nm technology
-### Bootstrapping and Subroutines
+### Bootstrapping
 Reset/Bootstrapping
 - Bootstrapping is the OS process of initialising the comp env to commence the process of executing process
 - Starts with Reset wire being activated with a reset signal (interrupt)
@@ -468,3 +468,15 @@ Reset/Bootstrapping
 - Bootstrap vector is loaded into PC and processor starts the programme
 - Pointer: Address of the first instruction in the relevant routine or handling code
 ![[Pasted image 20261216192039.png]]
+6800 Sequence:
+Reset - Access reset vector - Load vector into PC - Fetch Instructions - Execute
+Modern Sequence:
+Reset - UEFI - Boot Loader - OS
+### Subroutines
+LIFO is used for PC to keep the return addresses in reverse order that the functions are invoked -> Proper termination sequence
+Processor uses a stack pointer, which points at the direction of the stack and which is the next value
+Stack is basically just an RAM area
+6800 Opcodes
+- BSR: Branch to subroutine
+	- Each one pushes 2 bytes to PC
+- RTS: Return from subroutine
