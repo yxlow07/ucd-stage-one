@@ -87,3 +87,8 @@
 - Mechanically, it's a switch, controlled by 5V (1) or 0V (0)
 - Texas Instruments have made the first commercially viable transistor (Integrated circuits, transistors wired together)
 - Wired together to make logic gates
+
+**Carbon Footprint**
+- Energy used: ${}W\times h{}$
+- Carbon footprint: How much ${}CO_{2}{}$ used
+- Carbon intensity: ${}\frac{\text{footprint}}{energy}{}$
