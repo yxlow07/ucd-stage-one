@@ -55,3 +55,11 @@
 - Foundation: CPU, Program Instruction, Output
 - Basic components: Mill (CPU), Store (Memory), Reader&Printer (I/O)
 - Legacy: IPO
+
+**WW2**: Introduced mass produced vacuum tubes
+
+**First Electronic Computers**
+- ENIAC
+- Manchester SSEM
+- EDSAC
+- Manchester Mark 1
