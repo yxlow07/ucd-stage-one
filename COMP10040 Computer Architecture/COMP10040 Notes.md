@@ -29,11 +29,12 @@
 	- ENIAC
 	- PC, Phones
 
+### Ancient Computing
 **The Jacquard Weaving Loom**: Punch Card Programming
 
-**Charles Babbage**:
-- Difference Engine (1820): Calculator
-- Analytical Engine (1837): GP Computing Machine (maths)
+**Charles Babbage**
+- Difference Engine (1820): Addition calculator that produces mathematical tables
+- Analytical Engine (1837): General Purpose Computing Machine for maths
 - The above 2 are mechanical devices, analogue machines
 
 **Babbage Computing Model**: $\text{Problem} \to \text{Program (Algorithm)} \to \text{Mill (CPU)} \to \text{Output (Printer)}$

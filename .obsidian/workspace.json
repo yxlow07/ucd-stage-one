@@ -6,6 +6,7 @@
       {
         "id": "cf3160bfe69ba66b",
         "type": "tabs",
+        "dimension": 56.18990384615385,
         "children": [
           {
             "id": "b85d84123a32df33",
@@ -24,6 +25,7 @@
       {
         "id": "4e5d0ea3ae402c2f",
         "type": "tabs",
+        "dimension": 43.81009615384615,
         "children": [
           {
             "id": "1fb4631a0b8987c7",
@@ -212,10 +214,10 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "b85d84123a32df33",
+  "active": "1fb4631a0b8987c7",
   "lastOpenFiles": [
-    "COMP10040 Computer Architecture/COMP10040 Notes.md",
     "COMP10040 Computer Architecture/Lectures/W1 Evolution_of_Computing_Part_1.pdf",
+    "COMP10040 Computer Architecture/COMP10040 Notes.md",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Proofs_Paper_Solutions.md",
     "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Proofs_Paper_Solutions.pdf",
