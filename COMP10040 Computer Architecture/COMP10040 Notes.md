@@ -379,6 +379,8 @@ Direct Mapping
 - Basically, multiple primary memory maps into the same cache block, with a tag to keep track of which memory block is in the cache
 - Address Format: Tag, Cache Blk No, Offset
 - Tag = Blocks per cache block = PM Blocks / Cache Blocks
+- To get the original position of the cache block in pm, join the tag and cache and conv to hex
+- May cause busy and idle blocks to swap constantly
 ### Transistors and Silicon
 V=IR
 Value ranges from 0-undefined-1 for noise margins, roughly ${}0.74\leq?\leq 3.8{}$
