@@ -172,7 +172,18 @@ Jacquard Weaving Loom - Babbage Machine - Ada Lovelace - George Bool - IBM - WW2
 2. Control line R/W = 0 (Write) 
 3. RAM cell updated
 ### Instruction Execution & 6800
-
+**6800**
+- CPU
+	- Registers
+		- Accumulator A & B: 8 bit register that hold operands and results
+		- PC: 16 bit memory address of next instruction byte
+		- Index Reg: 16 bit for pointer arithmetic and array indexing
+		- Stack Pointer: 16 bit for memory address in RAM
+		- Condition Code: 6 bits for status flags (HINZVC)
+	- ALU
+		- Takes two input and produces one output
+	- CU
+		- Decode opcode and generate gate signals
 
 
 
