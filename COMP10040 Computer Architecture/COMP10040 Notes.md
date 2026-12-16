@@ -348,7 +348,15 @@ Caches (Locality of Reference)
 	- Write back: Only update when evicted memory is dirty, need 1 bit to keep track of whether it is modified or not
 
 Associative Mapping
-- 
+- Any primary memory can be written to cache
+- Requires associative memory to hold cache block table, meaning mapping from block no to its location
+	- Address format: Primary block no. + Offset
+- Memory Management System
+	1. Search the table for the main block
+	2. Hit! Block is in the table, so it uses to offset to access data
+	3. Miss! Evict, using the replacement strategy
+	4. Miss! Load, new block is written in Cache and update the table
+
 ### Transistors and Silicon
 V=IR
 Value ranges from 0-undefined-1 for noise margins, roughly ${}0.74\leq?\leq 3.8{}$
