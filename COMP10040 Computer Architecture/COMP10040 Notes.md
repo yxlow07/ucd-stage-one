@@ -128,7 +128,7 @@ Jacquard Weaving Loom - Babbage Machine - Ada Lovelace - George Bool - IBM - WW2
 - Text (ASCII)
 	- Uses 128 combos (${}2^7{}$ bits)
 	- Control Char - Punctuations - Digits - Uppercase Letters - Lowercase Letters
-- Graphics (GPU shaders)
+- Graphics (True Color: 3 bytes per pixel)
 	- Additive primary colors (RGB)
 	- Indexed (0,0) from top left to bottom right
 	- Stored in 1D: Offset = Base + Pixel_Idx * 3 
