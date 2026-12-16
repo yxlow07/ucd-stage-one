@@ -226,6 +226,8 @@ LDX
 STX
 CPX
 INX
+
+WAI ; End of program -> Writes 7 bytes (PC 2, IX 2, A,B,Cond)
 ```
 \*No instructions can add 2 memories together, results always in accumulator!
 Total Execution Time = (Total Fetch Cycles + Operand Read/Write Cycles) × (1 / Clock Frequency)
@@ -267,10 +269,11 @@ Critical Path
 - Signal flows through hierarchy of gates, delays add up because gates has a finite propagation delay
 XOR: A′·B + A·B′
 
-1
-1 1 1 1 4x5+1=21
-1 1 1 1 1 +5 = 26
-26+7=33
+```asm
+LDX #$0020
+CLR A
+LOOP ADD A 0,X
+```
 
 
 
