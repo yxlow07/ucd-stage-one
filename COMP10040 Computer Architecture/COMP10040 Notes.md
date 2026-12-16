@@ -258,7 +258,7 @@ Laws
 - Distributive (Works with both AND and OR)
 - Absorption: ${}A+A\cdot B=A{}$
 	- Proof: ${}A+(A\cdot B)=A\cdot 1+A\cdot B=A(1+ B)=A(1)=A{}$
-- Common Identity: 
+- Common Identity: A·(A′ + B) = A·B, A + A′·B = A + B
 
 
 
