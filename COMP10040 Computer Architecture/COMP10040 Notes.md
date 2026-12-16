@@ -300,6 +300,9 @@ Photolithography
 - Wafer goes into p/n-type gas and absorb the dopant atoms
 - Remaining resist is removed
 - Coat-Exposure-Development-Transfer (etch)-Strip
+CMOS
+- Made from one NMOS, CMOS in parallel, forms the NOT gate
+
 
 
 
