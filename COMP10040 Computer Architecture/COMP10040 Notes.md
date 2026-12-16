@@ -190,6 +190,19 @@ OP Code
 	- Length of instruction (1-3 bytes)
 	- Mode of operand: What is it?
 Instruction Cycle: Fetch - Decode - Execute
+6800 Addressing Modes
+- Inherent / Accumulator
+	- INC A, CLR B, ABA
+- Immediate (#)
+	- LDA A #$20
+- Direct (Page 0)
+	- LDA A $20
+- Extended
+	- LDA A $2000
+- Indexed
+	- LDA A 6,X
+- Relative
+	- BEQ, BRA
 
 
 
