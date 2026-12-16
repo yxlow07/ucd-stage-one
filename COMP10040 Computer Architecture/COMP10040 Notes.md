@@ -197,9 +197,10 @@ Instruction Cycle: Fetch - Decode - Execute
 	- LDA A #$20
 - Direct (Page 0), Access memory from `0000` to `00FF`
 	- LDA A $20
-	- 
+	- 3 clock cycles (2 reads)
 - Extended, Access all memory
 	- LDA A $2000
+	- 4 clock cycles (1+2 reads)
 - Indexed
 	- LDA A 6,X (Load acc A with number 6 address away from X)
 - Relative
