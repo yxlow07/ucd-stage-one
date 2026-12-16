@@ -30,76 +30,117 @@
 	- PC, Phones
 4. von Neumann Bottleneck: Speed of computation is limited since instructions are stored and need to be retrieved in the same channel as memory
 5. Integrated circuit: A semiconductor chip containing circuit built with billions of transistors
+6. Server: High performance computer with 4-128 processors with memory
 
 ### Ancient Computing
-**The Jacquard Weaving Loom**: Punch Card Programming
+**Progress**
+Jacquard Weaving Loom - Babbage Machine - Ada Lovelace - George Bool - IBM - WW2 - von Neumann - Enigma & Turing - Vacuum Tubes (Apollo funding) - Transistors - Moore's Law - Mainframe - Mini Computers - Microprocessor - PC - Laptops - Mobile Computing - Wearables and IoT - Data Centres & The Cloud
 
+**The Jacquard Weaving Loom**: Punch Card Programming
 **Charles Babbage**
 - Difference Engine (1820): Addition calculator that produces mathematical tables
 - Analytical Engine (1837): General Purpose Computing Machine for maths
 - The above 2 are mechanical devices, analogue machines
-
 **Babbage Computing Model**: $\text{Problem} \to \text{Program (Algorithm)} \to \text{Mill (CPU)} \to \text{Output (Printer)}$
-
 **Ada Lovelace**: First Programmer
 - Algorithms
 	1. Each line is a single instruction
 	2. Each line is executed one at a time
 	3. Each line is a basic math operation
 	4. Each line has an input variable, working variable, output variable
-
 **George Boole**: Invented boolean algebra, basic operations: AND, OR, NOT
-
 **IBM**: Renamed from CTR, made machines for U.S. Census 1890
-
 **19th Century Computing**
 - Cost and technology, hard to mass produce and use steam tech
 - Foundation: CPU, Program Instruction, Output
 - Basic components: Mill (CPU), Store (Memory), Reader&Printer (I/O)
 - Legacy: IPO
-
 **WW2**: Introduced mass produced vacuum tubes
-
 **First Electronic Computers**
 - ENIAC
 - Manchester SSEM
 - EDSAC
-- Manchester Mark 1 (1st electronic stored-program computer)
-
-#### Von Neumann & Stored Program Concept
-- Both data and program instructions are stored in memory
-- CPU fetches both instruction and data
-- The memory is shared on a single bus system
-- Consists of CPU, Memory and I/O devices
-- **von Neumann Bottleneck**: Speed of computation is limited since instructions are stored and need to be retrieved in the same channel as memory
-
+- Manchester Mark 1 (1st electronic stored-program computer
 **Enigma Machine**: Encrypted German communications, broken by Turing at Bletchley Park
-
 **Vacuum Tubes**
 - Energy hungry (100W)
 - Large physically (5x2cm)
 - Failure prone after 100+ hours
 - Expensive (10-100 euros)
-
 **Transistors**
 - Invented in Bell (AT&T) Laboratories
 - Act as signal amplifier or switch
 - Mechanically, it's a switch, controlled by 5V (1) or 0V (0)
 - Texas Instruments have made the first commercially viable transistor (Integrated circuits, transistors wired together)
 - Wired together to make logic gates
-
 **Shockley and Silicon Valley**
 - Traitorous 8 -> Silicon Valley
 - Intel produced first commercially available microprocessor
-
 **Moore's Law**
 - Number of transistors fitting on a chip is doubling roughly every one to two years for the same cost
+**Mainframes**
+- Large room with cooling
+- Management team and professional operators
+- Basic I/O: Punched cards, line printers and papers
+- High maintenance cost
+- For big business
+**Microprocessor**
+- Processor clock: Electronic signal that regulates the speed of execution of instructions
+- Intel 8080
+**PC**
+- Improved I/O to a GUI with keyboard and text terminal
+- Macintosh, Windows
+- Component cost reduction, 3rd party software
+**Memory**
+- RAM: Primary memory. Fast
+- Disk: Storage. slower
+**Chips**
+- Intel (x86 CPUs), AMD (x86 CPUs, GPUs), Qualcomm (ARM), NVIDIA (GPUs), Apple (ARM)
+- CPU: 3-6 GHz, 10-30 billion transistors
+- GPU: 1-2.5 GHz, 80-200+ billion transistors
+**Mobile Computing**
+- ARM: Chip company that designs and licenses architectures for other companies (Doesn't have a fab)
+#### Von Neumann & Stored Program Concept
+- Both data and program instructions are stored in memory
+- CPU fetches both instruction and data
+- The memory is shared on a single bus system
+- Consists of CPU, Memory and I/O devices
+- **von Neumann Bottleneck**: Speed of computation is limited since instructions are stored and need to be retrieved in the same channel as memory
+### Data, Information, Memory
+**Transistors**
+- AND gates: Transistors in series
+- OR gates: Transistors in parallel
+- NOT gates: PMOS and CMOS
+**Charge Storage**
+- Magnetic Storage: Stores bits with magnetic domain alignment ${}N\to S:1{}$
+- Electric Charge: Capacitors flashed with charges, DRAM; SSD uses floating gates
+- Processing Signals: Active voltage used on busses (1-1.2V)
+**Exam**
+- Computers use binary because of noise margins, thermal, resistance, power. It is easier to distinguish than 10 narrow voltage bands
+- SSD use oxide insulator barriers to trap electrons, while DRAM uses capacitors that leak charge
+**Hexadecimal**
+- Always good to convert to hex then to any other format, since it's easier to compute with the 4-bit nibble
+**Bytes**
+- Memory is byte-addressable, meaning each address points to one 8-bit byte
+- CPU: ${}\text{Fetch}\to\text{Execute}\to \text{Decode \& Store}{}$
+#### Von Neumann Model
+- Introduced stored program concept
+- Memory has no type markers, so depending on where the data is at, it is treated as code (CPU) or data (ALU)
+###### Von Neumann System
+![[Pasted image 20261216042007.png]]
+
 ### Sustainable Development
 **Carbon Footprint**
 - Energy used: ${}W\times h{}$
 - Carbon footprint: How much ${}CO_{2}{}$ used
 - Carbon intensity: ${}\frac{\text{carbon footprint (kg)}}{\text{energy used (kWh)}}{}$
 - Low Carbon Footprint: **France**, High Carbon Footprint: **Poland**
+
+**Data Centers**
+- Cooling takes 30-40% total energy of the data center. 55% by the IT equipment itself
+- 600+ hyperscale, 8 million ordinary
+- 1 billion tonnes of ${}CO_{2}{}$ emission per year
+- 25-30% national grid capacity
 
 **Thermodynamic Driving Mechanism**
 - Every ${}1^oC{}$ increase in temperature holds roughly ~7% more water vapor 
