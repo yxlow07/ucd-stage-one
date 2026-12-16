@@ -287,13 +287,19 @@ N-Type (Doped with Phosphorus)
 - Free electrons, majority carriers
 - Used in PMOS
 	- When 0V, current flows from source to drain
-	- When 5V is applied, + charge attract the 
+	- When 5V is applied, + charge attract the charge carriers, and they block off the current*
 P-Type (Doped with boron, aluminium)
 - Positive holes, majority carriers
 - Used in NMOS
 	- When voltage applies, current flows, because + charge push the holes away
 	- A thin layer between source and drain becomes n-type
-
+Photolithography
+- Photomask defines the layer
+- UV passes the mask and change the resist
+- Unhardened part is washed away
+- Wafer goes into p/n-type gas and absorb the dopant atoms
+- Remaining resist is removed
+- Coat-Exposure-Development-Transfer (etch)-Strip
 
 
 
