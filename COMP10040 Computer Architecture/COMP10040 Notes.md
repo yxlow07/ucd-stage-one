@@ -262,6 +262,9 @@ Laws
 
 Canonical Sum of Products
 - Write function from sum of products, basically AND every single input and OR all the 1s
+Critical Path
+- Longest path in time from input to output, output cannot be assumed valid until critical path time has elapsed
+- Signal flows through hierarchy of gates, delays add up because gates has a finite propagation delay
 
 
 
