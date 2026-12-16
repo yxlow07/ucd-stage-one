@@ -385,7 +385,8 @@ Direct Mapping
 
 Set Associative Mapping
 - ${}\text{Set-No}_{cache} = \text{Block-No}_{\text{main mem }} \text{MOD } \frac{N}{s}{}$
-- S=No blocks per setn
+- S=No blocks per setn'
+- Address Format: Tag, Cache Set No., Offset
 ### Transistors and Silicon
 V=IR
 Value ranges from 0-undefined-1 for noise margins, roughly ${}0.74\leq?\leq 3.8{}$
