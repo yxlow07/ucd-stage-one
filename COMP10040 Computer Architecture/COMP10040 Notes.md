@@ -228,7 +228,7 @@ CPX
 INX
 ```
 \*No instructions can add 2 memories together, results always in accumulator!
-
+Total Execution Time = (Total Fetch Cycles + Operand Read/Write Cycles) × (1 / Clock Frequency)
 
 
 
