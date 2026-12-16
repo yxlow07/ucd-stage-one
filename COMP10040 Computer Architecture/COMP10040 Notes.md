@@ -106,4 +106,8 @@
 	- Radiative imbalance (Sun energy being absorbed)
 	- Atmospheric blanket
 - Greenhouse gases
-	- ${}CO_{2}{}$: 1 Global Warming Potential (GWP)
+	- ${}CO_{2}{}$: 1 Global Warming Potential (GWP), 300-1000+ yrs atmospheric lifetime
+	- ${}CH_{4}{}$: 80x GWP, 11-12 yrs lifetime
+	- ${}N_{2}O{}$: 273x GWP, ~100 yrs
+	- HFCs: 12000x GWP, 3200 yrs
+	- Although ${}CH_{4}{}$ is more potent, it's share of production is so low that it doesn't matter as much as ${}CO_{2}{}$, which occupy 80% of GHGs
