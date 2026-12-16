@@ -123,6 +123,16 @@ Jacquard Weaving Loom - Babbage Machine - Ada Lovelace - George Bool - IBM - WW2
 **Bytes**
 - Memory is byte-addressable, meaning each address points to one 8-bit byte
 - CPU: ${}\text{Fetch}\to\text{Execute}\to \text{Decode \& Store}{}$
+**Computer Data**
+- Integer
+- Text (ASCII)
+	- Uses 128 combos (${}2^7{}$ bits)
+	- Control Char - Punctuations - Digits - Uppercase Letters - Lowercase Letters
+- Graphics (GPU shaders)
+	- Additive primary colors (RGB)
+	- Indexed (0,0) from top left to bottom right
+	- Stored in 1D: Offset = Base + Pixel_Idx * 3 
+- CPU Instruction (Machine Opcode)
 #### Von Neumann Model
 - Introduced stored program concept
 - Memory has no type markers, so depending on where the data is at, it is treated as code (CPU) or data (ALU)
