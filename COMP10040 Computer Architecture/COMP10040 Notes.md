@@ -88,6 +88,10 @@
 - Texas Instruments have made the first commercially viable transistor (Integrated circuits, transistors wired together)
 - Wired together to make logic gates
 
+**Shockley and Silicon Valley**
+- Traitorous 8 -> Silicon Valley
+- Intel produced first commercially available microprocessor
+### Sustainable Development
 **Carbon Footprint**
 - Energy used: ${}W\times h{}$
 - Carbon footprint: How much ${}CO_{2}{}$ used

@@ -14,10 +14,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "COMP10040 Computer Architecture/Lectures/W2 Climate Crisis.pdf"
+                "file": "COMP10040 Computer Architecture/Lectures/W2 Evolution_of_Computing_Part_2.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "W2 Climate Crisis"
+              "title": "W2 Evolution_of_Computing_Part_2"
             }
           }
         ]
@@ -216,9 +216,10 @@
   },
   "active": "1fb4631a0b8987c7",
   "lastOpenFiles": [
+    "COMP10040 Computer Architecture/Lectures/W2 Evolution_of_Computing_Part_2.pdf",
     "COMP10040 Computer Architecture/Lectures/W2 Climate Crisis.pdf",
-    "COMP10040 Computer Architecture/Lectures/W1 Evolution_of_Computing_Part_1.pdf",
     "COMP10040 Computer Architecture/COMP10040 Notes.md",
+    "COMP10040 Computer Architecture/Lectures/W1 Evolution_of_Computing_Part_1.pdf",
     "COMP10040 Computer Architecture/Exams/Comp10040 Practice Paper 2.pdf",
     "COMP10040 Computer Architecture/Exams/Comp10040 Practice Paper 1.pdf",
     "COMP10040 Computer Architecture/Exams/Comp10040 Practice Paper 3 Solutions.pdf",
@@ -226,7 +227,6 @@
     "COMP10040 Computer Architecture/Exams/Comp10040 Practice Paper 2 Solutions.pdf",
     "COMP10040 Computer Architecture/Exams/Comp10040 Practice Paper 1 Solutions.pdf",
     "COMP10040 Computer Architecture/Exams/~$mp10040 Exam 2025 Answers.docx",
-    "COMP10040 Computer Architecture/Lectures/Original Slides/~$01_Evolution_of_Computing.ppt",
     "MATH10200 Matrix Algebra/MATH10200 Notes.md",
     "MATH10200 Matrix Algebra/Exams/Practice/Solutions/Proofs_Paper_Solutions.md",
     "MATH10200 Matrix Algebra/Exams/Practice/Proofs_Paper.md",
