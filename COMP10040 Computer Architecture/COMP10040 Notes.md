@@ -252,7 +252,13 @@ Laws
 - Idempotence: AA=A, A+A=A
 - Double Negative: A''=A
 - Complementary: AA'=0, A+A'=1
-
+- Intersection: A1=A, A0=0
+- Union: A+1=1, A+0=A
+- De Morgan's
+- Distributive (Works with both AND and OR)
+- Absorption: ${}A+A\cdot B=A{}$
+	- Proof: ${}A+(A\cdot B)=A\cdot 1+A\cdot B=A(1+ B)=A(1)=A{}$
+- Common Identity: 
 
 
 
