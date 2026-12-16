@@ -231,6 +231,17 @@ WAI ; End of program -> Writes 7 bytes (PC 2, IX 2, A,B,Cond)
 ```
 \*No instructions can add 2 memories together, results always in accumulator!
 Total Execution Time = (Total Fetch Cycles + Operand Read/Write Cycles) × (1 / Clock Frequency)
+#### Count Sum of 5 Numbers
+```asm
+LDX #$0020
+CLR A
+LOOP ADD A 0,X ; Add the value at IX with 0 offset to A
+INX
+CPX #$0025
+BNE LOOP
+STA A $0030
+WAI
+```
 ### Signed Numbers
 Sign Magnitude
 - MSB used for sign: ${}(-2^{n-1}-1,2^{n-1}-1){}$
@@ -268,12 +279,6 @@ Critical Path
 - Longest path in time from input to output, output cannot be assumed valid until critical path time has elapsed
 - Signal flows through hierarchy of gates, delays add up because gates has a finite propagation delay
 XOR: A′·B + A·B′
-
-```asm
-LDX #$0020
-CLR A
-LOOP ADD A 0,X
-```
 
 
 
