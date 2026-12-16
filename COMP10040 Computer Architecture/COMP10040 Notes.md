@@ -1,17 +1,33 @@
-# Assessment
+### Assessment
 - 90% End of Term Exam
 - 10% Module Engagement
-
+### Notes
+- [ ] Babbage Machine
+- [ ] Ada Lovelace
+- [ ] Analytical Engine
+- [ ] Von Neuman Architecture
+- [ ] Transistor Diagram
+- [ ] AND/OR Gate Diagrams
+- [ ] Logic Gates
+- [ ] 6800
+- [ ] Semiconductors and Dopants
+- [ ] Transistor definition and how it works
+- [ ] Moore's Law
+- [ ] Writing Equations of Digital Circuits
+- [ ] Direct Mapping and Associative Mapping
+- [ ] Stack
+- [ ] Two's Complement
+- [ ] R/W Ops in Assembly (Fetch, Decode, Execute)
+- [ ] Effective Access Time Formula
 ### Definitions
-1. Computer: Any machine or device that takes input and outputs info
-
-Analogue Computer: Takes in a continuous physical quantity as input and produces continuous output
-- Sundial
-- Thermometer
-- Clock
-Digital Computer: Uses binary
-- ENIAC
-- PC, Phones
+1. Computer: Any machine or device that takes data as input and generates outputs
+2. Analogue Computer: Takes in a continuous valued physical quantity as input and produces continuous output
+	- Sundial
+	- Thermometer
+	- Clock
+3. Digital Computer: Uses binary
+	- ENIAC
+	- PC, Phones
 
 **The Jacquard Weaving Loom**: Punch Card Programming
 
