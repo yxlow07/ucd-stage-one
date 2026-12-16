@@ -189,7 +189,7 @@ OP Code
 	- Operation
 	- Length of instruction (1-3 bytes)
 	- Mode of operand: What is it?
-
+Instruction Cycle: Fetch - Decode - Execute
 
 
 
