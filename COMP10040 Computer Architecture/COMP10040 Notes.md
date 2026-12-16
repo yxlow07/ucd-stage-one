@@ -285,8 +285,14 @@ V=IR
 Value ranges from 0-undefined-1 for noise margins, roughly ${}0.74\leq?\leq 3.8{}$
 N-Type (Doped with Phosphorus)
 - Free electrons, majority carriers
+- Used in PMOS
+	- When 0V, current flows from source to drain
+	- When 5V is applied, + charge attract the 
 P-Type (Doped with boron, aluminium)
 - Positive holes, majority carriers
+- Used in NMOS
+	- When voltage applies, current flows, because + charge push the holes away
+	- A thin layer between source and drain becomes n-type
 
 
 
