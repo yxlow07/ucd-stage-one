@@ -91,4 +91,5 @@
 **Carbon Footprint**
 - Energy used: ${}W\times h{}$
 - Carbon footprint: How much ${}CO_{2}{}$ used
-- Carbon intensity: ${}\frac{\text{footprint}}{energy}{}$
+- Carbon intensity: ${}\frac{\text{carbon footprint (kg)}}{\text{energy used (kWh)}}{}$
+- Low Carbon Footprint: **France**, High Carbon Footprint: **Poland**
