@@ -296,7 +296,7 @@ ${}\text{Transfer time:} \text{T}_{access} + \frac{N}{B}{}$
 - N = Number of bytes
 - B = Bandwidth (bytes/s)
 
-SRAM vs DRAM (Volatile)
+SRAM vs DRAM (Volatile, for memory hierarchy)
 - SRAM
 	- Cache memory, 10MB
 	- 1-2ns
@@ -306,7 +306,7 @@ SRAM vs DRAM (Volatile)
 	- 50ns
 	- Need refreshing, since stored as 1 trans + 1 cap
 
-Non-volatile Memory
+Non-volatile Memory (I/O Subsystem)
 - Read Only Memory (ROM): Cannot alter, BIOS
 - EPROM (Electrically Programmable)
 - EEPROM (Erasable)
