@@ -295,6 +295,27 @@ ${}\text{Transfer time:} \text{T}_{access} + \frac{N}{B}{}$
 - ${}T_{\text{access}}{}$=Access time latency
 - N = Number of bytes
 - B = Bandwidth (bytes/s)
+
+SRAM vs DRAM (Volatile)
+- SRAM
+	- Cache memory, 10MB
+	- 1-2ns
+	- No refresh needed since stored as 2 inverters (NOT)
+- DRAM
+	- RAM, 10GB
+	- 50ns
+	- Need refreshing, since stored as 1 trans + 1 cap
+
+Non-volatile Memory
+- Read Only Memory (ROM): Cannot alter, BIOS
+- EPROM (Electrically Programmable)
+- EEPROM (Erasable)
+- FLASH
+	- Faster than hard drive but slower than ram
+	- Limited number of program/erase ops (1-10k)
+	- Floating gate transistors (MOS+Insulated gate)
+- SSD
+	- Flash memory + RAM
 ### Transistors and Silicon
 V=IR
 Value ranges from 0-undefined-1 for noise margins, roughly ${}0.74\leq?\leq 3.8{}$
