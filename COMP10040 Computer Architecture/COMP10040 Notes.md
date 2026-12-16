@@ -304,7 +304,10 @@ CMOS
 - Made from NMOS, CMOS
 - Only consume power when they're switched
 - NOT gate
-	- Made with 1 NMOS, 1 CMOS
+	- Made with 1 NMOS, 1 CMOS in series
+- AND gate
+	- Two NMOS in series (only conducts if both equal)
+	- Two PMOS in parallel (conducts when input 0)
 
 
 
