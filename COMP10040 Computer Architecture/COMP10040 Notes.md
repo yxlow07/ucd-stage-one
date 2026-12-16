@@ -91,6 +91,9 @@
 **Shockley and Silicon Valley**
 - Traitorous 8 -> Silicon Valley
 - Intel produced first commercially available microprocessor
+
+**Moore's Law**
+- Number of transistors fitting on a chip is doubling roughly every one to two years for the same cost
 ### Sustainable Development
 **Carbon Footprint**
 - Energy used: ${}W\times h{}$
