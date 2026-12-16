@@ -6,7 +6,7 @@
       {
         "id": "cf3160bfe69ba66b",
         "type": "tabs",
-        "dimension": 56.18990384615385,
+        "dimension": 66.82692307692307,
         "children": [
           {
             "id": "77d5e67df67da1ca",
@@ -62,7 +62,7 @@
       {
         "id": "4e5d0ea3ae402c2f",
         "type": "tabs",
-        "dimension": 43.81009615384615,
+        "dimension": 33.17307692307692,
         "children": [
           {
             "id": "1fb4631a0b8987c7",
@@ -254,11 +254,11 @@
   "active": "1fb4631a0b8987c7",
   "lastOpenFiles": [
     "COMP10040 Computer Architecture/Lectures/W9_Transistors_and_Silicon_Chips.pdf",
-    "COMP10040 Computer Architecture/COMP10040 Notes.md",
     "COMP10040 Computer Architecture/Lectures/W8_Memory_Systems.pdf",
+    "COMP10040 Computer Architecture/Lectures/W10_Bootstrapping_and_Subroutines.pdf",
+    "COMP10040 Computer Architecture/COMP10040 Notes.md",
     "COMP10040 Computer Architecture/Exams/~$mp10040 Exam 2025 Answers.docx",
     "COMP10040 Computer Architecture/Lectures/W7_6800_Example_Programs.pdf",
-    "COMP10040 Computer Architecture/Lectures/W10_Bootstrapping_and_Subroutines.pdf",
     "COMP10040 Computer Architecture/Lectures/W6_Boolean_Algebra_Logic_Gates.pdf",
     "COMP10040 Computer Architecture/img/Pasted image 20261216065529.png",
     "COMP10040 Computer Architecture/img/Pasted image 20261216062436.png",

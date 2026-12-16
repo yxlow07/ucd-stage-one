@@ -302,6 +302,7 @@ Photolithography
 - Coat-Exposure-Development-Transfer (etch)-Strip
 CMOS
 - Made from one NMOS, CMOS in parallel, forms the NOT gate
+- Only consume power when they're switched
 
 
 
