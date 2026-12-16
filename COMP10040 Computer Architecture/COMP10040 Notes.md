@@ -245,6 +245,13 @@ Sign Magnitude
 - +ve have 0 in the msb, -ve have 1 in msb
 ### Boolean Algebra
 AND OR NOT
+Laws
+- Identity: A=A
+- Commutative: AB=BA
+- Associative: A(BC)=ABC
+- Idempotence: AA=A, A+A=A
+- Double Negative: A''=A
+- Complementary: AA'=0, A+A'=1
 
 
 
