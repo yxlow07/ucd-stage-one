@@ -63,7 +63,7 @@
 - ENIAC
 - Manchester SSEM
 - EDSAC
-- Manchester Mark 1
+- Manchester Mark 1 (1st electronic stored-program computer)
 
 #### Von Neumann & Stored Program Concept
 - Both data and program instructions are stored in memory
@@ -73,3 +73,16 @@
 - **von Neumann Bottleneck**: Speed of computation is limited since instructions are stored and need to be retrieved in the same channel as memory
 
 **Enigma Machine**: Encrypted German communications, broken by Turing at Bletchley Park
+
+**Vacuum Tubes**
+- Energy hungry (100W)
+- Large physically (5x2cm)
+- Failure prone after 100+ hours
+- Expensive (10-100 euros)
+
+**Transistors**
+- Invented in Bell (AT&T) Laboratories
+- Act as signal amplifier or switch
+- Mechanically, it's a switch, controlled by 5V (1) or 0V (0)
+- Texas Instruments have made the first commercially viable transistor
+- Wired together to make logic gates
