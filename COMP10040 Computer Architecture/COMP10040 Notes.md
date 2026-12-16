@@ -360,6 +360,7 @@ Associative Mapping
 - Associative Memory = Content Addressable memory, but it is costly and power hungry
 
 6800 Cache with Associative Mapping
+- Primary memory has 64KB, divided by block size = num. blocks
 - 
 ### Transistors and Silicon
 V=IR
