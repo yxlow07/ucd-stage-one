@@ -358,6 +358,9 @@ Associative Mapping
 	4. Miss! Load, new block is written in Cache and update the table
 - Cache Block Table is searched randomly to find if it is resident, unless special Associative Memory is used, which makes lookup time fixed
 - Associative Memory = Content Addressable memory, but it is costly and power hungry
+
+6800 Cache with Associative Mapping
+- 
 ### Transistors and Silicon
 V=IR
 Value ranges from 0-undefined-1 for noise margins, roughly ${}0.74\leq?\leq 3.8{}$
