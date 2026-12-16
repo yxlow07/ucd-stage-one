@@ -371,7 +371,13 @@ Associative Mapping
 	- Fast but expensive if associative memory
 - Address width: Memory size in bits power
 
+Calculations
+- Offset = ${}2^n{}$ where n is the number of offset bits
+
 Direct Mapping
+- ${}\text{BlkNo}_{Cache} = \text{BlkNo}_{\text{Primary Memory }} MOD \text{ }N{}$
+- Basically, multiple primary memory maps into the same cache block, with a tag to keep track of which memory block is in the cache
+- Address Format: Tag, Cache Blk No, Offset
 ### Transistors and Silicon
 V=IR
 Value ranges from 0-undefined-1 for noise margins, roughly ${}0.74\leq?\leq 3.8{}$
