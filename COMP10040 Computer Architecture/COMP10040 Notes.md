@@ -106,6 +106,39 @@ Jacquard Weaving Loom - Babbage Machine - Ada Lovelace - George Bool - IBM - WW2
 - The memory is shared on a single bus system
 - Consists of CPU, Memory and I/O devices
 - **von Neumann Bottleneck**: Speed of computation is limited since instructions are stored and need to be retrieved in the same channel as memory
+### Sustainable Development
+**Carbon Footprint**
+- Energy used: ${}W\times h{}$
+- Carbon footprint: How much ${}CO_{2}{}$ used
+- Carbon intensity: ${}\frac{\text{carbon footprint (kg)}}{\text{energy used (kWh)}}{}$
+- Low Carbon Footprint: **France**, High Carbon Footprint: **Poland**
+- Embodied Carbon & E-waste
+	- Most servers are decommissioned after some time, meaning most of its carbon emissions are from manufacturing not usage
+	- Also, extraction footprints for rare earth metals
+
+**Data Centers**
+- Cooling takes 30-40% total energy of the data center. 55% by the IT equipment itself
+- 600+ hyperscale, 8 million ordinary
+- 1 billion tonnes of ${}CO_{2}{}$ emission per year
+- 25-30% national grid capacity
+
+**Thermodynamic Driving Mechanism**
+- Every ${}1^oC{}$ increase in temperature holds roughly ~7% more water vapor 
+- Extreme weather tail-events increase exponentially with temperature
+- Example:
+	- Wildfires, heatwaves
+	- Flashfloods
+	- Glacial lake melting floods, coastal erosion...
+- Anthropogenic Forcing: Human activity causing greenhouse effect
+	- Fossil carbon influx
+	- Radiative imbalance (Sun energy being absorbed)
+	- Atmospheric blanket
+- Greenhouse gases
+	- ${}CO_{2}{}$: 1 Global Warming Potential (GWP), 300-1000+ yrs atmospheric lifetime
+	- ${}CH_{4}{}$: 80x GWP, 11-12 yrs lifetime
+	- ${}N_{2}O{}$: 273x GWP, ~100 yrs
+	- HFCs: 12000x GWP, 3200 yrs
+	- Although ${}CH_{4}{}$ is more potent, it's share of production is so low that it doesn't matter as much as ${}CO_{2}{}$, which occupy 80% of GHGs
 ### Data, Information, Memory
 **Transistors**
 - AND gates: Transistors in series
@@ -427,37 +460,11 @@ Modern Transistors
 <4nm technology
 ### Bootstrapping and Subroutines
 Reset/Bootstrapping
-- 
-### Sustainable Development
-**Carbon Footprint**
-- Energy used: ${}W\times h{}$
-- Carbon footprint: How much ${}CO_{2}{}$ used
-- Carbon intensity: ${}\frac{\text{carbon footprint (kg)}}{\text{energy used (kWh)}}{}$
-- Low Carbon Footprint: **France**, High Carbon Footprint: **Poland**
-- Embodied Carbon & E-waste
-	- Most servers are decommissioned after some time, meaning most of its carbon emissions are from manufacturing not usage
-	- Also, extraction footprints for rare earth metals
-
-**Data Centers**
-- Cooling takes 30-40% total energy of the data center. 55% by the IT equipment itself
-- 600+ hyperscale, 8 million ordinary
-- 1 billion tonnes of ${}CO_{2}{}$ emission per year
-- 25-30% national grid capacity
-
-**Thermodynamic Driving Mechanism**
-- Every ${}1^oC{}$ increase in temperature holds roughly ~7% more water vapor 
-- Extreme weather tail-events increase exponentially with temperature
-- Example:
-	- Wildfires, heatwaves
-	- Flashfloods
-	- Glacial lake melting floods, coastal erosion...
-- Anthropogenic Forcing: Human activity causing greenhouse effect
-	- Fossil carbon influx
-	- Radiative imbalance (Sun energy being absorbed)
-	- Atmospheric blanket
-- Greenhouse gases
-	- ${}CO_{2}{}$: 1 Global Warming Potential (GWP), 300-1000+ yrs atmospheric lifetime
-	- ${}CH_{4}{}$: 80x GWP, 11-12 yrs lifetime
-	- ${}N_{2}O{}$: 273x GWP, ~100 yrs
-	- HFCs: 12000x GWP, 3200 yrs
-	- Although ${}CH_{4}{}$ is more potent, it's share of production is so low that it doesn't matter as much as ${}CO_{2}{}$, which occupy 80% of GHGs
+- Bootstrapping is the OS process of initialising the comp env to commence the process of executing process
+- Starts with Reset wire being activated with a reset signal (interrupt)
+- Interrupt is a signal that makes the CPU drop what it's doing to run a handler
+- Vector table: Block of memory holding one handler address per interrupt type
+- Bootstrap vector: Start address of boot program
+- Bootstrap vector is loaded into PC and processor starts the programme
+- Pointer: Address of the first instruction in the relevant routine or handling code
+![[Pasted image 20261216192039.png]]
