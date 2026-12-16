@@ -217,6 +217,11 @@ CMP B $2F1D ; Compares acc b to value at $2F1D, sets Z=1 if equal
 BEQ ; Branch if Z=1
 BNE ; Branch if Z=0
 BRA ; Always branch, used at the ends of branches to make it go back to top
+
+; IX instructions
+LDX
+STX
+
 ```
 \*No instructions can add 2 memories together, results always in accumulator!
 
