@@ -185,6 +185,10 @@ CPU
 	- Decode opcode and generate gate signals
 OP Code
 - Sequence of bytes, first is always opcode, then followed by data, address, offsets
+- Encodes 3 things:
+	- Operation
+	- Length of instruction (1-3 bytes)
+	- Mode of operand: What is it?
 
 
 
