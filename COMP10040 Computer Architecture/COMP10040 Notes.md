@@ -221,7 +221,8 @@ BRA ; Always branch, used at the ends of branches to make it go back to top
 ; IX instructions
 LDX
 STX
-
+CPX
+INX
 ```
 \*No instructions can add 2 memories together, results always in accumulator!
 
