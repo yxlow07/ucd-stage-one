@@ -129,6 +129,8 @@ Jacquard Weaving Loom - Babbage Machine - Ada Lovelace - George Bool - IBM - WW2
 ###### Von Neumann System
 ![[Pasted image 20261216042007.png]]
 
+**CPU**:
+
 ### Sustainable Development
 **Carbon Footprint**
 - Energy used: ${}W\times h{}$
