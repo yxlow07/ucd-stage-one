@@ -7,17 +7,17 @@
 - [x] Analytical Engine
 - [x] Von Neuman Architecture
 - [ ] Transistor Diagram
-- [ ] AND/OR Gate Diagrams
-- [ ] Logic Gates
-- [ ] 6800
-- [ ] Semiconductors and Dopants
-- [ ] Transistor definition and how it works
+- [x] AND/OR Gate Diagrams
+- [x] Logic Gates
+- [x] 6800
+- [x] Semiconductors and Dopants
+- [x] Transistor definition and how it works
 - [x] Moore's Law
-- [ ] Writing Equations of Digital Circuits
+- [x] Writing Equations of Digital Circuits
 - [ ] Direct Mapping and Associative Mapping
 - [ ] Stack
-- [ ] Two's Complement
-- [ ] R/W Ops in Assembly (Fetch, Decode, Execute)
+- [x] Two's Complement
+- [x] R/W Ops in Assembly (Fetch, Decode, Execute)
 - [ ] Effective Access Time Formula
 ### Definitions
 1. Computer: Any machine or device that takes data as input and generates outputs
@@ -280,6 +280,21 @@ Critical Path
 - Signal flows through hierarchy of gates, delays add up because gates has a finite propagation delay
 XOR: A′·B + A·B′
 ### Memory Systems
+Major Challenge
+- Fast memory to get around von Neumann architecture, however that is expensive
+- Large memory to store files, but large and fast is expensive
+- Solution: Hierarchical memory: Registers-Cache-DRAM-SSD-Cloud
+Five Measurements of Memory
+- Cost / GB
+- Capacity
+- Access time, Delay time between CPU requesting data and receiving first byte
+- Bandwidth (transfer rate gb/s), maximum rate data flows once first byte arrives
+- Volatile?
+
+${}\text{Transfer time:} \text{T}_{access} + \frac{N}{B}{}$
+- ${}T_{\text{access}}{}$=Access time latency
+- N = Number of bytes
+- B = Bandwidth (bytes/s)
 ### Transistors and Silicon
 V=IR
 Value ranges from 0-undefined-1 for noise margins, roughly ${}0.74\leq?\leq 3.8{}$
