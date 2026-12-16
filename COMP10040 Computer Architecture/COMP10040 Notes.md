@@ -237,8 +237,13 @@ Sign Magnitude
 1's Complement
 - Invert all the bits to get the negative number: ${}(-2^{n-1}-1,2^{n-1}-1){}$
 - 2 representations of 0
+- Keep track of a carry at the end, if overflow, then add carry
+![[Pasted image 20261216062337.png]]
+2's Complement
+- Invert all the bits and add 1, -x is stored as 256-x
+- ${}(-2^{n-1},2^{n-1}-1){}$
+- +ve have 0 in the msb, -ve have 1 in msb
 - 
-
 
 
 
