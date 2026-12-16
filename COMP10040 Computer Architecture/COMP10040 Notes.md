@@ -192,7 +192,7 @@ OP Code
 Instruction Cycle: Fetch - Decode - Execute
 6800 Addressing Modes
 - Inherent / Accumulator
-	- INC A, CLR B, ABA
+	- INC A, CLR B, ABA, DEC A
 - Immediate (#), means what's coming is data not address
 	- LDA A #$20
 - Direct (Page 0), Access memory from `0000` to `00FF`
@@ -205,7 +205,13 @@ Instruction Cycle: Fetch - Decode - Execute
 	- LDA A 6,X (Load acc A with number 6 address away from X)
 - Relative
 	- BEQ, BRA
-
+Assembly Syntax
+```asm
+INC A ; Increment acc a
+DEC A ; Decrement acc a
+CLR A ; Set acc a to 0
+ADD A #
+```
 
 
 
