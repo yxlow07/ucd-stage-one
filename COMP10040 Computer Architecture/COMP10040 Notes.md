@@ -214,7 +214,9 @@ ADD A #$3C ; Adds 3C to acc a, $ just means its hex
 SUB A #$3C ; Subtract 3C from acc a
 STA A $1065 ; Stores result from acc a into $1065
 CMP B $2F1D ; Compares acc b to value at $2F1D, sets Z=1 if equal
-BEQ 
+BEQ ; Branch if Z=1
+BNE ; Branch if Z=0
+BRA ; Always branch, used at the ends of branches to make it go back to top
 ```
 \*No instructions can add 2 memories together, results always in accumulator!
 
