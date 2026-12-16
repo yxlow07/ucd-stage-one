@@ -28,6 +28,7 @@
 3. Digital Computer: Uses binary
 	- ENIAC
 	- PC, Phones
+4. von Neumann Bottleneck: Speed of computation is limited since instructions are stored and need to be retrieved in the same channel as memory
 
 ### Ancient Computing
 **The Jacquard Weaving Loom**: Punch Card Programming
