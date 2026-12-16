@@ -267,8 +267,10 @@ Critical Path
 - Signal flows through hierarchy of gates, delays add up because gates has a finite propagation delay
 XOR: A′·B + A·B′
 
-
-
+1
+1 1 1 1 4x5+1=21
+1 1 1 1 1 +5 = 26
+26+7=33
 
 
 
