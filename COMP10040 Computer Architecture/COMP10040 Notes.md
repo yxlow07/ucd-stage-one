@@ -212,6 +212,7 @@ DEC A ; Decrement acc a
 CLR A ; Set acc a to 0
 ADD A #$3C ; Adds 3C to acc a, $ just means its hex
 SUB A #$3C ; Subtract 3C from acc a
+STA A $1065 ; Stores result from acc a into $1065
 ```
 \*No instructions can add 2 memories together, results always in accumulator!
 
