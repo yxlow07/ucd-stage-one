@@ -361,7 +361,17 @@ Associative Mapping
 
 6800 Cache with Associative Mapping
 - Primary memory has 64KB, divided by block size = num. blocks
-- 
+- Address Format: PM Block No. (11 bits). Offset, 5 bits
+- Pros
+	- Control over replacement strategy
+	- Inactive ones can be evicted
+	- Higher hit rate than direct mapping
+- Cons
+	- Slow search if standard memory
+	- Fast but expensive if associative memory
+- Address width: Memory size in bits power
+
+Direct Mapping
 ### Transistors and Silicon
 V=IR
 Value ranges from 0-undefined-1 for noise margins, roughly ${}0.74\leq?\leq 3.8{}$
